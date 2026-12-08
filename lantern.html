@@ -53,10 +53,10 @@
 <main>
 
 <section class="ph">
-  <span class="kick">Lantern by Yune</span>
+  <span class="kick">Introducing Lantern</span>
   <h1>Your browser, with a team of agents inside</h1>
   <p class="lede">Hand Yune a task. It works in your real tabs, signed in as you, shows every step, and waits for your OK before anything that pays, books or sends.</p>
-  <div class="hero-ctas center"><a class="pill pill-ink" href="#get" data-ln-auto>Download Lantern</a><a class="pill pill-soft" href="#byo">Bring your own agent</a></div>
+  <div class="hero-ctas center"><a class="pill pill-ink" href="/download#lantern" data-ln-auto>Download Lantern</a><a class="pill pill-soft" href="#byo">Bring your own agent</a></div>
   <div class="ph-art"><svg class="dd pa-sp1"><use href="#d-spark"/></svg><svg class="dd pa-sp2"><use href="#d-spark"/></svg><svg class="dd pa-sq"><use href="#d-squig"/></svg>
     <div class="ln-shot">
       <img src="/assets/products/lantern/hero-1200.webp" srcset="/assets/products/lantern/hero-1200.webp 1200w, /assets/products/lantern/hero-2400.webp 2400w" sizes="(max-width: 1100px) 100vw, 1040px" width="1200" height="750" alt="Lantern's new tab page, with Yune's plan for two days in Kyoto open beside it and a booking waiting for your OK." fetchpriority="high">
@@ -133,7 +133,7 @@
     </div>
     <div class="s-v pink rv">
       <div class="ln-ok" id="lnok" data-state="ask">
-        <span class="say">Book the one with the onsen.</span>
+        <span class="ln-say">Book the one with the onsen.</span>
         <div class="card-in">
           <small>Yune wants your OK · booking.com</small>
           <b>Book Hiiragiya Annex, Mar 14 to 16</b>
@@ -198,25 +198,6 @@
   </div>
 </section>
 
-<section class="sec" id="get">
-  <h2 class="t-c rv">Get Lantern</h2>
-  <p class="sub t-c rv d1">Free, for Windows, macOS and Linux. Add your Anthropic key in Settings, or bring your own agent.</p>
-  <div class="dl ln-dl">
-    <article class="dl-c lantern rv">
-      <div class="dl-h"><img src="/assets/products/lantern/icon.svg" alt=""><div><h2>Lantern</h2></div></div>
-      <p>The browser with Yune and the team inside. Your agents work in your real tabs, signed in as you.</p>
-      <div class="dl-tags"><span>Agents in your tabs</span><span>Asks before it pays</span><span>Bring your own agent</span><span>Updates itself</span></div>
-      <div class="dl-btns">
-        <a class="dl-btn" data-ln-os="windows" href="https://github.com/AwaisSDev/lantern/releases/latest/download/Lantern-Setup.exe">Windows<small>.exe</small></a>
-        <a class="dl-btn alt" data-ln-os="mac" href="https://github.com/AwaisSDev/lantern/releases/latest/download/Lantern-arm64.dmg">macOS, Apple silicon<small>.dmg</small></a>
-        <a class="dl-btn alt" data-ln-os="linux" href="https://github.com/AwaisSDev/lantern/releases/latest/download/Lantern-x86_64.AppImage">Linux<small>.AppImage</small></a>
-        <a class="dl-btn alt" href="https://github.com/AwaisSDev/lantern/releases/latest/download/Lantern-amd64.deb">Linux, Debian and Ubuntu<small>.deb</small></a>
-      </div>
-    </article>
-  </div>
-  <p class="dl-foot">Lantern is open source. <a href="https://github.com/AwaisSDev/lantern/releases">Release notes</a> · <a href="https://github.com/AwaisSDev/lantern">Source</a></p>
-</section>
-
 <section class="sec" id="faq">
   <h2 class="t-c rv">Questions</h2>
   <div class="faq">
@@ -232,7 +213,7 @@
   <div class="b-crew" aria-hidden="true"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c" aria-hidden="true"></span><span class="big" data-wisp="md" data-mood="happy" aria-hidden="true"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span></div>
   <h2>Hand it the busywork</h2>
   <p>Free, on Windows, macOS and Linux.</p>
-  <div class="hero-ctas center"><a class="pill pill-ink" href="#get" data-ln-auto>Download Lantern</a><a class="pill pill-line" href="/download">Get the Yune app</a></div>
+  <div class="hero-ctas center"><a class="pill pill-ink" href="/download#lantern" data-ln-auto>Download Lantern</a><a class="pill pill-line" href="/download">Get the Yune app</a></div>
 </section>
 </main>
 </main>
@@ -252,16 +233,14 @@
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/home-e75b3eef.js"></script>
 <script>
-  // Download buttons: offer this visitor's platform first.
+  // Download buttons: straight to this visitor's installer (the Download page otherwise).
   (function () {
     var ua = navigator.userAgent.toLowerCase(), p = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '').toLowerCase();
     var os = /iphone|ipad|android/.test(ua) ? '' : /mac/.test(p + ua) ? 'mac' : /linux|x11|cros/.test(p + ua) ? 'linux' : /win/.test(p + ua) ? 'windows' : '';
-    var name = { windows: 'Windows', mac: 'macOS', linux: 'Linux' }[os];
-    var best = os && document.querySelector('[data-ln-os="' + os + '"]');
-    if (!best) return;
-    document.querySelectorAll('[data-ln-auto]').forEach(function (a) { a.href = best.href; a.textContent = 'Download for ' + name; });
-    document.querySelectorAll('[data-ln-os]').forEach(function (a) { a.classList.toggle('alt', a !== best); });
-    best.parentNode.insertBefore(best, best.parentNode.firstChild);
+    var base = 'https://github.com/AwaisSDev/lantern/releases/latest/download/';
+    var get = { windows: ['Windows', 'Lantern-Setup.exe'], mac: ['macOS', 'Lantern-arm64.dmg'], linux: ['Linux', 'Lantern-x86_64.AppImage'] }[os];
+    if (!get) return;
+    document.querySelectorAll('[data-ln-auto]').forEach(function (a) { a.href = base + get[1]; a.textContent = 'Download for ' + get[0]; });
   })();
   // The approval card: Approve books after a short pending beat, Not now holds it.
   (function () {
