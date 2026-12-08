@@ -1,0 +1,86 @@
+/* Glass navigation: a floating dark glass bar with the menus in it. A menu opens a glass panel
+   under the bar that grows out of it and morphs between menus (size, position, content). */
+
+.nv.gx { position: fixed; z-index: 60; top: 0; left: 0; right: 0; padding: 12px 16px 0; pointer-events: none; transition: none; }
+.nv.gx.scrolled { padding-top: 12px; }
+
+/* The bar: logo left, menus centred, About and Download right */
+.gx-bar { position: relative; pointer-events: auto; max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 8px 0 10px; border-radius: 18px;
+  background: rgba(14, 20, 26, .86); color: #f2f4f5;
+  -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 12px 32px -14px rgba(0, 0, 0, .55); }
+.gx-menus { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 2px; }
+.gx-brand { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 10px 0 6px; font-size: 18px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
+.gx-brand img { width: 24px; height: 24px; border-radius: 7px; }
+.gx-t, .gx-l { display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent;
+  font: inherit; font-size: 14.5px; color: rgba(242, 244, 245, .86); cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease); }
+.gx-t svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: .7; transition: transform .3s var(--ease); }
+.gx-t:hover, .gx-l:hover, .gx-t[aria-expanded="true"] { color: #fff; background: rgba(255, 255, 255, .1); }
+.gx-t[aria-expanded="true"] svg { transform: rotate(180deg); }
+.gx-l.on, .gx-t.on { color: #fff; }
+.gx-bar :focus-visible { outline: 2px solid #8fb4ff; outline-offset: 2px; }
+
+/* The panel: one glass card that grows out of the bar and morphs between menus */
+.gx-panel { position: absolute; left: 0; top: calc(100% + 8px); width: var(--pw, 520px); height: var(--ph, 220px); border-radius: 18px; overflow: hidden;
+  background: rgba(14, 20, 26, .97); color: #f2f4f5;
+  -webkit-backdrop-filter: blur(26px) saturate(1.5); backdrop-filter: blur(26px) saturate(1.5);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 30px 60px -24px rgba(0, 0, 0, .6);
+  transform: translateX(var(--px, 0)) translateY(-6px) scale(.97); transform-origin: var(--ox, 60px) 0; opacity: 0; visibility: hidden;
+  transition: opacity .2s var(--ease), transform .35s var(--ease), width .38s var(--ease), height .38s var(--ease), visibility 0s .35s; }
+.gx.menu-open .gx-panel { opacity: 1; visibility: visible; transform: translateX(var(--px, 0)) translateY(0) scale(1); transition: opacity .2s var(--ease), transform .38s var(--ease), width .38s var(--ease), height .38s var(--ease), visibility 0s; }
+/* A neck that pours from the open menu into the panel */
+.gx-panel::before { content: ""; position: absolute; top: -8px; left: var(--nx, 40px); width: var(--nw, 60px); height: 10px; }
+
+.gx-p { position: absolute; left: 0; top: 0; display: grid; grid-template-columns: 210px auto auto; gap: 0 26px; padding: 18px; opacity: 0; visibility: hidden;
+  transform: translateX(var(--dx, 0)); transition: opacity .18s var(--ease), transform .35s var(--ease), visibility 0s .2s; }
+.gx-p.on { opacity: 1; visibility: visible; transform: none; transition: opacity .25s var(--ease) .06s, transform .38s var(--ease), visibility 0s; }
+.gx-intro { display: flex; flex-direction: column; min-height: 100%; padding: 4px 0 2px 2px; }
+.gx-intro b { font-size: 17px; font-weight: 500; letter-spacing: -.01em; color: #fff; }
+.gx-intro p { margin-top: 6px; font-size: 13px; line-height: 1.45; color: rgba(242, 244, 245, .62); }
+.gx-cta { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 9px;
+  background: rgba(255, 255, 255, .1); color: #fff; font-size: 12.5px; transition: background-color .2s var(--ease); }
+.gx-cta:hover { background: rgba(255, 255, 255, .18); }
+.gx-links { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding-bottom: 2px; min-width: 150px; }
+.gx-links a { display: flex; flex-direction: column; padding: 6px 10px; border-radius: 10px; font-size: 16px; letter-spacing: -.01em; color: #fff; transition: background-color .2s var(--ease); }
+.gx-links a small { font-size: 12px; color: rgba(242, 244, 245, .55); letter-spacing: 0; }
+.gx-links a:hover { background: rgba(255, 255, 255, .08); }
+.gx-tiles { display: flex; gap: 8px; }
+.gx-tile { position: relative; width: 132px; height: 176px; border-radius: 12px; overflow: hidden; background: #22303a; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+.gx-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--ease); }
+.gx-tile:hover img { transform: scale(1.04); }
+.gx-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, .55), transparent 55%); }
+.gx-tile .gx-cap { position: absolute; left: 10px; bottom: 9px; z-index: 1; font-size: 14px; color: #fff; }
+.gx-tile.crew { display: grid; place-items: center; background: #dfe8ff; }
+.gx-tile.crew::after { background: linear-gradient(to top, rgba(0, 0, 0, .35), transparent 45%); }
+.gx-crew { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.gx-crew [data-wisp] { width: 40px; height: 40px; }
+
+/* Right side */
+.gx-end { margin-left: auto; display: flex; align-items: center; gap: 6px; }
+.gx-end .pill { height: 40px; padding: 0 18px; background: #fff; color: #111; }
+.gx-end .pill:hover { background: #e9ecef; }
+.gx-end .burger { display: none; }
+
+/* Below the bar, pages start lower */
+body.gx-on main { padding-top: 0; }
+
+/* Phones and tablets: the bar keeps the logo; the menus move to the sheet */
+@media (max-width: 900px) {
+  .gx-menus, .gx-end .gx-l, .gx-panel { display: none; }
+  .gx-bar { height: 52px; }
+  .gx-end .burger { display: inline-flex; width: 40px; height: 40px; border-radius: 12px; }
+  .gx-end .burger i { background: #fff; }
+  .mnav { top: 72px; }
+}
+@media (max-width: 350px) { .gx-end .pill { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .gx-panel, .gx.menu-open .gx-panel, .gx-p, .gx-p.on, .gx-t svg, .gx-tile img { transition: none !important; }
+}
+
+/* The phone menu, in the same glass */
+.nv.gx + .mnav { background: rgba(14, 20, 26, .94); -webkit-backdrop-filter: blur(26px) saturate(1.5); backdrop-filter: blur(26px) saturate(1.5);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 30px 60px -24px rgba(0, 0, 0, .6); border-radius: 18px; }
+.nv.gx + .mnav a { color: #f2f4f5; }
+.nv.gx + .mnav a:active { background: rgba(255, 255, 255, .08); }
+.nv.gx + .mnav .pill { background: #fff; color: #111; }

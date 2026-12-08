@@ -21,6 +21,7 @@
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
 <link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
+<link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
 <link rel="stylesheet" href="/assets/site/v4/lantern-1a7c3e52.css">
 <link rel="preload" href="/assets/products/lantern/hero-1200.webp" as="image">
 <script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
@@ -38,15 +39,32 @@
   <symbol id="d-bars" viewBox="0 0 44 36"><path d="M4 33h36"/><rect x="8" y="18" width="7" height="15" rx="2"/><rect x="19" y="10" width="7" height="23" rx="2"/><rect x="30" y="4" width="7" height="29" rx="2"/></symbol>
   <symbol id="d-cup" viewBox="0 0 40 40"><path d="M7 15h22v9a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z"/><path d="M29 18h3a4 4 0 0 1 0 8h-3M14 4c-2 3 2 5 0 8M21 4c-2 3 2 5 0 8"/></symbol>
 </svg>
-<header class="nv" id="nv">
-  <div class="nv-in">
-    <a class="brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a>
-    <nav class="nv-links" aria-label="Main"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern" class="on">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a></nav>
-    <div class="nv-end">
-      <a class="nv-text" href="/about">About</a>
+<header class="nv gx" id="nv">
+  <div class="gx-bar">
+    <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
+    <nav class="gx-menus" aria-label="Main"><button class="gx-t on" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button></nav>
+    <div class="gx-end">
+      <a class="gx-l" href="/about">About</a>
       <a class="pill pill-ink" href="/download">Download</a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
     </div>
+<div class="gx-panel">
+        <div class="gx-p" id="gx-products" data-menu="products" aria-hidden="true">
+          <div class="gx-intro"><b>One Yune, everywhere</b><p>The same Yune and the same team on your desktop, in your terminal and in your browser.</p><a class="gx-cta" href="/download">Download <span aria-hidden="true">→</span></a></div>
+          <div class="gx-links"><a href="/app">Yune<small>Chat and code in one app</small></a><a href="/code">Yune Code<small>The agent in your terminal</small></a><a href="/lantern">Lantern<small>Your browser, with agents inside</small></a></div>
+          <div class="gx-tiles"><a class="gx-tile" href="/app"><img src="/assets/site/v4/nav/yune.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune</span></a><a class="gx-tile" href="/code"><img src="/assets/site/v4/nav/code.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune Code</span></a><a class="gx-tile" href="/lantern"><img src="/assets/site/v4/nav/lantern.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Lantern</span></a></div>
+        </div>
+        <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
+          <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
+          <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
+          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
+        </div>
+        <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
+          <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
+          <div class="gx-links"><a href="/docs">Docs<small>Getting started</small></a><a href="/changelog">Changelog<small>What’s new</small></a><a href="/blog">Blog<small>Notes from Yune</small></a><a href="/careers">Careers<small>Work with us</small></a></div>
+          <div class="gx-tiles"><a class="gx-tile" href="/changelog"><img src="/assets/site/v4/nav/new.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">What’s new</span></a></div>
+        </div>
+      </div>
   </div>
 </header>
 <nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
@@ -232,6 +250,7 @@
 </footer>
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/home-e75b3eef.js"></script>
+<script src="/assets/site/v4/nav-4b9d2e17.js"></script>
 <script>
   // Download buttons: straight to this visitor's installer (the Download page otherwise).
   (function () {
