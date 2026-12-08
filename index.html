@@ -1,494 +1,435 @@
 <!doctype html>
-<html lang="en" data-theme="light" class="lp-light">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Codeply: AI that’s already on it</title>
-<meta name="description" content="Codeply handles it all: inbox, calendar, business and code. Close the laptop and it keeps going.">
+<title>Yune: your AI companion, always there</title>
+<meta name="description" content="Yune is your personal AI companion. It remembers what you like, notices what’s coming up and gets things done, from cabs and bookings to email and code.">
 <link rel="canonical" href="https://codeply.app/">
-<meta name="theme-color" content="#4fb3f0">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Codeply">
+<meta property="og:site_name" content="Yune">
+<meta property="og:title" content="Yune: your AI companion, always there">
+<meta property="og:description" content="Yune is your personal AI companion. It remembers what you like, notices what’s coming up and gets things done, from cabs and bookings to email and code.">
 <meta property="og:url" content="https://codeply.app/">
-<meta property="og:title" content="Codeply: AI that’s already on it">
-<meta property="og:description" content="Codeply handles it all: inbox, calendar, business and code. Close the laptop and it keeps going.">
 <meta property="og:image" content="https://codeply.app/assets/og-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://codeply.app/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
-<link rel="icon" type="image/svg+xml" href="/favicons/favicon.svg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site/site.css?v=6">
-<link rel="stylesheet" href="/assets/site/live.css?v=8">
-<link rel="stylesheet" href="/assets/site/sky.css?v=9">
-<link rel="stylesheet" href="/assets/site/clean.css?v=54">
-<link rel="stylesheet" href="/assets/site/v3.css?v=4">
-<link rel="stylesheet" href="/assets/site/landing.css?v=81">
-<script type="application/ld+json">{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://codeply.app/#org",
-   "name": "Codeply",
-   "alternateName": "Codeply AI",
-   "url": "https://codeply.app/",
-   "logo": {
-    "@type": "ImageObject",
-    "url": "https://codeply.app/assets/logo-512.png",
-    "width": 512,
-    "height": 512
-   },
-   "image": [
-    "https://codeply.app/assets/site/google/codeply.png",
-    "https://codeply.app/assets/site/google/desktop.jpg",
-    "https://codeply.app/assets/site/google/phone.jpg",
-    "https://codeply.app/assets/site/google/cli.png"
-   ],
-   "description": "Codeply is ambient intelligence for your computer and phone: Wisp, one personal agent that works at your desk, keeps going in the cloud when you leave, and calls you when it needs you. It comes as a desktop app for Windows and macOS, a phone app, a web app and the Codeply CLI."
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://codeply.app/#site",
-   "url": "https://codeply.app/",
-   "name": "Codeply",
-   "alternateName": "Codeply AI",
-   "publisher": {
-    "@id": "https://codeply.app/#org"
-   }
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://codeply.app/#app",
-   "name": "Codeply",
-   "applicationCategory": "DeveloperApplication",
-   "operatingSystem": "Windows, macOS",
-   "description": "Codeply is ambient intelligence for your computer and phone: one personal agent that works at your desk, keeps going in the cloud when you leave, and calls you when it needs you.",
-   "url": "https://codeply.app/codeply",
-   "downloadUrl": "https://codeply.app/download",
-   "image": "https://codeply.app/assets/site/google/desktop.jpg",
-   "screenshot": "https://codeply.app/assets/site/google/desktop.jpg",
-   "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-   },
-   "publisher": {
-    "@id": "https://codeply.app/#org"
-   }
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://codeply.app/#cli",
-   "name": "Codeply CLI",
-   "applicationCategory": "DeveloperApplication",
-   "operatingSystem": "Windows, macOS, Linux",
-   "description": "A coding agent in your terminal: give it a task in plain English and it reads your code, edits it, runs commands, and checks its work.",
-   "url": "https://codeply.app/cli",
-   "image": "https://codeply.app/assets/site/google/cli.png",
-   "screenshot": "https://codeply.app/assets/site/google/cli.png",
-   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-   "publisher": { "@id": "https://codeply.app/#org" }
-  },
-  {
-   "@type": "MobileApplication",
-   "@id": "https://codeply.app/#mobile",
-   "name": "Codeply for iPhone and Android",
-   "applicationCategory": "ProductivityApplication",
-   "operatingSystem": "iOS, Android",
-   "description": "Start work from your phone, on your PC or in the cloud. Check a run, review the result, and take calls from Wisp.",
-   "url": "https://codeply.app/mobile",
-   "image": "https://codeply.app/assets/site/google/phone.jpg",
-   "screenshot": "https://codeply.app/assets/site/google/phone.jpg",
-   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-   "publisher": { "@id": "https://codeply.app/#org" }
-  },
-  {
-   "@type": "WebApplication",
-   "@id": "https://codeply.app/#web",
-   "name": "Codeply web app",
-   "applicationCategory": "ProductivityApplication",
-   "operatingSystem": "Any (in the browser)",
-   "browserRequirements": "Requires a modern browser",
-   "description": "Codeply in your browser: chat with Wisp, search the web, and start work on your PC or in the cloud.",
-   "url": "https://codeply.app/chat",
-   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-   "publisher": { "@id": "https://codeply.app/#org" }
-  },
-  {
-   "@type": "ItemList",
-   "@id": "https://codeply.app/#nav",
-   "name": "Codeply",
-   "itemListElement": [
-    { "@type": "SiteNavigationElement", "position": 1, "name": "Download Codeply", "description": "The desktop app for Windows and macOS, and the Codeply CLI.", "url": "https://codeply.app/download" },
-    { "@type": "SiteNavigationElement", "position": 2, "name": "Codeply CLI", "description": "A coding agent in your terminal.", "url": "https://codeply.app/cli" },
-    { "@type": "SiteNavigationElement", "position": 3, "name": "Codeply web app", "description": "Chat with Wisp in your browser.", "url": "https://codeply.app/chat" },
-    { "@type": "SiteNavigationElement", "position": 4, "name": "Codeply on your phone", "description": "Start work from your phone and take calls from Wisp.", "url": "https://codeply.app/mobile" },
-    { "@type": "SiteNavigationElement", "position": 5, "name": "Wisp", "description": "One agent, a specialist for every job.", "url": "https://codeply.app/wisp" },
-    { "@type": "SiteNavigationElement", "position": 6, "name": "Docs", "description": "Install, sign in and use Codeply.", "url": "https://codeply.app/docs" }
-   ]
-  }
- ]
-}</script>
-<script>document.documentElement.classList.add('js');try{localStorage.removeItem('codeply-home-theme');}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
+<link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
+<link rel="stylesheet" href="/assets/site/v4/yune2.css">
+<script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
 </head>
-<body>
+<body class="y2">
+
+<!-- ink doodles, Notion style -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="knot" viewBox="0 0 4295 4295"><path transform="translate(0 0)" fill-rule="evenodd" d="M3639 2160C3639 2185.8 3637.38 2211.8 3634.08 2237.41C3630.78 2263.02 3625.87 2288.65 3619.2 2313.68C3612.52 2338.71 3604.21 2363.58 3594.02 2387.6C3583.82 2411.62 3569.74 2434.69 3558.04 2457.8C3546.33 2480.9 3535.05 2503.65 3523.79 2526.23C3512.52 2548.81 3501.54 2571.11 3490.46 2593.27C3479.39 2615.42 3468.45 2637.36 3457.34 2659.16C3446.24 2680.95 3435.14 2702.56 3423.83 2724.03C3412.51 2745.5 3401.11 2766.8 3389.45 2787.97C3377.8 2809.13 3365.98 2830.14 3353.92 2851.04C3341.85 2871.94 3329.57 2892.68 3317.06 2913.35C3304.55 2934.03 3291.81 2954.56 3278.88 2975.09C3265.94 2995.62 3252.77 3016.04 3239.45 3036.55C3226.13 3057.07 3212.6 3077.51 3198.95 3098.18C3185.3 3118.85 3171.48 3139.51 3157.56 3160.56C3143.63 3181.6 3129.58 3202.74 3115.42 3224.43C3101.26 3246.12 3088.32 3269.85 3072.62 3290.69C3056.91 3311.53 3039.53 3331.16 3021.19 3349.46C3002.85 3367.76 2983.11 3384.82 2962.58 3400.48C2942.05 3416.15 2920.35 3430.55 2898 3443.45C2875.65 3456.35 2852.33 3467.94 2828.5 3477.89C2804.67 3487.84 2780.02 3496.41 2755 3503.14C2729.99 3509.87 2704.3 3515.11 2678.4 3518.29C2652.5 3521.47 2625.48 3520.82 2599.62 3522.23C2573.75 3523.65 2548.41 3525.25 2523.23 3526.79C2498.04 3528.32 2473.23 3529.96 2448.51 3531.45C2423.79 3532.93 2399.32 3534.43 2374.89 3535.71C2350.46 3536.99 2326.2 3538.18 2301.95 3539.12C2277.7 3540.05 2253.55 3540.83 2229.39 3541.32C2205.23 3541.81 2181.13 3542.08 2157 3542.08C2132.87 3542.08 2108.77 3541.81 2084.61 3541.32C2060.45 3540.83 2036.3 3540.05 2012.05 3539.12C1987.8 3538.18 1963.54 3536.99 1939.11 3535.71C1914.68 3534.43 1890.21 3532.93 1865.49 3531.45C1840.77 3529.96 1815.96 3528.32 1790.77 3526.79C1765.59 3525.25 1740.25 3523.65 1714.38 3522.23C1688.52 3520.82 1661.5 3521.47 1635.6 3518.29C1609.7 3515.11 1584.01 3509.87 1559 3503.14C1533.98 3496.41 1509.33 3487.84 1485.5 3477.89C1461.67 3467.94 1438.35 3456.35 1416 3443.45C1393.65 3430.55 1371.95 3416.15 1351.42 3400.48C1330.89 3384.82 1311.15 3367.76 1292.81 3349.46C1274.47 3331.16 1257.09 3311.53 1241.38 3290.69C1225.68 3269.85 1212.74 3246.12 1198.58 3224.43C1184.42 3202.74 1170.37 3181.6 1156.44 3160.56C1142.52 3139.51 1128.7 3118.85 1115.05 3098.18C1101.4 3077.51 1087.87 3057.07 1074.55 3036.55C1061.23 3016.04 1048.06 2995.62 1035.12 2975.09C1022.19 2954.56 1009.45 2934.03 996.94 2913.35C984.43 2892.68 972.15 2871.94 960.08 2851.04C948.02 2830.14 936.2 2809.13 924.55 2787.97C912.89 2766.8 901.49 2745.5 890.17 2724.03C878.86 2702.56 867.76 2680.95 856.66 2659.16C845.55 2637.36 834.61 2615.42 823.54 2593.27C812.46 2571.11 801.48 2548.81 790.21 2526.23C778.95 2503.65 767.67 2480.9 755.96 2457.8C744.26 2434.69 730.18 2411.62 719.98 2387.6C709.79 2363.58 701.48 2338.71 694.8 2313.68C688.13 2288.65 683.22 2263.02 679.92 2237.41C676.62 2211.8 675 2185.8 675 2160C675 2134.2 676.62 2108.2 679.92 2082.59C683.22 2056.98 688.13 2031.35 694.8 2006.32C701.48 1981.29 709.79 1956.42 719.98 1932.4C730.18 1908.38 744.26 1885.31 755.96 1862.2C767.67 1839.1 778.95 1816.35 790.21 1793.77C801.48 1771.19 812.46 1748.89 823.54 1726.73C834.61 1704.58 845.55 1682.64 856.66 1660.84C867.76 1639.05 878.86 1617.44 890.17 1595.97C901.49 1574.5 912.89 1553.2 924.55 1532.03C936.2 1510.87 948.02 1489.86 960.08 1468.96C972.15 1448.06 984.43 1427.32 996.94 1406.65C1009.45 1385.97 1022.19 1365.44 1035.12 1344.91C1048.06 1324.38 1061.23 1303.96 1074.55 1283.45C1087.87 1262.93 1101.4 1242.49 1115.05 1221.82C1128.7 1201.15 1142.52 1180.49 1156.44 1159.44C1170.37 1138.4 1184.42 1117.26 1198.58 1095.57C1212.74 1073.88 1225.68 1050.15 1241.38 1029.31C1257.09 1008.47 1274.47 988.84 1292.81 970.54C1311.15 952.24 1330.89 935.18 1351.42 919.52C1371.95 903.85 1393.65 889.45 1416 876.55C1438.35 863.65 1461.67 852.06 1485.5 842.11C1509.33 832.16 1533.98 823.59 1559 816.86C1584.01 810.13 1609.7 804.89 1635.6 801.71C1661.5 798.53 1688.52 799.18 1714.38 797.77C1740.25 796.35 1765.59 794.75 1790.77 793.21C1815.96 791.68 1840.77 790.04 1865.49 788.55C1890.21 787.07 1914.68 785.57 1939.11 784.29C1963.54 783.01 1987.8 781.82 2012.05 780.88C2036.3 779.95 2060.45 779.17 2084.61 778.68C2108.77 778.19 2132.87 777.92 2157 777.92C2181.13 777.92 2205.23 778.19 2229.39 778.68C2253.55 779.17 2277.7 779.95 2301.95 780.88C2326.2 781.82 2350.46 783.01 2374.89 784.29C2399.32 785.57 2423.79 787.07 2448.51 788.55C2473.23 790.04 2498.04 791.68 2523.23 793.21C2548.41 794.75 2573.75 796.35 2599.62 797.77C2625.48 799.18 2652.5 798.53 2678.4 801.71C2704.3 804.89 2729.99 810.13 2755 816.86C2780.02 823.59 2804.67 832.16 2828.5 842.11C2852.33 852.06 2875.65 863.65 2898 876.55C2920.35 889.45 2942.05 903.85 2962.58 919.52C2983.11 935.18 3002.85 952.24 3021.19 970.54C3039.53 988.84 3056.91 1008.47 3072.62 1029.31C3088.32 1050.15 3101.26 1073.88 3115.42 1095.57C3129.58 1117.26 3143.63 1138.4 3157.56 1159.44C3171.48 1180.49 3185.3 1201.15 3198.95 1221.82C3212.6 1242.49 3226.13 1262.93 3239.45 1283.45C3252.77 1303.96 3265.94 1324.38 3278.88 1344.91C3291.81 1365.44 3304.55 1385.97 3317.06 1406.65C3329.57 1427.32 3341.85 1448.06 3353.92 1468.96C3365.98 1489.86 3377.8 1510.87 3389.45 1532.03C3401.11 1553.2 3412.51 1574.5 3423.83 1595.97C3435.14 1617.44 3446.24 1639.05 3457.34 1660.84C3468.45 1682.64 3479.39 1704.58 3490.46 1726.73C3501.54 1748.89 3512.52 1771.19 3523.79 1793.77C3535.05 1816.35 3546.33 1839.1 3558.04 1862.2C3569.74 1885.31 3583.82 1908.38 3594.02 1932.4C3604.21 1956.42 3612.52 1981.29 3619.2 2006.32C3625.87 2031.35 3630.78 2056.98 3634.08 2082.59C3637.38 2108.2 3639 2134.2 3639 2160ZM1690.33 1960A133.33 133.33 0 0 1 1957 1960V2226.67A133.33 133.33 0 0 1 1690.33 2226.67ZM2357 1960A133.33 133.33 0 0 1 2623.67 1960V2226.67A133.33 133.33 0 0 1 2357 2226.67Z"/></symbol>
-    <linearGradient id="gNavyTile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3D7A"/><stop offset=".55" stop-color="#0A1D4A"/><stop offset="1" stop-color="#020A26"/></linearGradient>
-    <linearGradient id="gNavyMark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D8FF"/></linearGradient>
-  </defs>
+  <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
+  <symbol id="d-plane" viewBox="0 0 48 40"><path d="M3 18 45 3 33 37 22 25Z"/><path d="M22 25 45 3M22 25l-2 11 7-6"/></symbol>
+  <symbol id="d-env" viewBox="0 0 48 36"><rect x="3" y="3" width="42" height="30" rx="4"/><path d="M4 6l20 15L44 6"/></symbol>
+  <symbol id="d-cal" viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="29" rx="5"/><path d="M4 16h32M13 3v8M27 3v8"/><path d="M12 24l4 4 9-9"/></symbol>
+  <symbol id="d-code" viewBox="0 0 48 32"><path d="M15 6 4 16l11 10M33 6l11 10-11 10M27 3l-6 26"/></symbol>
+  <symbol id="d-check" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><path d="M11 18.5l5 5 9-10"/></symbol>
+  <symbol id="d-squig" viewBox="0 0 80 16"><path d="M2 9c6-8 12 8 19 0s12-8 19 0 12 8 19 0 12-8 19 0"/></symbol>
+  <symbol id="d-bars" viewBox="0 0 44 36"><path d="M4 33h36"/><rect x="8" y="18" width="7" height="15" rx="2"/><rect x="19" y="10" width="7" height="23" rx="2"/><rect x="30" y="4" width="7" height="29" rx="2"/></symbol>
+  <symbol id="d-cup" viewBox="0 0 40 40"><path d="M7 15h22v9a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z"/><path d="M29 18h3a4 4 0 0 1 0 8h-3M14 4c-2 3 2 5 0 8M21 4c-2 3 2 5 0 8"/></symbol>
 </svg>
 
-<template id="tpl-phone">
-  <div class="pv-dev"><div class="pv">
-    <div class="pv-island"></div>
-    <div class="pv-status"><span>9:41</span><span class="pv-ind"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M2 20h2M7 20v-4M12 20v-8M17 20V8M22 20V4" stroke-width="2.4"/></svg><svg viewBox="0 0 24 24" width="17" height="17"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0" stroke-width="2.2"/><circle cx="12" cy="19.5" r=".8" stroke-width="2.4"/></svg><span class="pv-batt"><i></i></span></span></div>
-    <div class="pv-top"><span class="pv-ib"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h16M4 12h10M4 17h16"/></svg></span><b>Fix checkout total</b><span class="pv-ib"><svg viewBox="0 0 24 24" width="21" height="21"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M17.5 3.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4Z"/></svg></span></div>
-    <div class="pv-scroll">
-      <div class="pv-msg user">The checkout total is wrong, fix it</div>
-      <div class="pv-steps">
-        <div class="pv-step"><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span class="v">Read</span><span class="l">src/cart.ts</span></div>
-        <div class="pv-step"><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span class="v">Edited</span><span class="l">src/cart.ts</span><span class="st"><span class="add">+6</span><span class="del">-2</span></span></div>
-        <div class="pv-step"><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span class="v">Ran</span><span class="l">npm test</span></div>
-      </div>
-      <div class="pv-msg">Fixed. <code>cartTotal</code> was adding the tax twice. All 24 tests pass.</div>
-      <div class="pv-card"><div class="h">Files changed</div><div class="f"><span>src/cart.ts</span></div><div class="h">Checks</div><div class="c">✓ npm test <span>exit 0</span></div></div>
-    </div>
-    <div class="pv-comp">
-      <div class="pv-ctx"><span class="pv-chip"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>shop-web</span><span class="pv-chip">Build</span><span class="pv-pc"><i></i>PC online</span></div>
-      <div class="pv-box"><div class="p">Ask Codeply anything</div>
-        <div class="pv-row"><span class="pv-round"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span class="pv-sw"><span>Chat</span><span class="on">Code</span></span><span class="sp"></span><span class="pv-model">Auto</span><span class="pv-send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></div>
-      </div>
-    </div>
-    <div class="pv-home"></div>
-  </div></div>
-</template>
-
-<template id="tpl-mark">
-  <svg class="m-light" viewBox="560 560 3170 3170" aria-hidden="true"><path fill="#FFFFFF" d="M1690.33 1960A133.33 133.33 0 0 1 1957 1960V2226.67A133.33 133.33 0 0 1 1690.33 2226.67ZM2357 1960A133.33 133.33 0 0 1 2623.67 1960V2226.67A133.33 133.33 0 0 1 2357 2226.67Z"/><use href="#knot" fill="#2F6BFF" width="4295" height="4295"/></svg>
-</template>
-
-<header class="lp-nav" id="nav">
-  <svg class="lp-sprite" width="0" height="0" aria-hidden="true" focusable="false">
-    <symbol id="nv-cli" viewBox="0 0 200 120"><g stroke="#0d0d0d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="27" y="21" width="154" height="90" rx="11" fill="#ff8a3d"/><rect x="19" y="12" width="154" height="90" rx="11" fill="#fff"/><path d="M19 23a11 11 0 0 1 11-11h132a11 11 0 0 1 11 11v14H19z" fill="#2f6bff"/><circle cx="33" cy="25" r="3.4" fill="#ff4d4d" stroke-width="2.4"/><circle cx="45" cy="25" r="3.4" fill="#ff8a3d" stroke-width="2.4"/><circle cx="57" cy="25" r="3.4" fill="#fff" stroke-width="2.4"/><path d="M35 53l13 9-13 9" fill="none" stroke-width="4.5"/><path d="M58 62h32" fill="none" stroke-width="4.5"/><rect x="98" y="51" width="12" height="22" fill="#ff8a3d"/><path d="M35 88h26" fill="none" stroke-width="4"/><path d="M69 88h20" fill="none" stroke="#2f6bff" stroke-width="4.5"/></g></symbol>
-    <symbol id="nv-app" viewBox="0 0 200 120"><g stroke="#0d0d0d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="42" width="168" height="76" rx="11" fill="#ff8a3d"/><path d="M128 4l22 16-8 25h-28l-8-25z" fill="#2f6bff"/><ellipse cx="119" cy="22" rx="3.2" ry="4.6" fill="#0d0d0d" stroke="none"/><ellipse cx="137" cy="22" rx="3.2" ry="4.6" fill="#0d0d0d" stroke="none"/><rect x="16" y="34" width="168" height="76" rx="11" fill="#fff"/><path d="M17.5 50h40v60h-29a11 11 0 0 1-11-11z" fill="#dbe6ff" stroke="none"/><path d="M16 50h168M58 50v59" fill="none" stroke-width="3"/><circle cx="28" cy="42" r="2.8" fill="#ff4d4d" stroke-width="2.2"/><circle cx="38" cy="42" r="2.8" fill="#ff8a3d" stroke-width="2.2"/><circle cx="48" cy="42" r="2.8" fill="#fff" stroke-width="2.2"/><path d="M27 62h20M27 74h14M27 86h18" fill="none" stroke-width="3.5"/><rect x="70" y="58" width="72" height="18" rx="9" fill="#2f6bff"/><rect x="100" y="84" width="76" height="18" rx="9" fill="#ff8a3d"/><ellipse cx="110" cy="35" rx="7.5" ry="5" fill="#2f6bff"/><ellipse cx="146" cy="35" rx="7.5" ry="5" fill="#2f6bff"/></g></symbol>
-    <symbol id="nv-mob" viewBox="0 0 200 120"><g stroke="#0d0d0d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="51" y="12" width="60" height="104" rx="13" fill="#ff8a3d"/><rect x="44" y="6" width="60" height="104" rx="13" fill="#fff"/><path d="M66 15h16" fill="none" stroke-width="3"/><circle cx="58" cy="36" r="6" fill="#ff8a3d" stroke-width="3"/><rect x="50" y="72" width="32" height="13" rx="6.5" fill="#fff" stroke-width="3"/><rect x="60" y="91" width="36" height="13" rx="6.5" fill="#ff8a3d" stroke-width="3"/><path d="M92 16h56a10 10 0 0 1 10 10v18a10 10 0 0 1-10 10H112L92 66l4-12h-4a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z" fill="#2f6bff"/><circle cx="104" cy="35" r="4" fill="#fff" stroke-width="2.4"/><circle cx="120" cy="35" r="4" fill="#fff" stroke-width="2.4"/><circle cx="136" cy="35" r="4" fill="#fff" stroke-width="2.4"/><circle cx="46" cy="10" r="7" fill="#ff4d4d"/></g></symbol>
-  </svg>
-  <div class="lp-shell" id="lpShell">
-    <div class="lp-bar">
-      <a class="lp-brand" href="/" aria-label="Codeply home"><span class="mark" data-mark></span>Codeply</a>
-      <nav class="lp-links" aria-label="Main">
-        <button type="button" class="lp-dd" data-panel="products" aria-expanded="false">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button>
-        <a href="/wisp">Wisp</a>
-        <a href="/apps">Apps</a>
-        <a href="/docs">Docs</a>
-        <a href="/changelog">Changelog</a>
-      </nav>
-      <a class="lp-cta" href="/download">Download</a>
-      <button type="button" class="lp-burger" data-panel="menu" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
-    </div>
-    <div class="lp-panels">
-      <div class="lp-panel" data-for="products">
-        <div class="lp-pgrid">
-          <a class="lp-pcard" href="/cli"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-cli"/></svg><b>CLI</b><span>Codeply in your terminal</span></a>
-          <a class="lp-pcard" href="/codeply"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-app"/></svg><b>Codeply app</b><span>Your agent on the desktop</span></a>
-          <a class="lp-pcard" href="/mobile"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-mob"/></svg><b>Mobile</b><span>Talk to it from anywhere</span></a>
-        </div>
-      </div>
-      <div class="lp-panel lp-mpanel" data-for="menu">
-        <div class="lp-mprod"><a class="lp-mcard" href="/cli"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-cli"/></svg><span><b>CLI</b><small>Codeply in your terminal</small></span></a><a class="lp-mcard" href="/codeply"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-app"/></svg><span><b>Codeply app</b><small>Your agent on the desktop</small></span></a><a class="lp-mcard" href="/mobile"><svg class="lp-ill" viewBox="0 0 200 120" aria-hidden="true"><use href="#nv-mob"/></svg><span><b>Mobile</b><small>Talk to it from anywhere</small></span></a></div>
-        <div class="lp-mlinks">
-          <a href="/wisp">Wisp</a><a href="/apps">Apps</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a>
-        </div>
-        <div class="lp-mfoot"><a href="/download" class="lp-cta wide">Download Codeply</a></div>
-      </div>
+<!-- NAV: full width at the top, a floating pill once you scroll -->
+<header class="nv" id="nv">
+  <div class="nv-in">
+    <a class="brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a>
+    <nav class="nv-links" aria-label="Main"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a></nav>
+    <div class="nv-end">
+      <a class="nv-text" href="/about">About</a>
+      <a class="pill pill-ink" href="/download">Download</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
     </div>
   </div>
-  <button id="menuBtn" hidden aria-hidden="true" tabindex="-1"></button>
-  <nav id="mnav" hidden aria-hidden="true"></nav>
 </header>
+<nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
 
-<main id="top">
-  <section class="lp-hero" id="lpHero">
-    <div class="lp-sky" aria-hidden="true">
-      <img class="lp-cl c1" data-depth="-60" src="/assets/site/lp/cloud-a.webp" alt="">
-      <img class="lp-cl c3" data-depth="-30" src="/assets/site/lp/cloud-a.webp" alt="">
-      <img class="lp-cl c4" data-depth="-90" src="/assets/site/lp/cloud-a.webp" alt="">
-    </div>
+<main>
 
-    <div class="lp-ride" data-depth="-150" aria-hidden="true">
-      <div class="lp-ride-in">
-        <img class="lp-ride-cloud" src="/assets/site/lp/cloud-a.webp" alt="">
-        <button type="button" class="lp-buddy" id="lpBuddy" tabindex="-1" aria-hidden="true">
-          <span class="lp-bubble" id="lpBubble">Already on it!</span>
-          <span class="lp-buddy-in"><span data-wisp="sm" data-mood="happy"></span></span>
-        </button>
-      </div>
+<!-- HERO: a wall of nature, with the app sitting in front of it -->
+<section class="y2-hero">
+  <div class="y2-top">
+    <img src="/assets/site/v4/nature2/hero-lake.webp" alt="A turquoise mountain lake under a blue sky">
+    <div class="y2-hc">
+      <span class="y2-eyebrow">Your personal AI companion</span>
+      <h1>Step away.<br>Yune’s on it.</h1>
+      <p>The cab, the inbox, the bookings, the code. Handled before you even ask.</p>
+      <div class="hero-ctas center"><a class="pill pill-white" href="/download">Download Yune</a><a class="pill pill-glass" href="#how">See how it works</a></div>
     </div>
-
-    <div class="lp-wrap lp-hero-in">
-      <a class="lp-badge lp-in" style="--d:0" href="/changelog#v3"><span class="lp-new">New</span>Codeply 3.0 is out<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <h1 class="lp-lines"><span class="ln"><span style="--i:0">AI that’s already</span></span><span class="ln"><span style="--i:1">on it.</span></span></h1>
-      <p class="lp-lede lp-in" style="--d:4">Codeply handles it all: inbox, calendar, business, code. Close the laptop. It keeps going.</p>
-      <div class="lp-ctas lp-in" style="--d:5">
-        <a class="lp-btn" href="/download" id="dl-hero"><svg class="os-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.6 10.4 4.6v7H3zM11.4 4.4 21 3v8.6h-9.6zM3 12.6h7.4v7L3 18.5zM11.4 12.6H21V21l-9.6-1.3z"/></svg><span id="dl-label">Download</span></a>
-        <a class="lp-btn ghost" href="#film"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg>Watch the film</a>
-      </div>
-    </div>
-
-    <div class="lp-wrap lp-stage lp-in" style="--d:6">
-      <div class="lp-tilt">
-        <div class="lp-win">
-          <div class="scaler" data-w="1280"><div class="lp-app" role="img" aria-label="The Codeply 3.0 home screen: a new chat, recent activity, usage and pull requests">
-  <div class="la-wall" aria-hidden="true"></div>
-  <aside class="la-side">
-    <div class="la-bar"><i class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></i><i class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16"/></svg></i><i class="ic"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></i><i class="ic dim"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></i></div>
-    <div class="la-brand"><span class="la-logo" data-wisp="sm"></span><b>Codeply</b><i class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></i></div>
-    <nav class="la-nav">
-      <span><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>New chat</span>
-      <span><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>Open project</span>
-      <span><svg viewBox="0 0 24 24"><path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/></svg>Tasks</span>
-      <span><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 20a6.5 6.5 0 0 0-3-5.5"/></svg>Specialists</span>
-    </nav>
-    <div class="la-grp"><div class="la-gh"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>This Computer<em>+</em></div>
-      <span>Plan my week</span><span>Summarize today’s inbox</span><span>Draft the launch thread</span><span>Book flights to Lisbon</span></div>
-    <div class="la-grp"><div class="la-gh"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4.75 4.75 0 0 1-.5 9.5Z"/></svg>Cloud<em>+</em></div>
-      <span>Morning briefing</span><span>Weekly report for the team</span><span>Track my package</span></div>
-    <div class="la-grp"><div class="la-gh"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>launch-site<em>+</em></div>
-      <span class="on">Pricing page with three tiers</span><span>Fix the onboarding crash</span><span>Write release notes</span></div>
-    <div class="la-me"><span class="la-av">YO</span><b>you@yourmail.com</b><i class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></i></div>
-  </aside>
-  <main class="la-main">
-    <div class="la-top"><i class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><span class="sp"></span><i class="ic"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></i><i class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg></i><i class="ic"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></i></div>
-    <div class="la-center">
-      <div class="la-mascot" data-wisp="sm" data-mood="happy"></div>
-      <h4>What should we build in <u>launch-site</u>?</h4>
-      <div class="la-comp">
-        <div class="la-ctx"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>launch-site</div>
-        <div class="la-box"><div class="la-in"><span class="la-ph">Ask Codeply anything, or type / for commands</span><span class="la-typed" id="laTyped"></span></div>
-          <div class="la-row"><i class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></i><span class="la-appr"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6Z"/><path d="M9 12l2 2 4-4"/></svg>Approve manually</span><span class="sp"></span><span class="la-model">Sonnet 5.5<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span><span class="la-send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></div>
-        </div>
-      </div>
-      <div class="la-cards">
-        <div class="la-card la-act"><div class="la-ch"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Activity</div><div class="la-heat" id="laHeat"></div><div class="la-cf"><span>227 active days · 3.6b tokens</span><span>Last 12 months</span></div></div>
-        <div class="la-card la-recent"><div class="la-ch"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Recent chats</div>
-          <div class="la-rc"><b>Pricing page with three tiers</b><small>51 min ago</small></div><div class="la-rc"><b>Plan my week</b><small>1 h ago</small></div><div class="la-rc"><b>Summarize today’s inbox</b><small>yesterday</small></div><div class="la-more">63 more</div></div>
-        <div class="la-card la-total"><div class="la-ch"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Total</div><div class="la-big"><b data-count="3.6" data-suffix="b">3.6b</b><small>tokens</small></div><span class="la-btn">Open usage<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        <div class="la-card la-prs"><div class="la-ch"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V11a3 3 0 0 0-3-3h-4"/></svg>Pull requests</div>
-          <div class="la-pr"><svg class="pu" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V11a3 3 0 0 0-3-3h-4"/></svg><b>Admin dashboard: pro…</b><small>2 days ago</small></div>
-          <div class="la-pr"><svg class="gr" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V11a3 3 0 0 0-3-3h-4"/></svg><b>Local intelligence: cont…</b><small>2 days ago</small></div></div>
-        <div class="la-card la-month"><div class="la-ch"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>This month</div>
-          <div class="la-nums"><div><b class="b1">152</b><small>chats</small></div><div><b class="b2">436m</b><small>tokens</small></div></div>
-          <div class="la-bars"><i style="--h:.35"></i><i style="--h:.55"></i><i style="--h:.4"></i><i style="--h:.75"></i><i style="--h:.6"></i><i style="--h:.9"></i><i style="--h:.7"></i><span></span></div></div>
-      </div>
-    </div>
-  </main>
-</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="lp-logos" role="img" aria-label="Works with the models you already use, including OpenAI, Claude, Gemini, Meta, Mistral, DeepSeek, xAI, Qwen, Perplexity, Ollama and more">
-    <p>Works with the models you already use</p>
-    <div class="lp-lrow"><div class="lp-ltrack" id="lpLogos"></div></div>
   </div>
-
-  <section class="lp-say" id="say">
-    <div class="lp-wrap">
-      <p class="lp-fill" id="lpFill">You ask once. Wisp picks the right specialist, does the work on your PC, checks it in a real browser, keeps going when you close the laptop, and calls you when a decision is yours.</p>
-    </div>
-  </section>
-
-  <section class="lp-day" id="day">
-    <div class="lp-day-pin">
-      <div class="lp-wrap lp-day-in">
-        <div class="lp-day-copy">
-          <span class="lp-kicker">A day with Codeply</span>
-          <h2>Your day,<br>already handled</h2>
-          <ol class="lp-steps">
-            <li class="on"><b>09:00</b><div><strong>You ask once</strong><p>Wisp picks the right specialist for the job and gets going.</p></div></li>
-            <li><b>13:00</b><div><strong>It keeps going</strong><p>Close the laptop. The run moves to the cloud and opens a pull request.</p></div></li>
-            <li><b>17:30</b><div><strong>It calls for a yes</strong><p>When a decision is yours, Wisp rings your phone. Talk it through, then get on with your day.</p></div></li>
-          </ol>
-        </div>
-        <div class="lp-day-stage">
-          <div class="lp-scene s0 on">
-            <div class="lp-scene-pad"><div class="mk cw" id="makeCard" aria-hidden="true">
-              <div class="mk-lab">Ask Wisp</div>
-              <div class="mk-box"><span class="mk-in" id="mkIn"></span><span class="mk-send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></div>
-              <div class="mk-bot" id="mkBot"><span class="mk-av" id="mkAv"></span><div><b id="mkName"></b><span id="mkRole"></span><div class="mk-tags"><i>Picked by Wisp</i><i>Checks its work</i></div></div></div>
-              <div class="mk-presets lp-roster"><span><i data-wisp="sm" data-shape="hexagon" data-color="#12b39a"></i>Frontend</span><span><i data-wisp="sm" data-shape="circle" data-color="#ff6fa3"></i>Emma</span><span><i data-wisp="sm" data-shape="square" data-color="#f29a2e"></i>Testing</span><span><i data-wisp="sm" data-shape="star" data-color="#8a63ff"></i>Calendar</span></div>
-            </div></div>
+  <div class="y2-app rv" aria-hidden="true">
+    <span class="y2-peek" data-wisp="lg"></span>
+    <div class="y2-win">
+      <div class="tv-bar"><i></i><i></i><i></i><span>Yune</span></div>
+      <div class="y2-body">
+        <aside class="y2-side">
+          <div class="y2-new">+ New task</div>
+          <small>Today</small>
+          <div class="y2-it on"><span data-wisp="sm"></span>Trip to Lisbon</div>
+          <div class="y2-it"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span>Mum’s birthday</div>
+          <div class="y2-it"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span>Fix the checkout bug</div>
+          <small>Scheduled</small>
+          <div class="y2-it"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span>Weekly report · Fri 9:00</div>
+          <div class="y2-team"><small>Your specialists</small><div><span data-wisp="sm"></span><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span></div></div>
+        </aside>
+        <div class="y2-main">
+          <div class="y2-time">Today, 6:40</div>
+          <div class="y2-a"><span data-wisp="sm"></span><p>Morning. Your flight leaves at 9:40, so I sorted a few things while you slept.</p></div>
+          <div class="y2-work">
+            <div class="y2-wh"><i class="live"></i>Done before you woke up<em>no prompt needed</em></div>
+            <div class="rb-l done">Cab booked for 7:15, room for two bags</div>
+            <div class="rb-l done">Checked in · window seat, like always</div>
+            <div class="rb-l done">Moved your 8:00 call to Friday</div>
+            <div class="rb-l now">Watching traffic on the way…</div>
           </div>
-          <div class="lp-scene s1"><div class="pv-wrap" data-pv="cloud" aria-hidden="true" style="--s:.68"></div></div>
-          <div class="lp-scene s2"><div class="pv-wrap" data-pv="call" aria-hidden="true" style="--s:.68"></div></div>
+          <div class="y2-ok"><div><small>Yune wants to send</small><b>Text Sam: “Landing at 12:50. Lunch at 2?”</b></div><div class="y2-btns"><span>Not now</span><span class="y">Send</span></div></div>
+          <div class="y2-box">Talk to Yune…<span class="mode"><i class="on">Chat</i><i>Code</i></span></div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="lp-hl" id="what">
-    <div class="lp-hl-pin">
-    <div class="lp-wrap">
-      <div class="lp-head">
-        <div><span class="lp-kicker">What it does</span><h2>One agent,<br>everywhere you work</h2></div>
-        <p>One account across your desktop, your terminal and your phone. Same memory, same specialists, same rules.</p>
-      </div>
-    </div>
-    <div class="lp-rail-view"><div class="lp-rail" id="lpRail" aria-label="Highlights">
-      <article class="lp-tile t-proof">
-        <p class="lp-tcap"><b>It checks its own work.</b> It opens what it changed in a real browser, reads back errors and failed requests, and fixes them before it says done.</p>
-        <div class="lp-tvis"><div class="lp-chat ap sent did answered changed" aria-hidden="true">
-          <div class="ap-u">The checkout total is wrong, fix it</div>
-          <div class="ap-did"><i data-wisp="sm"></i><span class="t">Opened 2 pages, read 1 file, edited 2 files, ran 4 checks <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></div>
-          <div class="ap-a"><p>Fixed. <b>cartTotal</b> was adding the tax twice.</p><ul>
-            <li class="on"><b>Before:</b> the checkout page threw <code>total is undefined</code> and the cart request failed with a 404.</li>
-            <li class="on"><b>Checked:</b> I opened checkout in a real browser again. No console errors, no failed requests.</li>
-            <li class="on"><b>Tests:</b> all 24 pass.</li></ul>
-            <div class="ap-chg"><span>Changed 2 files <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span><em><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Undo</em></div></div>
+<!-- MODELS -->
+<section class="strip" aria-label="Works with the models you already use">
+  <span><img src="/assets/logos/openai.svg" alt="">OpenAI</span>
+  <span><img src="/assets/logos/claude.svg" alt="">Claude</span>
+  <span><img src="/assets/logos/gemini.svg" alt="">Gemini</span>
+  <span><img src="/assets/logos/mistral.svg" alt="">Mistral</span>
+  <span><img src="/assets/logos/deepseek.svg" alt="">DeepSeek</span>
+  <span><img src="/assets/logos/ollama.svg" alt="">Ollama</span>
+</section>
+
+<!-- ALWAYS THERE, WITHOUT BEING ASKED -->
+<section class="sec">
+  <h2 class="t-c rv">Always there, without being asked</h2>
+  <p class="sub t-c rv d1">Yune keeps an eye on what’s coming and handles it in the background. You get on with your day, and say yes when it matters.</p>
+  <div class="y2-out">
+    <figure class="y2-card rv">
+      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/forest-fog.webp" alt="" style="object-position:50% 50%">
+        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>On a hike</span><span class="y2-ago">Now</span>
+        <div class="y2-chip">
+          <div class="y2-ch-h"><span data-wisp="sm"></span><b>Yune</b><span class="y2-st">Done</span></div>
+          <div class="y2-ch-l">Rain from 4pm, so your pickup is now 3:30</div><div class="y2-ch-l">Driver knows which trailhead</div>
         </div></div>
-      </article>
-      <article class="lp-tile t-cli">
-        <p class="lp-tcap"><b>It’s in your terminal.</b> One line to install, then ask in plain English. Same agent, same memory.</p>
-        <div class="lp-tvis"><div class="lp-cli"><div data-cli></div></div></div>
-      </article>
-      <article class="lp-tile t-phone">
-        <p class="lp-tcap"><b>It’s on your phone.</b> Start a run, see what changed and merge it from anywhere, even with the PC off.</p>
-        <div class="lp-tvis"><div class="pv-wrap" data-pv="chat" aria-hidden="true" style="--s:.66"></div></div>
-      </article>
-      <article class="lp-tile t-team">
-        <p class="lp-tcap"><b>Wisp brings in a specialist.</b> Real agents with their own face and colour. Talk to any of them with @Name. <a href="/specialists">Meet the team</a></p>
-        <div class="lp-tvis"><div class="lp-team" aria-hidden="true">
-          <div class="lp-lead"><i data-wisp="sm"></i><b>Wisp</b></div>
-          <div class="lp-mate m1"><i data-wisp="sm" data-shape="hexagon" data-color="#12b39a"></i><b>Frontend</b></div>
-          <div class="lp-mate m2"><i data-wisp="sm" data-shape="circle" data-color="#ff6fa3"></i><b>Emma</b></div>
-          <div class="lp-mate m3"><i data-wisp="sm" data-shape="square" data-color="#f29a2e"></i><b>Testing</b></div>
-          <div class="lp-mate m4"><i data-wisp="sm" data-shape="star" data-color="#8a63ff"></i><b>Calendar</b></div>
+      <h3>It plans around your day</h3><p>It saw the weather before you did.</p>
+    </figure>
+    <figure class="y2-card rv d1">
+      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/lake-mist.webp" alt="" style="object-position:50% 50%">
+        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>At sunrise</span><span class="y2-ago">Before coffee</span>
+        <div class="y2-chip">
+          <div class="y2-ch-h"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><b>Inbox</b><span class="y2-st">Done</span></div>
+          <div class="y2-ch-l">42 emails sorted</div><div class="y2-ch-l">3 replies written in your voice</div>
         </div></div>
-      </article>
-    </div></div>
-    <div class="lp-pager" aria-label="Highlights controls">
-      <div class="lp-dots" id="lpDots"><button type="button" aria-label="It checks its own work"><i></i></button><button type="button" aria-label="It’s in your terminal"><i></i></button><button type="button" aria-label="It’s on your phone"><i></i></button><button type="button" aria-label="Wisp brings in a specialist"><i></i></button></div>
-    </div>
-    </div>
-  </section>
+      <h3>It clears the busywork</h3><p>Your inbox is calm before you are up.</p>
+    </figure>
+    <figure class="y2-card rv d2">
+      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/mountains-fog.webp" alt="" style="object-position:50% 45%">
+        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Off the grid</span><span class="y2-ago">Sunday</span>
+        <div class="y2-chip">
+          <div class="y2-ch-h"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span><b>Research</b><span class="y2-st wait">Needs your yes</span></div>
+          <div class="y2-ch-l">Mum’s birthday is Sunday</div><div class="y2-ch-l">Her favourite flowers, ready to order</div>
+        </div></div>
+      <h3>It remembers what matters</h3><p>The dates, the details, the people you love.</p>
+    </figure>
+  </div>
+</section>
 
-  <section class="lp-film" id="film">
-    <div class="lp-wrap">
-      <div class="lp-film-head">
-        <h2 class="rv">Say <em>hi</em> to Codeply</h2>
-        <p class="rv d1">One minute on everything new in Codeply 3.0.</p>
+<!-- A COMPANION THAT GROWS WITH YOU -->
+<section class="sec">
+  <h2 class="t-c rv">A companion that grows with you</h2>
+  <p class="sub t-c rv d1">The longer you use Yune, the more it understands, and the less you have to ask.</p>
+  <div class="yes3">
+    <article class="rv">
+      <div class="y-v" aria-hidden="true">
+        <div class="y2-mini">
+          <div class="y2-mh"><span data-wisp="sm"></span><b>What Yune knows about you</b></div>
+          <div class="y2-mem"><i style="--c:#2f6bff"></i>Window seat, every time</div>
+          <div class="y2-mem"><i style="--c:#4bbf63"></i>Oat milk, no sugar</div>
+          <div class="y2-mem"><i style="--c:#e8649a"></i>Gym on Tue and Thu, before work</div>
+          <div class="y2-mem new"><i style="--c:#6a57f5"></i>Ana doesn’t eat mushrooms<em>Just learned</em></div>
+        </div>
       </div>
-      <div class="lp-grow" id="lpGrow">
-        <div class="stage film-stage">
-          <div class="fwin" id="hello">
-            <div class="fw-bar"><span class="mark" data-mark></span><span class="fw-t">codeply-3.0.mp4</span><span class="fw-ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10"><path d="M0 5h10"/></svg></i><i><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1.5"/></svg></i><i><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></span></div>
-            <div class="fw-body">
-              <video id="helloVid" src="/assets/site/launch-3.mp4" poster="/assets/site/launch-3-poster.webp" preload="none" playsinline></video>
-              <div class="fw-play" id="playArea"><button class="fw-pill" id="play" type="button" aria-label="Play the Codeply 3.0 film, 1 minute"><span class="lp-play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg></span>Play the film</button></div>
-            </div>
+      <h3>It remembers you</h3>
+      <p>What you like, what you don’t, how you write and who matters to you. It picks it up as you go, and you can see and change all of it.</p>
+    </article>
+    <article class="rv d1">
+      <div class="y-v" aria-hidden="true">
+        <div class="y2-mini">
+          <div class="y2-mh"><span data-wisp="sm" data-shape="cloud" data-color="#14b8a6"></span><div><b>Trip Planner</b><small>New specialist</small></div><span class="y2-st">Ready</span></div>
+          <div class="y2-kv"><small>Knows</small>Your budget, the airlines you like, window seats</div>
+          <div class="y2-kv"><small>Can</small>Search flights, hold seats, book hotels</div>
+          <div class="y2-kv"><small>Asks first</small>Before paying for anything</div>
+        </div>
+      </div>
+      <h3>It builds specialists</h3>
+      <p>Need help with something new? Yune sets up a specialist for it, with its own skills and memory, and puts it to work.</p>
+    </article>
+    <article class="rv d2">
+      <div class="y-v" aria-hidden="true">
+        <div class="y2-mini">
+          <div class="y2-mh"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><b>On your schedule</b></div>
+          <div class="y2-sch"><div><b>Morning brief</b><small>Every day · 7:30</small></div><span class="y2-tg on"></span></div>
+          <div class="y2-sch"><div><b>Weekly report</b><small>Fridays · 9:00</small></div><span class="y2-tg on"></span></div>
+          <div class="y2-sch"><div><b>Check in before trips</b><small>The night before you fly</small></div><span class="y2-tg on"></span></div>
+          <div class="y2-sch"><div><b>Rent reminder</b><small>1st of the month</small></div><span class="y2-tg"></span></div>
+        </div>
+      </div>
+      <h3>It runs on your schedule</h3>
+      <p>Morning briefs, weekly reports, a check before every trip. Set it once and Yune shows up on time, every time.</p>
+    </article>
+  </div>
+</section>
+
+<!-- EVERYTHING IN ONE PLACE (interactive) -->
+<section class="sec" id="tour">
+  <div class="tour">
+    <div class="tour-v rv" aria-hidden="true">
+      <div class="flat y2-ph"><img src="/assets/site/v4/nature/mountain.webp" alt="" style="object-position:50% 40%"></div>
+      <div class="tv-win">
+        <div class="tv-bar"><i></i><i></i><i></i><span>Yune</span></div>
+        <div class="tv-body">
+          <div class="pane on" data-pane="inbox">
+            <div class="pn-h"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span>Inbox<em>42 sorted</em></div>
+            <div class="ml"><span class="av" style="--c:#e8649a">L</span><div><b>Landlord</b><small>Boiler service on Thursday?</small></div><em class="tg ask">Draft ready</em></div>
+            <div class="ml"><span class="av" style="--c:#f08a3c">A</span><div><b>Airline</b><small>Your booking is confirmed</small></div><em class="tg">Filed</em></div>
+            <div class="ml"><span class="av" style="--c:#2f6bff">S</span><div><b>Sam from Acme</b><small>Can we move the demo to 3pm?</small></div><em class="tg ok">Moved</em></div>
           </div>
+          <div class="pane" data-pane="code">
+            <div class="pn-h"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span>Frontend<em>launch-site</em></div>
+            <div class="diff"><div class="rm">−  const total = price + tax + tax</div><div class="ad">+  const total = price + tax</div></div>
+            <div class="ck"><i>✓</i>Opened checkout in a real browser</div>
+            <div class="ck"><i>✓</i>No console errors</div>
+            <div class="ck"><i>✓</i>24 tests pass</div>
+          </div>
+          <div class="pane" data-pane="research">
+            <div class="pn-h"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span>Research<em>Friday</em></div>
+            <div class="opt"><b>09:40 · Direct</b><small>2 h 35 m · $342</small><em class="tg ok">Best</em></div>
+            <div class="opt"><b>12:15 · Direct</b><small>2 h 40 m · $379</small></div>
+            <div class="opt"><b>07:05 · 1 stop</b><small>4 h 10 m · $298</small></div>
+          </div>
+          <div class="pane" data-pane="cloud">
+            <div class="pn-h"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span>Backend<em>Cloud · 6 min</em></div>
+            <div class="rb-l done">Read 12 files</div><div class="rb-l done">Edited 4 files <span class="add">+117</span> <span class="del">−6</span></div><div class="rb-l done">Ran the tests</div><div class="rb-l now">Opening a pull request…</div>
+          </div>
+          <div class="pane pane-cli" data-pane="cli"><div data-cli="short"></div></div>
         </div>
       </div>
     </div>
-  </section>
-
-  <section class="lp-sec" id="trust">
-    <div class="lp-wrap">
-      <div class="lp-head">
-        <div><span class="lp-kicker">Built to be trusted</span><h2>Nothing happens<br>without your yes</h2></div>
-        <p>Codeply works on your real files, inbox and accounts, so every step is in the open and every change can be undone.</p>
-      </div>
-      <div class="lp-trust">
-        <article class="lp-tc rv">
-          <div class="lp-tstage" aria-hidden="true">
-            <div class="lp-perm back"><div class="lp-perm-h"><span>Run</span><b>npm test</b><em class="ok">Allowed</em></div></div>
-            <div class="lp-perm">
-              <div class="lp-perm-h"><span>Wisp wants to edit</span><b>src/cart.ts</b></div>
-              <div class="lp-diff"><div class="rm"><i>-</i>const total = price + tax + tax</div><div class="ad"><i>+</i>const total = price + tax</div></div>
-              <div class="lp-perm-b"><span>Deny</span><span class="yes">Allow</span></div>
-            </div>
-          </div>
-          <b>It asks first</b>
-          <p>Every write, edit and command waits for your yes, with the change in front of you. Undo a whole message in one click.</p>
-        </article>
-        <article class="lp-tc rv d1">
-          <div class="lp-tstage" aria-hidden="true">
-            <div class="lp-checks">
-              <div class="lp-checks-h"><span>Checked before it said done</span><em>4 of 4</em></div>
-              <div class="lp-check"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg><span>Opened</span><b>localhost:5173/checkout</b></div>
-              <div class="lp-check"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg><span>Console</span><b>No errors</b></div>
-              <div class="lp-check"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg><span>Network</span><b>No failed requests</b></div>
-              <div class="lp-check"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg><span>Tests</span><b>24 passed</b></div>
-            </div>
-          </div>
-          <b>It shows its proof</b>
-          <p>It opens what it changed in a real browser and reads back real errors before it calls the task done.</p>
-        </article>
-        <article class="lp-tc rv d2">
-          <div class="lp-tstage" aria-hidden="true">
-            <div class="lp-pick">
-              <div class="lp-pick-row on"><div><b>Haze 2</b><small>Auto, picks a model for each step</small></div><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></div>
-              <div class="lp-pick-row"><b>Claude Opus 5.5</b><small>Anthropic</small></div>
-              <div class="lp-pick-row"><b>GPT-6 Astra</b><small>OpenAI</small></div>
-              <div class="lp-pick-row"><b>Gemini 4 Argon</b><small>Google</small></div>
-              <div class="lp-pick-row"><b>Local model</b><small>On your PC</small></div>
-            </div>
-          </div>
-          <b>Your models, or ours</b>
-          <p>Haze 2 picks the right model for each step, or bring OpenAI, Claude, Gemini or a model on your own PC.</p>
-        </article>
+    <div class="tour-c">
+      <h2 class="rv">Everything in one place</h2>
+      <p class="sub rv d1">Choose one to see it in Yune.</p>
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-tab="inbox" role="tab"><i class="ti" style="--c:#4bbf63"><svg viewBox="0 0 24 24"><path d="M4 7h16v11H4zM4 7l8 6 8-6"/></svg></i><span><b>Inbox and calendar</b><small>Sorted, drafted, booked</small></span></button>
+        <button class="tab" data-tab="code" role="tab"><i class="ti" style="--c:#e8649a"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i><span><b>Code that checks itself</b><small>Opened in a real browser</small></span></button>
+        <button class="tab" data-tab="research" role="tab"><i class="ti" style="--c:#6a57f5"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></i><span><b>Research</b><small>Options, compared for you</small></span></button>
+        <button class="tab" data-tab="cloud" role="tab"><i class="ti" style="--c:#f08a3c"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.6 1.5A3.3 3.3 0 0 1 17.5 18Z"/></svg></i><span><b>Keeps going in the cloud</b><small>Even with the laptop closed</small></span></button>
+        <button class="tab" data-tab="cli" role="tab"><i class="ti" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><path d="M5 7l5 5-5 5M12 18h7"/></svg></i><span><b>Yune Code</b><small>The same agent in your terminal</small></span></button>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="lp-sec lp-faq" id="faq">
-    <div class="lp-wrap lp-faq-in">
-      <div><span class="lp-kicker">FAQ</span><h2>Questions,<br>answered</h2></div>
-      <div class="faq" id="faqList"></div>
-    </div>
-  </section>
+<!-- HOW IT WORKS -->
+<section class="sec" id="how">
+  <h2 class="t-c rv">How it works</h2>
+  <p class="sub t-c rv d1">One companion who knows you, with a team of specialists behind it.</p>
+  <div class="steps">
+    <article class="rv">
+      <div class="st-v" aria-hidden="true"><b class="num">1</b>
+        <div class="bub u">Ana’s coming Friday. She doesn’t eat mushrooms</div>
+        <div class="bub a"><span data-wisp="sm"></span>Noted. I’ll remember.</div>
+      </div>
+      <h3>Just live your life</h3>
+      <p>Talk to Yune like a friend, or don’t. It learns from what you share and the apps you connect.</p>
+    </article>
+    <article class="rv d1">
+      <div class="st-v" aria-hidden="true"><b class="num">2</b>
+        <div class="pick"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><div><b>Flight on Friday</b><small>Spotted in your inbox</small></div></div>
+        <div class="pick dim"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span><div><b>Dinner with Ana</b><small>Spotted in your calendar</small></div></div>
+      </div>
+      <h3>It notices</h3>
+      <p>A flight, a birthday, a bill that’s due. Yune sees what’s coming before you do.</p>
+    </article>
+    <article class="rv d2">
+      <div class="st-v" aria-hidden="true"><b class="num">3</b>
+        <div class="runbox"><div class="rb-h"><i class="live"></i>In the cloud</div>
+          <div class="rb-l done">Booked a cab for 7:15</div><div class="rb-l done">Checked you in</div><div class="rb-l now">Finding a table, no mushrooms…</div></div>
+      </div>
+      <h3>It gets it done</h3>
+      <p>The right specialist takes it from there, even with your laptop closed.</p>
+    </article>
+    <article class="rv d3">
+      <div class="st-v" aria-hidden="true"><b class="num">4</b>
+        <div class="ok-card"><small>Yune wants to send</small><b>Table for 2, Friday 8pm</b><div class="ok-b"><span>Not now</span><span class="y">Send</span></div></div>
+      </div>
+      <h3>You say yes</h3>
+      <p>Anything that matters waits for you. One click and it’s done.</p>
+    </article>
+  </div>
+</section>
 
-  <section class="lp-final">
-    <div class="lp-sky" aria-hidden="true">
-      <img class="lp-cl f1" src="/assets/site/lp/cloud-a.webp" alt="" loading="lazy">
-      <img class="lp-cl f2" src="/assets/site/lp/cloud-a.webp" alt="" loading="lazy">
-      <img class="lp-cl f3" src="/assets/site/lp/cloud-a.webp" alt="" loading="lazy">
+<!-- TEAM -->
+<section class="sec" id="team">
+  <h2 class="t-c rv">Meet your team</h2>
+  <p class="sub t-c rv d1">Specialists with their own face and colour. Talk to any of them with @Name, or let Yune build a new one for whatever you need.</p>
+  <div class="crew">
+    <article class="mate lead rv"><div class="mt-v" style="--bg:#dfe8ff"><span data-wisp="lg" data-mood="neutral"></span></div><b>Yune</b><small>YOUR COMPANION</small><p>Knows you best. Picks who does what and keeps you posted.</p></article>
+    <article class="mate rv d1"><div class="mt-v" style="--bg:#ffe1ec"><span data-wisp="lg" data-shape="triangle" data-color="#e8649a"></span></div><b>Frontend</b><small>BUILDS IT</small><p>Pages, screens and anything you can click.</p></article>
+    <article class="mate rv d2"><div class="mt-v" style="--bg:#ffe8d6"><span data-wisp="lg" data-shape="cloud" data-color="#f08a3c"></span></div><b>Backend</b><small>WIRES IT UP</small><p>Data, accounts, limits and the plumbing behind it.</p></article>
+    <article class="mate rv d3"><div class="mt-v" style="--bg:#dff3e3"><span data-wisp="lg" data-shape="circle" data-color="#4bbf63"></span></div><b>Inbox</b><small>ANSWERS MAIL</small><p>Sorts, drafts and books, then waits for your OK.</p></article>
+    <article class="mate rv d4"><div class="mt-v" style="--bg:#e6e1ff"><span data-wisp="lg" data-shape="square" data-color="#6a57f5"></span></div><b>Research</b><small>FINDS THINGS</small><p>Venues, flights, facts and options, compared.</p></article>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec" id="products">
+  <h2 class="t-c rv">Yune and Yune Code</h2>
+  <p class="sub t-c rv d1">The app for your whole day, and Code for your terminal. One account, one memory, the same team.</p>
+  <div class="prods">
+    <article class="prod rv">
+      <div class="pd-v" aria-hidden="true">
+        <div class="flat y2-ph"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" style="object-position:50% 50%"></div>
+        <span class="pd-on">On Windows and macOS</span>
+        <div class="pd-win"><div class="tv-bar"><i></i><i></i><i></i></div><div class="pd-in"><span data-wisp="md" data-mood="neutral"></span><b>What should we do today?</b><div class="pd-box">Ask Yune anything<span class="mode"><i class="on">Chat</i><i>Code</i></span></div></div></div>
+      </div>
+      <div class="pd-c">
+        <h3>Yune</h3>
+        <span class="lbl">THE APP · CHAT AND CODE</span>
+        <ul><li>Chat mode for your day: email, plans, bookings and rides</li><li>Code mode that builds and fixes real projects</li><li>Specialists and schedules that work on their own</li><li>Keeps going in the cloud when you leave</li></ul>
+        <a class="pill pill-ink" href="/download">Download Yune</a>
+      </div>
+    </article>
+    <article class="prod rv d1">
+      <div class="pd-v" aria-hidden="true">
+        <div class="flat y2-ph dim"><img src="/assets/site/v4/nature2/redwoods.webp" alt="" style="object-position:50% 50%"></div>
+        <span class="pd-on">In your terminal</span>
+        <div class="pd-cli"><div data-cli="short"></div></div>
+      </div>
+      <div class="pd-c">
+        <h3>Yune Code</h3>
+        <span class="lbl">FOR YOUR TERMINAL</span>
+        <ul><li>A serious coding agent, in plain English</li><li>Reads your code, edits and runs it</li><li>Same account and memory as the Yune app</li><li>Asks before every change</li></ul>
+        <a class="pill pill-line" href="/code">Get Yune Code</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec why">
+  <div class="why-m" aria-hidden="true">
+    <span class="star s1">✦</span><span class="star s2">✦</span>
+    <span data-wisp="lg" data-mood="neutral"></span>
+  </div>
+  <h2 class="t-c rv">Why we built Yune</h2>
+  <div class="why-t rv d1">
+    <p>Most AI sits in a box and waits for you to type. The best people in your life don’t work like that. They remember the little things, notice when you’re stretched, and help before you have to ask.</p>
+    <p>That’s what we built Yune to be: a calm, always-there companion that knows your life, takes care of the boring parts, and never does anything important without your yes.</p>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="sec">
+  <h2 class="t-c rv">Nothing happens without your yes</h2>
+  <p class="sub t-c rv d1">Yune knows a lot about your life. You stay in charge of all of it, and every step is in the open.</p>
+  <div class="yes3">
+    <article class="rv">
+      <div class="y-v" aria-hidden="true">
+        <div class="ask">
+          <div class="ask-h"><span data-wisp="sm"></span><div><small>Yune wants to edit</small><b>src/cart.ts</b></div></div>
+          <div class="ask-d"><div class="rm">− total = price + tax + tax</div><div class="ad">+ total = price + tax</div></div>
+          <div class="ask-b"><span>Deny</span><span class="y">Allow</span></div>
+        </div>
+      </div>
+      <h3>It asks first</h3>
+      <p>Every edit, email and command waits for your yes, with the change right in front of you.</p>
+    </article>
+    <article class="rv d1">
+      <div class="y-v" aria-hidden="true">
+        <div class="undo-msg">
+          <div class="um-u">Clean up my inbox</div>
+          <div class="um-a"><span data-wisp="sm"></span>Archived 38 emails and drafted 3 replies.</div>
+          <div class="um-bar"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><span>Changed 41 things</span><b>Undo</b></div>
+        </div>
+      </div>
+      <h3>Undo anything</h3>
+      <p>Roll back a whole message in one click.</p>
+    </article>
+    <article class="rv d2">
+      <div class="y-v" aria-hidden="true">
+        <div class="models">
+          <div class="mo on"><i></i><div><b>Auto</b><small>Picks a model for each step</small></div><em>✓</em></div>
+          <div class="mo"><img src="/assets/logos/claude.svg" alt=""><div><b>Claude</b><small>Anthropic</small></div></div>
+          <div class="mo"><img src="/assets/logos/openai.svg" alt=""><div><b>GPT</b><small>OpenAI</small></div></div>
+          <div class="mo"><img src="/assets/logos/ollama.svg" alt=""><div><b>Local model</b><small>On your own PC</small></div></div>
+        </div>
+      </div>
+      <h3>Your models, or ours</h3>
+      <p>Let Yune choose, or bring OpenAI, Claude, Gemini or a model that runs on your PC.</p>
+    </article>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <h2 class="t-c rv">Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is Yune?</summary><p>Yune is your personal AI companion. It learns what you like, notices what’s coming up and takes care of it: bookings, rides, email, plans and code. It works in the background, so you don’t have to keep prompting it.</p></details>
+    <details><summary>How does Yune remember things?</summary><p>It picks things up from your chats and the apps you connect, like the seat you always choose or the friend who doesn’t eat mushrooms. You can see, change or delete anything it remembers.</p></details>
+    <details><summary>Will it do things without me asking?</summary><p>It can start on its own, like spotting your flight and lining up a ride. But anything that sends, books, pays or changes something waits for your yes.</p></details>
+    <details><summary>What are specialists?</summary><p>Focused agents with their own skills and memory. Yune comes with a team, and it can build a new specialist whenever you need help with something specific.</p></details>
+    <details><summary>Can I schedule things?</summary><p>Yes. Morning briefs, weekly reports, reminders, checks before a trip. Set a time once and Yune runs it for you, even when your laptop is closed.</p></details>
+    <details><summary>Can it really code?</summary><p>Yes. Code mode in the app and Yune Code in your terminal read your project, make changes, run the tests and check the result in a real browser before calling it done.</p></details>
+    <details><summary>How much does Yune cost?</summary><p>Yune is free to start.</p></details>
+  </div>
+</section>
+
+<!-- NATURE MOSAIC CTA (Eris-style) -->
+<section class="nature" id="start">
+  <div class="mosaic">
+    <figure class="mz a"><img src="/assets/site/v4/nature/fall.webp" alt="Upper Yosemite Fall reflected in a meadow pool" style="object-position:50% 40%"></figure>
+    <figure class="mz b"><img src="/assets/site/v4/nature/valley.webp" alt="Yosemite Valley from Tunnel View" style="object-position:50% 45%"></figure>
+    <figure class="mz c"><img src="/assets/site/v4/nature/bridge.webp" alt="A tower of the Golden Gate Bridge" style="object-position:40% 55%"></figure>
+    <figure class="mz d"><img src="/assets/site/v4/nature/mountain.webp" alt="Snowy mountains over a lake" style="object-position:50% 30%"></figure>
+    <figure class="mz e"><img src="/assets/site/v4/nature/forest.webp" alt="A mossy forest" style="object-position:40% 50%"></figure>
+    <figure class="mz f"><img src="/assets/site/v4/nature/tahoe.webp" alt="Rocks in Lake Tahoe at dawn" style="object-position:30% 50%"></figure>
+    <figure class="mz g"><img src="/assets/site/v4/nature/deer.webp" alt="Deer in a woodland" style="object-position:62% 60%"></figure>
+    <figure class="mz h"><img src="/assets/site/v4/nature/bridge.webp" alt="Rocks and water under the bridge" style="object-position:75% 85%"></figure>
+    <div class="mz-c">
+      <h2>Go live your life. Yune’s got the rest.</h2>
+      <p>Free to start. Your companion is already on it.</p>
+      <div class="hero-ctas center"><a class="pill pill-white" href="/download">Download Yune</a><a class="pill pill-glass" href="/code">Get Yune Code</a></div>
     </div>
-    <div class="lp-wrap lp-final-in">
-      <h2 class="rv">Put Codeply to work<br>on your biggest ideas.</h2>
-      <div class="lp-ctas rv d1"><a class="lp-btn" href="/download">Download Codeply</a><a class="lp-btn ghost" href="/docs">Read the docs</a></div>
-    </div>
-  </section>
+  </div>
+</section>
+
 </main>
 
-<footer class="lp-foot">
-  <div class="lp-wrap">
-    <div class="ft-top">
-      <div class="ft-brand"><a class="brand" href="/"><span class="mark" data-mark></span>Codeply</a><p>Ambient intelligence for your computer and phone.</p></div>
-      <nav aria-label="Products"><b>Products</b><a href="/codeply">Codeply</a><a href="/wisp">Codeply Wisp</a><a href="/specialists">Specialists</a><a href="/apps">Apps</a><a href="/voice">Voice mode</a><a href="/mobile">Mobile</a><a href="/cli">Codeply CLI</a></nav>
-      <nav aria-label="Resources"><b>Resources</b><a href="/download">Download</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
-      <nav aria-label="Company"><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></nav>
-    </div>
-    <div class="ft-legal"><span>© <span data-year>2026</span> Codeply</span></div>
+<footer class="ft">
+  <div class="ft-top">
+    <div><b>Nothing happens without your yes</b><small>Every change is in the open and can be undone.</small></div>
+    <a class="pill pill-ink" href="/download">Download Yune</a>
   </div>
+  <div class="ft-mid">
+    <div class="ft-brand"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a><small>Your companion, always there.</small></div>
+    <nav><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
+    <nav><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
+    <nav><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
+  </div>
+  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><details class="pc"><summary>Photo credits</summary><p>Nature photos via Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg">Upper Yosemite Fall</a> by Brocken Inaglory (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg">Tunnel View</a> by Diliff (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg">Golden Gate Bridge</a> by Frank Schulenburg · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg">Maligne Lake</a> by Sergey Pesterev · <a href="https://commons.wikimedia.org/wiki/File:Bothe-Napa_Valley_State_Park_(01811).jpg">Bothe-Napa Valley forest</a> by Rhododendrites · <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark,_Damwild_--_2021_--_9033.jpg">Deer</a> by Dietmar Rabich (all four <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg">Lake Tahoe at morning</a> by John D. (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></span></div>
 </footer>
-<script src="/assets/site/bot-avatar.js?v=2"></script>
-<script src="/assets/site/oi.js?v=1"></script>
-<script src="/assets/site/live.js?v=73"></script>
-<script src="/assets/site/wisp.js?v=7"></script>
-<script src="/assets/site/v3.js?v=2"></script>
-<script src="/assets/site/site.js?v=11"></script>
-<script src="/assets/site/sky.js?v=10"></script>
-<script src="/assets/site/landing.js?v=74"></script>
+
+<script src="/assets/site/v4/wisp-2e1a14da.js"></script>
+<script src="/assets/site/v4/home-e75b3eef.js"></script>
 </body>
 </html>

@@ -1,32 +1,128 @@
 {
   "rewrites": [
-    { "source": "/yune", "destination": "/yune.html" },
-    { "source": "/yune/:page", "destination": "/yune/:page.html" },
-    { "source": "/download", "destination": "/download.html" },
-    { "source": "/changelog", "destination": "/changelog.html" },
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/careers", "destination": "/careers.html" },
-    { "source": "/docs", "destination": "/docs.html" },
-    { "source": "/blog", "destination": "/blog.html" },
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/terms", "destination": "/terms.html" },
-    { "source": "/codeply", "destination": "/codeply.html" },
-    { "source": "/cli", "destination": "/cli.html" },
-    { "source": "/wisp", "destination": "/wisp.html" },
-    { "source": "/crew", "destination": "/wisp.html" },
-    { "source": "/apps", "destination": "/apps.html" },
-    { "source": "/specialists", "destination": "/specialists.html" },
-    { "source": "/voice", "destination": "/voice.html" },
-    { "source": "/mobile", "destination": "/mobile.html" },
-    { "source": "/chat", "destination": "/chat.html" },
-    { "source": "/chat/", "destination": "/chat.html" }
+    {
+      "source": "/download",
+      "destination": "/download.html"
+    },
+    {
+      "source": "/changelog",
+      "destination": "/changelog.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/careers",
+      "destination": "/careers.html"
+    },
+    {
+      "source": "/docs",
+      "destination": "/docs.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/eula",
+      "destination": "/eula.html"
+    },
+    {
+      "source": "/app",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/code",
+      "destination": "/code.html"
+    },
+    {
+      "source": "/team",
+      "destination": "/team.html"
+    },
+    {
+      "source": "/lantern",
+      "destination": "/lantern.html"
+    },
+    {
+      "source": "/chat",
+      "destination": "/chat.html"
+    },
+    {
+      "source": "/chat/",
+      "destination": "/chat.html"
+    }
   ],
   "cleanUrls": true,
   "routes": [
-    { "src": "/craft(?:\\.html)?/?", "status": 308, "headers": {"Location": "/codeply"} },
-    { "src": "/drop(?:\\.html)?/?", "status": 308, "headers": {"Location": "/codeply"} },
-    { "src": "/chat/[0-9a-z]{6,40}/?", "dest": "/chat" },
-    { "handle": "filesystem" },
-    { "src": "/.*", "status": 404, "dest": "/404.html" }
+    {
+      "src": "/yune(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "/yune/yune2(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "/yune/(about|app|blog|careers|changelog|code|docs|download|eula|privacy|team|terms|lantern)(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/$1"
+      }
+    },
+    {
+      "src": "/(?:craft|drop|codeply|apps|voice|studio)(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/app"
+      }
+    },
+    {
+      "src": "/cli(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/code"
+      }
+    },
+    {
+      "src": "/(?:wisp|crew|specialists)(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/team"
+      }
+    },
+    {
+      "src": "/mobile(?:\\.html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/download"
+      }
+    },
+    {
+      "src": "/chat/[0-9a-z]{6,40}/?",
+      "dest": "/chat"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "status": 404,
+      "dest": "/404.html"
+    }
   ]
 }
