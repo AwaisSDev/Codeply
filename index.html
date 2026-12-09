@@ -21,7 +21,9 @@
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
 <link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
+<link rel="stylesheet" href="/assets/site/v4/squircle.css">
 <link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
+<link rel="stylesheet" href="/assets/site/v4/app-window.css">
 <link rel="stylesheet" href="/assets/site/v4/yune2.css">
 <script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
 </head>
@@ -44,9 +46,8 @@
 <header class="nv gx" id="nv">
   <div class="gx-bar">
     <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button></nav>
+    <nav class="gx-menus" aria-label="Main"><button class="gx-t" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
     <div class="gx-end">
-      <a class="gx-l" href="/about">About</a>
       <a class="pill pill-ink" href="/download">Download</a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
     </div>
@@ -86,32 +87,89 @@
   </div>
   <div class="y2-app rv" aria-hidden="true">
     <span class="y2-peek" data-wisp="lg"></span>
-    <div class="y2-win">
-      <div class="tv-bar"><i></i><i></i><i></i><span>Yune</span></div>
-      <div class="y2-body">
-        <aside class="y2-side">
-          <div class="y2-new">+ New task</div>
-          <small>Today</small>
-          <div class="y2-it on"><span data-wisp="sm"></span>Trip to Lisbon</div>
-          <div class="y2-it"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span>Mum’s birthday</div>
-          <div class="y2-it"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span>Fix the checkout bug</div>
-          <small>Scheduled</small>
-          <div class="y2-it"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span>Weekly report · Fri 9:00</div>
-          <div class="y2-team"><small>Your specialists</small><div><span data-wisp="sm"></span><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span></div></div>
+    <div class="y2-win ya">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="ya-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
+        <symbol id="ya-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol>
+        <symbol id="ya-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></symbol>
+        <symbol id="ya-git-branch" viewBox="0 0 24 24"><path d="M15 6a9 9 0 0 0-9 9V3" /> <circle cx="18" cy="6" r="3" /> <circle cx="6" cy="18" r="3" /></symbol>
+        <symbol id="ya-link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" /> <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" /> <path d="m9 15 6-6" /></symbol>
+        <symbol id="ya-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol>
+        <symbol id="ya-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+        <symbol id="ya-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol>
+        <symbol id="ya-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol>
+        <symbol id="ya-shield-alert" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="M12 8v4" /> <path d="M12 16h.01" /></symbol>
+        <symbol id="ya-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+        <symbol id="ya-mic" viewBox="0 0 24 24"><path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /></symbol>
+        <symbol id="ya-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol>
+        <symbol id="ya-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></symbol>
+      </svg>
+      <div class="ya-title">
+        <span class="ya-brand"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="16" height="16"><b>Yune</b></span>
+        <span class="ya-caps"><span class="ya-bell"><svg><use href="#ya-bell"/></svg></span><i class="min"></i><i class="max"></i><i class="cls"></i></span>
+      </div>
+      <div class="ya-body">
+        <nav class="ya-rail">
+          <span class="sq"><svg><use href="#ya-message-circle"/></svg></span>
+          <span class="sq on"><svg><use href="#ya-users"/></svg></span>
+          <span class="sq"><svg><use href="#ya-code-xml"/></svg></span>
+          <span class="sq"><svg><use href="#ya-git-branch"/></svg></span>
+          <span class="sq"><svg><use href="#ya-link"/></svg></span>
+          <span class="sq end"><svg><use href="#ya-settings"/></svg></span>
+        </nav>
+        <aside class="ya-side">
+          <div class="ya-sh"><b>Agents</b><svg><use href="#ya-plus"/></svg></div>
+          <div class="sq ya-act"><svg><use href="#ya-target"/></svg>Mission control</div>
+          <div class="sq ya-act"><svg><use href="#ya-bell"/></svg>Reminders</div>
+          <div class="sq ya-ag on"><span data-wisp="sm"></span><div><b>Wisp</b><span>Done. Sam knows you land at 12:50</span></div></div>
+          <small>Team</small>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="cloud" data-color="#14B8A6"></span><div><b>Trips</b><span>Cab booked for 7:15, room for…</span></div></div>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="circle" data-color="#4BBF63"></span><div><b>Inbox</b><span>Moved your 8:00 call to Friday</span></div></div>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="pentagon" data-color="#F08A3C"></span><div><b>Errands</b><span>Food, bookings, stuff</span></div></div>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="triangle" data-color="#F2A818"></span><div><b>People</b><span>Mum’s birthday is Sunday</span></div></div>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="square" data-color="#5E6A7D"></span><div><b>Research</b><span>Finds things</span></div></div>
+          <div class="sq ya-ag"><span data-wisp="sm" data-shape="star" data-color="#E5484D"></span><div><b>Money</b><span>Rent is due on the 1st</span></div></div>
+          <div class="ya-me"><i>S</i><div><b>Sam</b><span>Signed in</span></div><svg><use href="#ya-chart-column"/></svg></div>
         </aside>
-        <div class="y2-main">
-          <div class="y2-time">Today, 6:40</div>
-          <div class="y2-a"><span data-wisp="sm"></span><p>Morning. Your flight leaves at 9:40, so I sorted a few things while you slept.</p></div>
-          <div class="y2-work">
-            <div class="y2-wh"><i class="live"></i>Done before you woke up<em>no prompt needed</em></div>
-            <div class="rb-l done">Cab booked for 7:15, room for two bags</div>
-            <div class="rb-l done">Checked in · window seat, like always</div>
-            <div class="rb-l done">Moved your 8:00 call to Friday</div>
-            <div class="rb-l now">Watching traffic on the way…</div>
+        <div class="ya-main">
+          <div class="ya-head"><span data-wisp="sm"></span><b>Wisp</b><span class="ya-sub">Your agent</span></div>
+          <div class="ya-thread">
+            <p class="sq ya-u">can you sort out tomorrow before my flight?</p>
+            <p>On it. I’ll check in with the team tonight and have it done before you wake up.</p>
+            <div class="ya-time">Today, 6:40</div>
+            <p>Morning. Your flight leaves at 9:40, so I sorted a few things while you slept.</p>
+            <div class="ya-with">3 messages with <span><i data-wisp="sm" data-shape="cloud" data-color="#14B8A6"></i>Trips</span><span><i data-wisp="sm" data-shape="circle" data-color="#4BBF63"></i>Inbox</span></div>
+            <ul class="ya-list">
+              <li><b>Trips:</b> Cab booked for 7:15 with room for two bags, and you’re checked in. Window seat, like always.</li>
+              <li><b>Inbox:</b> Moved your 8:00 call to Friday and told Priya why.</li>
+            </ul>
+            <p>Nothing needs you yet. Have a good flight.</p>
+            <p class="sq ya-u">and tell Sam when I land?</p>
+            <p>Asking Errands to text Sam.</p>
+            <div class="ya-with">2 messages with <span><i data-wisp="sm" data-shape="pentagon" data-color="#F08A3C"></i>Errands</span></div>
+            <p>Done. Sam knows you land at 12:50, and Errands booked lunch for two at 2.</p>
           </div>
-          <div class="y2-ok"><div><small>Yune wants to send</small><b>Text Sam: “Landing at 12:50. Lunch at 2?”</b></div><div class="y2-btns"><span>Not now</span><span class="y">Send</span></div></div>
-          <div class="y2-box">Talk to Yune…<span class="mode"><i class="on">Chat</i><i>Code</i></span></div>
+          <div class="sq ya-box">
+            <span class="ya-ph">Message Wisp</span>
+            <div class="ya-row">
+              <svg class="ic"><use href="#ya-plus"/></svg>
+              <span class="ya-perm"><svg><use href="#ya-shield-alert"/></svg>Full access</span>
+              <span class="ya-model">Opus 5.5 <em>High</em><svg><use href="#ya-chevron-down"/></svg></span>
+              <svg class="ic"><use href="#ya-mic"/></svg>
+              <span class="ya-send"><svg><use href="#ya-arrow-up"/></svg></span>
+            </div>
+          </div>
         </div>
+        <aside class="ya-info">
+          <span class="ya-big" data-wisp="lg"></span>
+          <b class="ya-name">Wisp</b><span class="ya-role">Your agent</span>
+          <div class="sq ya-pc"><span class="sq"><i data-wisp="sm"></i></span><div><b>Wisp’s computer</b><span>Idle</span></div></div>
+          <div class="ya-lh">Sessions<svg><use href="#ya-plus"/></svg></div>
+          <div class="sq ya-sess"><svg><use href="#ya-message-circle"/></svg>Trip to Lisbon<em>now</em></div>
+          <div class="ya-lh">Loops</div>
+          <div class="ya-loop"><b>Morning brief</b><em>Every day, 7:30</em></div>
+          <div class="ya-add"><svg><use href="#ya-plus"/></svg>Create a loop</div>
+        </aside>
       </div>
     </div>
   </div>
@@ -450,5 +508,6 @@
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/home-e75b3eef.js"></script>
 <script src="/assets/site/v4/nav-4b9d2e17.js"></script>
+<script src="/assets/site/v4/squircle.js" defer></script>
 </body>
 </html>

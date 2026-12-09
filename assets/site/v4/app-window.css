@@ -1,0 +1,115 @@
+/* The Yune app window (Agents view), drawn as the real app draws it at about 73% size.
+   Used by the home hero and the /app hero. */
+.ya { --ya-bar: #f3f3f3; --ya-side: #f9f9f9; --ya-hi: #e8e8e8; --ya-line: #e5e5e5; --ya-ink: #1a1a1a; --ya-2: #555; --ya-3: #8a8a8a;
+  color: var(--ya-ink); font-size: 12px; line-height: 1.5; }
+.ya svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.ya [data-wisp] svg { width: 100%; height: 100%; fill: initial; stroke: none; }
+.ya p { margin: 0; }
+.ya-title { height: 32px; display: flex; align-items: center; justify-content: space-between; padding-left: 11px; background: var(--ya-bar); border-bottom: 1px solid var(--ya-line); }
+.ya-brand { display: flex; align-items: center; gap: 7px; }
+.ya-brand img { width: 16px; height: 16px; }
+.ya-brand b { font-weight: 600; font-size: 12.5px; letter-spacing: -.01em; }
+.ya-caps { display: flex; align-items: stretch; height: 100%; color: var(--ya-2); }
+.ya-bell { width: 38px; display: grid; place-items: center; }
+.ya-bell svg { width: 14px; height: 14px; }
+.ya-caps i { position: relative; width: 34px; }
+.ya-caps i::before, .ya-caps i::after { content: ""; position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
+.ya-caps .min::before { width: 8px; height: 1px; background: currentColor; }
+.ya-caps .max::before { width: 7px; height: 7px; box-shadow: inset 0 0 0 1px currentColor; }
+.ya-caps .cls::before, .ya-caps .cls::after { width: 10px; height: 1px; background: currentColor; rotate: 45deg; }
+.ya-caps .cls::after { rotate: -45deg; }
+.ya-body { display: grid; grid-template-columns: 44px 196px minmax(0, 1fr) 232px; grid-template-rows: minmax(0, 1fr); height: 528px; }
+
+/* icon rail */
+.ya-rail { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 0 10px; background: var(--ya-bar); border-right: 1px solid var(--ya-line); color: var(--ya-2); }
+.ya-rail span { position: relative; width: 32px; height: 32px; display: grid; place-items: center; --sq-r: 9px; }
+.ya-rail .on { background: var(--ya-hi); color: var(--ya-ink); }
+.ya-rail .on::before { content: ""; position: absolute; left: -6px; top: 9px; bottom: 9px; width: 2px; border-radius: 2px; background: var(--ya-ink); }
+.ya-rail .end { margin-top: auto; }
+
+/* agents list */
+.ya-side { min-width: 0; display: flex; flex-direction: column; gap: 1px; padding: 10px 7px 0; background: var(--ya-side); border-right: 1px solid var(--ya-line); overflow: hidden; }
+.ya-sh { display: flex; align-items: center; justify-content: space-between; padding: 2px 8px 6px; }
+.ya-sh b { font-size: 13px; font-weight: 600; }
+.ya-sh svg { color: var(--ya-2); }
+.ya-act { display: flex; align-items: center; gap: 9px; padding: 5px 8px; --sq-r: 8px; white-space: nowrap; }
+.ya-act svg { width: 15px; height: 15px; color: var(--ya-2); }
+.ya-side small { margin: 8px 8px 3px; font-size: 10.5px; font-weight: 500; color: var(--ya-3); }
+.ya-ag { display: flex; align-items: center; gap: 9px; padding: 5px 8px; --sq-r: 8px; line-height: 1.35; }
+.ya-ag.on { background: var(--ya-hi); }
+.ya-ag [data-wisp] { width: 22px; height: 22px; flex: none; }
+.ya-ag div { display: grid; min-width: 0; }
+.ya-ag b { font-weight: 500; }
+.ya-ag div span { font-size: 10.5px; color: var(--ya-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ya-me { display: flex; align-items: center; gap: 9px; margin: auto -7px 0; padding: 9px 14px; border-top: 1px solid var(--ya-line); background: var(--ya-side); line-height: 1.3; }
+.ya-me i { width: 24px; height: 24px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #2f8f5b; color: #fff; font-style: normal; font-weight: 600; font-size: 11px; }
+.ya-me div { display: grid; }
+.ya-me span { font-size: 10.5px; color: var(--ya-3); }
+.ya-me svg { margin-left: auto; color: var(--ya-2); }
+
+/* the chat */
+.ya-main { min-width: 0; min-height: 0; display: flex; flex-direction: column; background: #fff; }
+.ya-head { height: 38px; flex: none; display: flex; align-items: center; gap: 7px; padding: 0 16px; border-bottom: 1px solid var(--ya-line); }
+.ya-head [data-wisp] { width: 17px; height: 17px; }
+.ya-head b { font-weight: 600; }
+.ya-sub { color: var(--ya-3); font-size: 11px; }
+.ya-thread { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; padding: 0 18px; }
+.ya-u { align-self: flex-end; max-width: 80%; padding: 6px 12px; --sq-r: 13px; background: #e4ecfd; }
+.ya-with { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; font-size: 11px; color: var(--ya-2); }
+.ya-with span { display: inline-flex; align-items: center; gap: 5px; }
+.ya-with i { width: 15px; height: 15px; }
+.ya-list { margin: 0; padding-left: 16px; display: grid; gap: 4px; }
+.ya-list b { font-weight: 600; }
+.ya-box { flex: none; margin: 12px 14px 12px; padding: 9px 9px 7px 12px; --sq-r: 14px; box-shadow: inset 0 0 0 1px #d6d6d6, 0 6px 16px -10px rgba(0,0,0,.18); }
+.ya-ph { display: block; color: var(--ya-3); }
+.ya-row { display: flex; align-items: center; gap: 10px; margin-top: 12px; color: var(--ya-2); }
+.ya-perm { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--ya-ink); }
+.ya-perm svg { width: 13px; height: 13px; color: #c98a00; }
+.ya-model { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: var(--ya-ink); }
+.ya-model em { font-style: normal; color: var(--ya-3); }
+.ya-model svg { width: 13px; height: 13px; }
+.ya-send { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #ececec; }
+.ya-send svg { width: 13px; height: 13px; }
+
+/* the agent's panel */
+.ya-info { min-width: 0; display: flex; flex-direction: column; padding: 22px 14px 0; border-left: 1px solid var(--ya-line); background: #fff; overflow: hidden; }
+.ya-big { width: 50px; height: 50px; align-self: center; }
+.ya-name { align-self: center; margin-top: 10px; font-size: 14px; font-weight: 600; }
+.ya-role { align-self: center; color: var(--ya-2); font-size: 11px; }
+.ya-pc { display: flex; align-items: center; gap: 9px; margin: 16px 0 18px; padding: 10px; --sq-r: 12px; background: #fafafa; box-shadow: inset 0 0 0 1px var(--ya-line); line-height: 1.35; }
+.ya-pc > span { width: 30px; height: 30px; display: grid; place-items: center; --sq-r: 8px; background: #fff; box-shadow: inset 0 0 0 1px var(--ya-line); }
+.ya-pc i { width: 18px; height: 18px; }
+.ya-pc div { display: grid; }
+.ya-pc div span { font-size: 10.5px; color: var(--ya-3); }
+.ya-pc b { font-weight: 500; }
+.ya-lh { display: flex; align-items: center; justify-content: space-between; margin: 4px 0 6px; font-size: 11px; color: var(--ya-2); }
+.ya-lh svg { width: 15px; height: 15px; }
+.ya-sess { display: flex; align-items: center; gap: 7px; padding: 6px 8px; margin-bottom: 16px; --sq-r: 8px; background: var(--ya-hi); }
+.ya-sess svg { width: 13px; height: 13px; color: var(--ya-2); }
+.ya-sess em, .ya-loop em { margin-left: auto; font-style: normal; font-size: 10.5px; color: var(--ya-3); }
+.ya-loop { display: flex; align-items: center; padding: 4px 8px; }
+.ya-loop b { font-weight: 500; }
+.ya-add { display: flex; align-items: center; gap: 7px; padding: 6px 8px; color: var(--ya-2); }
+.ya-add svg { width: 13px; height: 13px; }
+
+@media (max-width: 1080px) { .ya-body { grid-template-columns: 44px 184px minmax(0, 1fr); } .ya-info { display: none; } }
+@media (max-width: 760px) {
+  .ya-body { grid-template-columns: 1fr; height: 470px; }
+  .ya-rail, .ya-side, .ya-info, .ya-bell { display: none; }
+  .ya-thread { padding: 0 14px; }
+}
+.ya-time { align-self: center; font-size: 11px; color: var(--ya-3); }
+.ph-art .appwin.ya { width: min(1040px, 100%); }
+.ya-steps { display: grid; gap: 4px; color: var(--ya-2); }
+.ya-steps div { display: flex; align-items: center; gap: 7px; }
+.ya-steps svg { width: 13px; height: 13px; color: #2f9e4b; stroke-width: 2.2; }
+.ya-steps em { font-style: normal; color: #2f9e4b; font-size: 11px; }
+.ya-ok { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 11px; --sq-r: 12px; box-shadow: inset 0 0 0 1px var(--ya-line); }
+.ya-ok small { display: block; font-size: 10.5px; color: var(--ya-3); }
+.ya-ok b { font-weight: 500; }
+.ya-btns { display: flex; gap: 6px; flex: none; }
+.ya-btns span { font-size: 11px; padding: 4px 11px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--ya-line); }
+.ya-btns .y { background: var(--ya-ink); color: #fff; box-shadow: none; }
+.ya-perm.ok svg { color: #2f9e4b; }
+.ya-none { padding: 2px 8px 6px; color: var(--ya-3); }
+@media (max-width: 760px) { .ya-ok { flex-direction: column; align-items: flex-start; } }

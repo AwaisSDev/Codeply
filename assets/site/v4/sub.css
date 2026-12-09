@@ -1,0 +1,72 @@
+/* Sub pages, in the home page's look: a nature photo at the top with the words on it and the
+   product riding up over its bottom edge, photos behind the feature cards, and a photo band to close.
+   Turned on by <body class="ph-photo">; each page picks its photo with --ph-img on .ph. */
+
+/* ------- the photo hero ------- */
+.ph-photo .ph { --ov: clamp(150px, 22vh, 260px); --sq-r: 22px; position: relative; isolation: isolate; color: #fff;
+  padding: calc(clamp(44px, 8vh, 96px) + 72px) 24px 0; }
+.ph-photo .ph::before,
+.ph-photo .ph::after { content: ""; position: absolute; top: 12px; left: 12px; right: 12px; bottom: var(--ov); border-radius: var(--sq-r); pointer-events: none; }
+.ph-photo .ph::before { z-index: -2; background: #1b2a22 var(--ph-img) 50% var(--ph-y, 55%) / cover no-repeat; }
+/* an even shade over the top so the words always read, clear lower down */
+.ph-photo .ph::after { z-index: -1; background: linear-gradient(180deg, rgba(8,16,34,.46) 0%, rgba(8,16,34,.3) 38%, rgba(8,16,34,.1) 68%, rgba(8,16,34,.22) 100%); }
+@supports (corner-shape: squircle) {
+  .ph-photo .ph::before, .ph-photo .ph::after { border-radius: calc(var(--sq-r) * 1.6); corner-shape: squircle; }
+}
+/* pages with nothing to show in the hero: a shorter photo, words only */
+.ph-photo .ph:not(:has(.ph-art, .dl, .install)) { --ov: 0px; padding-bottom: clamp(72px, 13vh, 132px); }
+.ph-photo .ph:not(:has(.ph-art, .dl, .install)) + * { margin-top: 64px; }
+
+.ph-photo .ph .kick { display: inline-block; margin-bottom: 18px; padding: 6px 13px; border-radius: 999px; font-size: 13.5px; font-weight: 500; letter-spacing: .02em; color: #fff;
+  background: rgba(255,255,255,.16); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); }
+.ph-photo .ph h1 { color: #fff; font-weight: 600; text-shadow: 0 1px 12px rgba(0,0,0,.14); }
+.ph-photo .ph .lede { color: #fff; font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.35), 0 0 8px rgba(0,0,0,.2); }
+.ph-photo .ph .hero-ctas .pill-ink { background: #fff; color: #111; }
+.ph-photo .ph .hero-ctas .pill:not(.pill-ink) { background: rgba(255,255,255,.18); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.ph-photo .ph .hero-ctas .pill:not(.pill-ink):hover { background: rgba(255,255,255,.28); }
+.ph-photo .ph > p:not(.lede), .ph-photo .ph > small { color: rgba(255,255,255,.86); }
+.ph-photo .ph > p:not(.lede) code { color: #fff; }
+
+/* the product: no pastel box, it sits on the photo and rides over its edge */
+.ph-photo .ph-art { background: none; padding: 0 12px !important; margin-top: 64px; overflow: visible; }
+.ph-photo .ph-art .dd { display: none; }
+.ph-photo .ph-art > :not(.dd) { filter: drop-shadow(0 40px 60px rgba(6,20,40,.28)); }
+.ph-photo .ph .install { position: relative; }
+
+/* ------- photos behind the feature cards, in place of the pastel boxes ------- */
+.ph-photo .s-v { --sv-img: url("/assets/site/v4/nature2/lake-mist.webp"); background: #1b2a22 var(--sv-img) center / cover no-repeat; isolation: isolate; }
+.ph-photo .s-v::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(8,16,34,.14); pointer-events: none; }
+.ph-photo .s-v.blue { --sv-img: url("/assets/site/v4/nature2/turquoise-lake.webp"); }
+.ph-photo .s-v.green { --sv-img: url("/assets/site/v4/nature2/forest-fog.webp"); }
+.ph-photo .s-v.pink { --sv-img: url("/assets/site/v4/nature/fall.webp"); }
+.ph-photo .s-v.violet { --sv-img: url("/assets/site/v4/nature2/mountains-fog.webp"); }
+.ph-photo .s-v.beige, .ph-photo .s-v:not(.blue):not(.green):not(.pink):not(.violet):not(.ink) { --sv-img: url("/assets/site/v4/nature2/redwoods.webp"); }
+.ph-photo .s-v > * { position: relative; z-index: 1; }
+.ph-photo .s-v .dd { display: none; }
+
+/* ------- feature cards: one ink colour for the icons ------- */
+.ph-photo .fg .fi { color: #1a1a1a; box-shadow: inset 0 0 0 1px rgba(20,23,26,.06); }
+
+/* ------- the closing band: a photo ------- */
+.ph-photo .band { background: #1b2a22 url("/assets/site/v4/nature/valley.webp") 50% 45% / cover no-repeat; color: #fff; isolation: isolate; }
+.ph-photo .band::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(8,16,34,.5), rgba(8,16,34,.36)); pointer-events: none; }
+.ph-photo .band h2 { color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.18); }
+.ph-photo .band p { color: rgba(255,255,255,.9); }
+.ph-photo .band .pill-ink { background: #fff; color: #111; }
+.ph-photo .band .pill:not(.pill-ink) { background: rgba(255,255,255,.18); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.ph-photo .band .dd { display: none; }
+
+@media (max-width: 760px) {
+  .ph-photo .ph { --ov: 150px; padding: 108px 16px 0; }
+  .ph-photo .ph::before, .ph-photo .ph::after { top: 8px; left: 8px; right: 8px; --sq-r: 18px; }
+  .ph-photo .ph:not(:has(.ph-art, .dl, .install)) { padding-bottom: 72px; }
+  .ph-photo .ph-art { margin-top: 44px; padding: 0 4px !important; }
+}
+/* whatever rides on the photo keeps its own dark text */
+.ph-photo .ph-art, .ph-photo .ph .dl { color: var(--ink); }
+/* a row of mascots: kept on the photo, no shadow box */
+.ph-photo .ph-art.crew-art { margin-top: 28px; }
+.ph-photo .ph-art.crew-art > * { filter: none; }
+/* busy photos: a deeper shade behind the words */
+.ph-photo .ph.deep::after { background: linear-gradient(180deg, rgba(8,16,34,.6) 0%, rgba(8,16,34,.5) 45%, rgba(8,16,34,.28) 75%, rgba(8,16,34,.3) 100%); }

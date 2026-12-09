@@ -1,86 +1,163 @@
-/* Glass navigation: a floating dark glass bar with the menus in it. A menu opens a glass panel
-   under the bar that grows out of it and morphs between menus (size, position, content). */
+/* Navigation (Haze, direction "Landscape + Product", outlined link pill).
+   At the top of a page the nav is three separate pieces sitting on the page: the logo, one thin outlined
+   pill holding the links, and a split Download button (a pill plus a detached arrow circle). Over the home
+   photo it is white; on white pages it is ink. Once you scroll, one frosted pill fades in behind the row
+   and the logo and Download slide in to meet it. All motion is transform and opacity.
+   A menu opens a white squircle panel under its trigger; moving between menus slides the panel across. */
 
-.nv.gx { position: fixed; z-index: 60; top: 0; left: 0; right: 0; padding: 12px 16px 0; pointer-events: none; transition: none; }
-.nv.gx.scrolled { padding-top: 12px; }
+/* on :root because the phone sheet (.mnav) sits beside the header, not inside it */
+:root { --gx-ink: #14171a; --gx-ink-2: #5d646b; --gx-ease: cubic-bezier(0.22, 1, 0.36, 1); }
+.nv.gx { position: fixed; z-index: 60; top: 0; left: 0; right: 0; padding: 12px 16px 0; pointer-events: none; container-type: inline-size; }
 
-/* The bar: logo left, menus centred, About and Download right */
-.gx-bar { position: relative; pointer-events: auto; max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 8px 0 10px; border-radius: 18px;
-  background: rgba(14, 20, 26, .86); color: #f2f4f5;
-  -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 12px 32px -14px rgba(0, 0, 0, .55); }
-.gx-menus { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 2px; }
-.gx-brand { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 10px 0 6px; font-size: 18px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
-.gx-brand img { width: 24px; height: 24px; border-radius: 7px; }
-.gx-t, .gx-l { display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent;
-  font: inherit; font-size: 14.5px; color: rgba(242, 244, 245, .86); cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease); }
-.gx-t svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: .7; transition: transform .3s var(--ease); }
-.gx-t:hover, .gx-l:hover, .gx-t[aria-expanded="true"] { color: #fff; background: rgba(255, 255, 255, .1); }
-.gx-t[aria-expanded="true"] svg { transform: rotate(180deg); }
-.gx-l.on, .gx-t.on { color: #fff; }
-.gx-bar :focus-visible { outline: 2px solid #8fb4ff; outline-offset: 2px; }
+/* ---------- the row ---------- */
+.gx-bar {
+  /* --d: how far the frosted pill sits in from each end of the row; the logo and Download move in by it */
+  --W: min(100cqw, 1360px); --P: min(100cqw, 920px); --d: calc((var(--W) - var(--P)) / 2);
+  --pad: 22px; --pin-l: 18px; --pin-r: 7px;
+  --fg: var(--gx-ink); --fg-2: rgba(20, 23, 26, .62); --edge: rgba(20, 23, 26, .11); --fill: rgba(20, 23, 26, .025); --chip: rgba(20, 23, 26, .065);
+  --cta-bg: var(--gx-ink); --cta-fg: #fff; --cta-hover: #000;
+  position: relative; pointer-events: auto; max-width: 1360px; margin: 0 auto; display: flex; align-items: center; gap: 12px; height: 72px; padding: 0 var(--pad); color: var(--fg); }
 
-/* The panel: one glass card that grows out of the bar and morphs between menus */
-.gx-panel { position: absolute; left: 0; top: calc(100% + 8px); width: var(--pw, 520px); height: var(--ph, 220px); border-radius: 18px; overflow: hidden;
-  background: rgba(14, 20, 26, .97); color: #f2f4f5;
-  -webkit-backdrop-filter: blur(26px) saturate(1.5); backdrop-filter: blur(26px) saturate(1.5);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 30px 60px -24px rgba(0, 0, 0, .6);
-  transform: translateX(var(--px, 0)) translateY(-6px) scale(.97); transform-origin: var(--ox, 60px) 0; opacity: 0; visibility: hidden;
-  transition: opacity .2s var(--ease), transform .35s var(--ease), width .38s var(--ease), height .38s var(--ease), visibility 0s .35s; }
-.gx.menu-open .gx-panel { opacity: 1; visibility: visible; transform: translateX(var(--px, 0)) translateY(0) scale(1); transition: opacity .2s var(--ease), transform .38s var(--ease), width .38s var(--ease), height .38s var(--ease), visibility 0s; }
-/* A neck that pours from the open menu into the panel */
-.gx-panel::before { content: ""; position: absolute; top: -8px; left: var(--nx, 40px); width: var(--nw, 60px); height: 10px; }
+/* over the home photo */
+:is(body.y2, body.ph-photo) .nv.gx:not(.scrolled):not(.open) .gx-bar {
+  --fg: #fff; --fg-2: rgba(255, 255, 255, .8); --edge: rgba(255, 255, 255, .3); --fill: rgba(255, 255, 255, .08); --chip: rgba(255, 255, 255, .18);
+  --cta-bg: #fff; --cta-fg: var(--gx-ink); --cta-hover: #eef0f1; }
 
-.gx-p { position: absolute; left: 0; top: 0; display: grid; grid-template-columns: 210px auto auto; gap: 0 26px; padding: 18px; opacity: 0; visibility: hidden;
-  transform: translateX(var(--dx, 0)); transition: opacity .18s var(--ease), transform .35s var(--ease), visibility 0s .2s; }
-.gx-p.on { opacity: 1; visibility: visible; transform: none; transition: opacity .25s var(--ease) .06s, transform .38s var(--ease), visibility 0s; }
-.gx-intro { display: flex; flex-direction: column; min-height: 100%; padding: 4px 0 2px 2px; }
-.gx-intro b { font-size: 17px; font-weight: 500; letter-spacing: -.01em; color: #fff; }
-.gx-intro p { margin-top: 6px; font-size: 13px; line-height: 1.45; color: rgba(242, 244, 245, .62); }
-.gx-cta { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 9px;
-  background: rgba(255, 255, 255, .1); color: #fff; font-size: 12.5px; transition: background-color .2s var(--ease); }
-.gx-cta:hover { background: rgba(255, 255, 255, .18); }
-.gx-links { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding-bottom: 2px; min-width: 150px; }
-.gx-links a { display: flex; flex-direction: column; padding: 6px 10px; border-radius: 10px; font-size: 16px; letter-spacing: -.01em; color: #fff; transition: background-color .2s var(--ease); }
-.gx-links a small { font-size: 12px; color: rgba(242, 244, 245, .55); letter-spacing: 0; }
-.gx-links a:hover { background: rgba(255, 255, 255, .08); }
+/* the frosted pill: final size from the start, it only fades and settles in */
+.gx-bar::before { content: ""; position: absolute; z-index: 0; top: 8px; bottom: 8px; left: var(--d); right: var(--d); border-radius: 999px; pointer-events: none;
+  background: rgba(255, 255, 255, .9); -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: 0 0 0 1px rgba(20, 23, 26, .06), 0 1px 2px rgba(20, 23, 26, .05), 0 16px 40px -18px rgba(20, 23, 26, .3);
+  opacity: 0; transform: scale(.97); transition: opacity .3s var(--gx-ease), transform .45s var(--gx-ease); }
+.nv.gx.scrolled .gx-bar::before { opacity: 1; transform: none; }
+
+/* logo */
+.gx-brand { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; height: 44px; font-size: 19px; font-weight: 600; letter-spacing: -.025em; color: var(--fg);
+  transition: transform .5s var(--gx-ease), color .25s; }
+.gx-brand img { width: 24px; height: 24px; border-radius: 50%; }
+.nv.gx.scrolled .gx-brand { transform: translateX(calc(var(--d) + var(--pin-l) - var(--pad))); }
+
+/* the links, centred, inside one thin outlined pill */
+.gx-menus { position: absolute; z-index: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; height: 46px; padding: 0 5px; }
+.gx-menus::before { content: ""; position: absolute; inset: 0; border-radius: 999px; background: var(--fill); box-shadow: inset 0 0 0 1px var(--edge); pointer-events: none;
+  transition: opacity .3s var(--gx-ease); }
+:is(body.y2, body.ph-photo) .nv.gx:not(.scrolled):not(.open) .gx-menus::before { -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+.nv.gx.scrolled .gx-menus::before { opacity: 0; }
+
+.gx-t, .gx-l { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 46px; padding: 0 15px; border: 0; background: transparent;
+  font: inherit; font-size: 14.5px; font-weight: 450; letter-spacing: -.005em; color: var(--fg-2); cursor: pointer; transition: color .2s var(--gx-ease); isolation: isolate; }
+/* the active chip: the open menu or the page you are on */
+.gx-t::before, .gx-l::before { content: ""; position: absolute; z-index: -1; inset: 5px 0; border-radius: 999px; background: var(--chip); opacity: 0; transform: scale(.94);
+  transition: opacity .2s var(--gx-ease), transform .3s var(--gx-ease); }
+.gx-t:hover, .gx-l:hover { color: var(--fg); }
+.gx-t[aria-expanded="true"], .gx-l.on, .gx-t.on { color: var(--fg); }
+.gx-t[aria-expanded="true"]::before, .gx-l.on::before, .gx-t.on::before { opacity: 1; transform: none; }
+.gx-t svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; opacity: .7; transition: transform .3s var(--gx-ease), opacity .2s; }
+.gx-t[aria-expanded="true"] svg { transform: rotate(180deg); opacity: 1; }
+.gx-bar :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 999px; }
+
+/* right side: one plain Download pill */
+.gx-end { position: relative; z-index: 1; margin-left: auto; display: flex; align-items: center; gap: 8px; transition: transform .5s var(--gx-ease); }
+.nv.gx.scrolled .gx-end { transform: translateX(calc(-1 * (var(--d) + var(--pin-r) - var(--pad)))); }
+/* Yune Sans sits ~2px high in its line box; 2px top padding centres the ink */
+.gx-end .pill { height: 44px; padding: 2px 22.4px 0 21.6px; font-size: 14.5px; font-weight: 500; background: var(--cta-bg); color: var(--cta-fg);
+  transition: background-color .2s var(--gx-ease), color .2s var(--gx-ease), transform .2s var(--gx-ease); }
+.gx-end .pill:hover { transform: none; background: var(--cta-hover); }
+.gx-end .pill:active { transform: scale(.98); }
+.nv.gx.scrolled .gx-end .pill { height: 40px; padding: 2px 20.4px 0 19.6px; }
+.gx-end .burger { display: none; }
+
+/* ---------- the menu panel: white squircle cards; the panel slides between menus ---------- */
+.gx-panel { position: absolute; left: 0; top: calc(100% + 4px); width: var(--pw, 520px); height: var(--ph, 220px);
+  transform: translateX(var(--px, 0)); pointer-events: none; transition: transform .4s var(--gx-ease); }
+.gx.menu-open .gx-panel { pointer-events: auto; }
+/* a bridge so the pointer can travel from the menu into the panel */
+.gx-panel::before { content: ""; position: absolute; top: -14px; left: var(--nx, 40px); width: var(--nw, 60px); height: 16px; }
+
+.gx-p { --sq-r: 22px; position: absolute; left: 0; top: 0; display: grid; grid-template-columns: 200px auto auto; gap: 0 22px; padding: 16px;
+  background: #fff; color: var(--gx-ink); border-radius: var(--sq-r);
+  box-shadow: 0 1px 2px rgba(20, 23, 26, .06), 0 28px 60px -22px rgba(20, 23, 26, .34);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.98); transform-origin: var(--ox, 50%) 0;
+  transition: opacity .14s var(--gx-ease), transform .3s var(--gx-ease), visibility 0s .3s; }
+.gx.menu-open .gx-p.on { opacity: 1; visibility: visible; transform: none; transition: opacity .24s var(--gx-ease) .05s, transform .36s var(--gx-ease), visibility 0s; }
+.gx-intro { display: flex; flex-direction: column; min-height: 100%; padding: 6px 0 2px 6px; }
+.gx-intro b { font-size: 17px; font-weight: 550; letter-spacing: -.015em; }
+.gx-intro p { margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--gx-ink-2); }
+.gx-cta { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 999px;
+  background: var(--gx-ink); color: #fff; font-size: 12.5px; font-weight: 500; transition: background-color .2s var(--gx-ease); }
+.gx-cta:hover { background: #000; }
+.gx-cta span { transition: transform .3s var(--gx-ease); }
+.gx-cta:hover span { transform: translateX(3px); }
+/* concentric with the 22px panel and its 16px padding: max(22 - 16, 22 / 2) = 11px */
+.gx-links { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; min-width: 164px; }
+.gx-links a { --sq-r: 11px; display: flex; flex-direction: column; padding: 8px 11px; border-radius: var(--sq-r); font-size: 15.5px; font-weight: 500; letter-spacing: -.01em; color: var(--gx-ink);
+  transition: background-color .2s var(--gx-ease); }
+.gx-links a small { margin-top: 1px; font-size: 12px; font-weight: 400; color: #7b8288; letter-spacing: 0; }
+.gx-links a:hover { background: #f2f3f4; }
 .gx-tiles { display: flex; gap: 8px; }
-.gx-tile { position: relative; width: 132px; height: 176px; border-radius: 12px; overflow: hidden; background: #22303a; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
-.gx-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--ease); }
+.gx-tile { --sq-r: 11px; position: relative; width: 132px; height: 176px; border-radius: var(--sq-r); overflow: hidden; background: #e9edf0; }
+.gx-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--gx-ease); }
 .gx-tile:hover img { transform: scale(1.04); }
-.gx-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, .55), transparent 55%); }
-.gx-tile .gx-cap { position: absolute; left: 10px; bottom: 9px; z-index: 1; font-size: 14px; color: #fff; }
-.gx-tile.crew { display: grid; place-items: center; background: #dfe8ff; }
-.gx-tile.crew::after { background: linear-gradient(to top, rgba(0, 0, 0, .35), transparent 45%); }
+.gx-tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, .5), transparent 55%); }
+.gx-tile .gx-cap { position: absolute; left: 11px; bottom: 10px; z-index: 1; font-size: 14px; font-weight: 500; color: #fff; }
+.gx-tile.crew { display: grid; place-items: center; background: #e4ebff; }
+.gx-tile.crew::after { background: linear-gradient(to top, rgba(0, 0, 0, .32), transparent 45%); }
 .gx-crew { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .gx-crew [data-wisp] { width: 40px; height: 40px; }
 
-/* Right side */
-.gx-end { margin-left: auto; display: flex; align-items: center; gap: 6px; }
-.gx-end .pill { height: 40px; padding: 0 18px; background: #fff; color: #111; }
-.gx-end .pill:hover { background: #e9ecef; }
-.gx-end .burger { display: none; }
+/* squircle corners where the browser draws them natively; elsewhere squircle.js clips them */
+/* the fallback clip removes box-shadow, so the panel lifts with a drop-shadow instead */
+.gx-panel:has(.gx-p[data-sq-fallback]) { filter: drop-shadow(0 1px 1px rgba(20, 23, 26, .06)) drop-shadow(0 18px 28px rgba(20, 23, 26, .2)); }
+@supports (corner-shape: squircle) {
+  .gx-p, .gx-links a, .gx-tile { border-radius: calc(var(--sq-r) * 1.6); corner-shape: squircle; }
+}
 
-/* Below the bar, pages start lower */
 body.gx-on main { padding-top: 0; }
 
-/* Phones and tablets: the bar keeps the logo; the menus move to the sheet */
+/* ---------- phones and tablets: logo, Download and a Menu pill; the links move to a full-height sheet ---------- */
 @media (max-width: 900px) {
-  .gx-menus, .gx-end .gx-l, .gx-panel { display: none; }
-  .gx-bar { height: 52px; }
-  .gx-end .burger { display: inline-flex; width: 40px; height: 40px; border-radius: 12px; }
-  .gx-end .burger i { background: #fff; }
-  .mnav { top: 72px; }
+  .nv.gx { padding: 8px 8px 0; }
+  .gx-menus, .gx-panel { display: none; }
+  .gx-bar { --P: 100cqw; --pad: 12px; --pin-l: 14px; --pin-r: 6px; height: 60px; }
+  .gx-bar::before { top: 4px; bottom: 4px; }
+  .gx-end { gap: 8px; }
+  .gx-end .pill, .nv.gx.scrolled .gx-end .pill { height: 44px; padding: 2px 20.4px 0 19.6px; }
+  /* the Menu pill */
+  /* the menu button: a round button with three lines that fold into an X */
+  .gx-end .burger { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 4.5px; width: 44px; height: 44px; padding: 0; border-radius: 50%;
+    box-shadow: inset 0 0 0 1px var(--edge); background: var(--fill); }
+  .gx-end .burger i, .gx-end .burger::after { content: ""; display: block; width: 18px; height: 1.5px; border-radius: 1px; background: var(--fg);
+    transition: transform .35s var(--gx-ease), opacity .2s var(--gx-ease); }
+  .nv.gx.open .gx-end .burger i:first-child { transform: translateY(6px) rotate(45deg); }
+  .nv.gx.open .gx-end .burger i:last-child { transform: scaleX(0); opacity: 0; }
+  .nv.gx.open .gx-end .burger::after { transform: translateY(-6px) rotate(-45deg); }
+  :is(body.y2, body.ph-photo) .nv.gx:not(.scrolled):not(.open) .gx-end .burger { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+
+  /* the sheet: full height, big links on hairlines, Download at the bottom */
+  .nv.gx + .mnav { display: flex; position: fixed; inset: 0; z-index: 59; flex-direction: column; padding: 92px 20px max(20px, env(safe-area-inset-bottom)); border-radius: 0;
+    background: #fff; box-shadow: none; overflow-y: auto; opacity: 0; visibility: hidden; transform: translateY(-8px);
+    transition: opacity .24s var(--gx-ease), transform .36s var(--gx-ease), visibility 0s .36s; }
+  .nv.gx.open + .mnav { opacity: 1; visibility: visible; transform: none; transition: opacity .24s var(--gx-ease), transform .36s var(--gx-ease), visibility 0s; }
+  .nv.gx + .mnav a:not(.pill) { position: relative; display: flex; align-items: center; justify-content: space-between; padding: 14px 4px; border-radius: 0;
+    border-top: 1px solid rgba(20, 23, 26, .08); font-size: 32px; font-weight: 500; line-height: 1.1; letter-spacing: -.03em; color: var(--gx-ink);
+    opacity: 0; transform: translateY(10px); transition: opacity .3s var(--gx-ease), transform .45s var(--gx-ease); }
+  .nv.gx + .mnav a:not(.pill)::after { content: ""; width: 22px; height: 22px; background-color: #9aa0a6; flex: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .nv.gx + .mnav a:not(.pill):nth-of-type(7) { border-bottom: 1px solid rgba(20, 23, 26, .08); }
+  .nv.gx + .mnav a:not(.pill):active { background: #f4f5f6; }
+  .nv.gx.open + .mnav a:not(.pill) { opacity: 1; transform: none; }
+  .nv.gx.open + .mnav a:nth-of-type(2) { transition-delay: .03s; } .nv.gx.open + .mnav a:nth-of-type(3) { transition-delay: .06s; }
+  .nv.gx.open + .mnav a:nth-of-type(4) { transition-delay: .09s; } .nv.gx.open + .mnav a:nth-of-type(5) { transition-delay: .12s; }
+  .nv.gx.open + .mnav a:nth-of-type(6) { transition-delay: .15s; } .nv.gx.open + .mnav a:nth-of-type(7) { transition-delay: .18s; }
+  .nv.gx + .mnav .pill { margin: auto 0 0; height: 56px; padding-top: 2px; border-radius: 999px; font-size: 16px; background: var(--gx-ink); color: #fff; flex: none; }
+  /* with the sheet open its own Download sits at the bottom, so the header one steps aside */
+  .gx-end .pill { transition: opacity .2s var(--gx-ease), background-color .2s var(--gx-ease), color .2s var(--gx-ease); }
+  .nv.gx.open .gx-end .pill { opacity: 0; pointer-events: none; }
+  html.gx-lock, html.gx-lock body { overflow: hidden; }
 }
-@media (max-width: 350px) { .gx-end .pill { display: none; } }
+@media (max-width: 340px) { .gx-end .pill { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .gx-panel, .gx.menu-open .gx-panel, .gx-p, .gx-p.on, .gx-t svg, .gx-tile img { transition: none !important; }
+  .gx-bar::before, .gx-brand, .gx-end, .gx-menus::before, .gx-t::before, .gx-l::before, .gx-t svg, .gx-panel, .gx-p, .gx.menu-open .gx-p.on,
+  .gx-end .pill, .gx-end .burger i, .gx-end .burger::after, .gx-tile img, .gx-cta span, .nv.gx + .mnav, .nv.gx.open + .mnav, .nv.gx + .mnav a { transition: none !important; }
 }
-
-/* The phone menu, in the same glass */
-.nv.gx + .mnav { background: rgba(14, 20, 26, .94); -webkit-backdrop-filter: blur(26px) saturate(1.5); backdrop-filter: blur(26px) saturate(1.5);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .09), 0 30px 60px -24px rgba(0, 0, 0, .6); border-radius: 18px; }
-.nv.gx + .mnav a { color: #f2f4f5; }
-.nv.gx + .mnav a:active { background: rgba(255, 255, 255, .08); }
-.nv.gx + .mnav .pill { background: #fff; color: #111; }

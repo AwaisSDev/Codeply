@@ -1,4 +1,4 @@
-// Glass navigation: menus open on hover (with a short grace period) or on click and keyboard.
+// Navigation: menus open on hover (with a short grace period) or on click and keyboard.
 // One panel morphs between them: it takes the size of the open menu, slides under its trigger,
 // and the content slides in from the side you moved toward.
 (function () {
@@ -9,6 +9,8 @@
   var panes = {};
   [].forEach.call(nav.querySelectorAll('.gx-p'), function (p) { panes[p.dataset.menu] = p; });
   var current = null, closeTimer = 0, openTimer = 0;
+  // Squircle corners: squircle.js draws them in browsers without native corner-shape.
+  [].forEach.call(nav.querySelectorAll('.gx-p, .gx-links a, .gx-tile'), function (el) { el.classList.add('sq'); });
   var fine = matchMedia('(hover: hover) and (pointer: fine)');
 
   function measure(p) {
@@ -27,6 +29,8 @@
     var br = bar.getBoundingClientRect(), tr = t.getBoundingClientRect();
     var cx = tr.left + tr.width / 2 - br.left;
     var x = size.w >= br.width ? (br.width - size.w) / 2 : Math.max(0, Math.min(cx - size.w / 2, br.width - size.w));
+    // Opening from closed: place the panel without sliding it in from where the last menu was.
+    if (!current) { panel.style.transition = 'none'; }
     panel.style.setProperty('--pw', size.w + 'px');
     panel.style.setProperty('--ph', size.h + 'px');
     panel.style.setProperty('--px', x + 'px');
@@ -44,6 +48,7 @@
       panes[k].setAttribute('aria-hidden', on ? 'false' : 'true');
     }
     triggers.forEach(function (b) { b.setAttribute('aria-expanded', b === t ? 'true' : 'false'); });
+    if (!current) { void panel.offsetWidth; panel.style.transition = ''; }
     nav.classList.add('menu-open');
     current = name;
     if (viaKeyboard) { var first = p.querySelector('a'); if (first) first.focus(); }
@@ -87,4 +92,15 @@
   document.addEventListener('click', function (e) { if (current && !bar.contains(e.target)) close(true); });
   nav.addEventListener('focusout', function (e) { if (current && !bar.contains(e.relatedTarget)) close(true); });
   addEventListener('resize', function () { if (current) close(true); });
+
+  // Phone sheet: lock the page behind it while it is open, and close it with Escape.
+  var burger = nav.querySelector('.burger');
+  new MutationObserver(function () {
+    document.documentElement.classList.toggle('gx-lock', nav.classList.contains('open'));
+  }).observe(nav, { attributes: true, attributeFilter: ['class'] });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !nav.classList.contains('open')) return;
+    nav.classList.remove('open');
+    if (burger) { burger.setAttribute('aria-expanded', 'false'); burger.focus(); }
+  });
 })();

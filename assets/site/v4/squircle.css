@@ -1,0 +1,56 @@
+/* Squircle: continuous-curvature corners (superellipse), never plain rounded rectangles.
+ *
+ * Usage: add class="sq" and set --sq-r (the visual radius) on any box.
+ *   <div class="sq card" style="--sq-r: 22px">…</div>
+ *
+ * 1. Browsers with `corner-shape` (Chromium 139+) render a true squircle natively.
+ *    Borders, shadows and outlines follow the curve with no JS.
+ * 2. Elsewhere, squircle.js replaces the corner with a clip-path squircle and
+ *    redraws borders as an SVG stroke. Shadows go on a wrapper (.sq-shadow) via drop-shadow.
+ *
+ * Pills (border-radius: 999px), circles and sharp corners (0–2px) do not need .sq.
+ */
+
+.sq {
+  --sq-r: 20px;
+  border-radius: var(--sq-r);
+}
+
+@supports (corner-shape: squircle) {
+  .sq {
+    /* corner-shape squircle needs a larger radius to read like an iOS continuous corner */
+    border-radius: calc(var(--sq-r) * 1.6);
+    corner-shape: squircle;
+  }
+}
+
+/* JS fallback marks elements it has processed */
+.sq[data-sq-fallback] {
+  border-radius: 0 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  position: relative;
+}
+
+.sq[data-sq-fallback] > svg.sq-stroke {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+/* Shadow wrapper: clip-path removes box-shadow, so lift via drop-shadow on the parent */
+.sq-shadow {
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.04)) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.06));
+}
+
+/* Radius tokens (visual radius; adjust per direction) */
+:root {
+  --sq-xs: 8px;   /* chips, kbd, small icon tiles */
+  --sq-sm: 12px;  /* inputs, list rows, small cards */
+  --sq-md: 18px;  /* cards */
+  --sq-lg: 24px;  /* hero panels, sheets, app frames */
+  --sq-xl: 36px;  /* device frames, big image panels */
+}

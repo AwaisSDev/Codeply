@@ -21,10 +21,12 @@
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
 <link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
+<link rel="stylesheet" href="/assets/site/v4/squircle.css">
 <link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
+<link rel="stylesheet" href="/assets/site/v4/sub.css">
 <script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
 </head>
-<body>
+<body class="ph-photo">
 <!-- ink doodles, Notion style -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
@@ -40,9 +42,8 @@
 <header class="nv gx" id="nv">
   <div class="gx-bar">
     <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t on" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button></nav>
+    <nav class="gx-menus" aria-label="Main"><button class="gx-t on" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
     <div class="gx-end">
-      <a class="gx-l" href="/about">About</a>
       <a class="pill pill-ink" href="/download">Download</a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
     </div>
@@ -55,7 +56,7 @@
         <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
           <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
           <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
+          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
         </div>
         <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
           <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
@@ -68,7 +69,7 @@
 <nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
 <main>
 
-<section class="ph">
+<section class="ph deep" style="--ph-img:url(/assets/site/v4/nature2/redwoods.webp)">
   <span class="kick">Yune Code</span>
   <h1>The agent in your terminal</h1>
   <p class="lede">Give it a task in plain English. It reads your code, edits it, runs commands and checks its work. Same account as the Yune app.</p>
@@ -107,13 +108,13 @@ Enter the code: ••••••
   <p class="sub t-c rv d1">Press <span class="kbd">Tab</span> to switch modes without leaving the prompt.</p>
   <div class="fgrid">
     <div class="fg rv"><span class="fi" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><path d="M5 19c0-3 1-5 3-6l3 3c-1 2-3 3-6 3zM9 13l6-6c2-2 4-3 6-3 0 2-1 4-3 6l-6 6"/><circle cx="15.5" cy="8.5" r="1.3"/></svg></span><b>Build</b><p>Reads, edits and verifies files, then tells you what changed.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#6a57f5"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3v.5A3 3 0 0 0 4 10.5a3 3 0 0 0 1 2.2A3 3 0 0 0 6 18a3 3 0 0 0 3 2h0V4zM15 4a3 3 0 0 1 3 3v.5a3 3 0 0 1 2 3 3 3 0 0 1-1 2.2A3 3 0 0 1 18 18a3 3 0 0 1-3 2V4z"/></svg></span><b>Plan</b><p>Investigates first, then writes a plan before touching anything.</p></div>
+    <div class="fg rv"><span class="fi" style="--c:#1a1a1a"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3v.5A3 3 0 0 0 4 10.5a3 3 0 0 0 1 2.2A3 3 0 0 0 6 18a3 3 0 0 0 3 2h0V4zM15 4a3 3 0 0 1 3 3v.5a3 3 0 0 1 2 3 3 3 0 0 1-1 2.2A3 3 0 0 1 18 18a3 3 0 0 1-3 2V4z"/></svg></span><b>Plan</b><p>Investigates first, then writes a plan before touching anything.</p></div>
     <div class="fg rv"><span class="fi" style="--c:#4bbf63"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.8 2.5 14.2 0 17M12 3.5c-2.5 2.8-2.5 14.2 0 17"/></svg></span><b>Ask</b><p>Answers questions from your codebase. Read-only, nothing changes.</p></div>
   </div>
   <p class="in-note rv" style="margin-top:22px"><span class="kbd">Esc</span> stops a run · <span class="kbd">Ctrl</span> <span class="kbd">J</span> new line · <span class="kbd">/</span> commands · <span class="kbd">Shift</span> <span class="kbd">Tab</span> toggles approvals</p>
 </section>
 <section class="band rv">
-  <div class="b-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a" aria-hidden="true"></span><span class="big" data-wisp="md" data-mood="happy" aria-hidden="true"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span></div>
+  <div class="b-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D" aria-hidden="true"></span><span class="big" data-wisp="md" data-mood="happy" aria-hidden="true"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span></div>
   <h2>Want the full app too?</h2>
   <p>Yune for Windows and macOS: Chat and Code, a real browser panel and the whole team.</p>
   <div class="hero-ctas center"><a class="pill pill-ink" href="/download">Download Yune</a><a class="pill pill-line" href="/code">Get Yune Code</a></div>
@@ -135,5 +136,6 @@ Enter the code: ••••••
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/home-e75b3eef.js"></script>
 <script src="/assets/site/v4/nav-4b9d2e17.js"></script>
+<script src="/assets/site/v4/squircle.js" defer></script>
 </body>
 </html>

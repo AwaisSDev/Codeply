@@ -21,10 +21,12 @@
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
 <link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
+<link rel="stylesheet" href="/assets/site/v4/squircle.css">
 <link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
+<link rel="stylesheet" href="/assets/site/v4/sub.css">
 <script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
 </head>
-<body>
+<body class="ph-photo">
 <!-- ink doodles, Notion style -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
@@ -40,9 +42,8 @@
 <header class="nv gx" id="nv">
   <div class="gx-bar">
     <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t on" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button></nav>
+    <nav class="gx-menus" aria-label="Main"><button class="gx-t" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t on" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
     <div class="gx-end">
-      <a class="gx-l" href="/about">About</a>
       <a class="pill pill-ink" href="/download">Download</a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
     </div>
@@ -55,7 +56,7 @@
         <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
           <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
           <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
+          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
         </div>
         <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
           <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
@@ -68,7 +69,7 @@
 <nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
 <main>
 
-<section class="ph" style="padding-bottom:0">
+<section class="ph" style="--ph-img:url(/assets/site/v4/nature2/mountains-fog.webp)">
   <span class="kick">Changelog</span>
   <h1>What’s new in Yune</h1>
   <p class="lede">Everything we’ve shipped, newest first.</p>
@@ -349,5 +350,6 @@
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/home-e75b3eef.js"></script>
 <script src="/assets/site/v4/nav-4b9d2e17.js"></script>
+<script src="/assets/site/v4/squircle.js" defer></script>
 </body>
 </html>

@@ -3,9 +3,11 @@
 /* ------- hero: one big photo, the app sitting in front of it ------- */
 /* --ov is how far the app window rides up over the photo. The photo is padded by the same amount at the
    bottom, so the words and buttons can never end up underneath the window, whatever the screen height. */
-.y2-hero { --ov: clamp(170px, 26vh, 300px); padding: 68px 12px 0; }
-.y2-top { position: relative; min-height: min(88vh, 860px); border-radius: 22px; overflow: hidden; background: #1b2a22;
-  display: flex; justify-content: center; padding: clamp(48px, 9vh, 112px) 0 calc(var(--ov) + 56px); }
+/* The photo starts right under the top edge so the navigation sits on it; it is 56px taller at the top to
+   make room, so the words and the app window stay where they were. */
+.y2-hero { --ov: clamp(170px, 26vh, 300px); padding: 12px 12px 0; }
+.y2-top { position: relative; min-height: calc(min(88vh, 860px) + 56px); border-radius: 22px; overflow: hidden; background: #1b2a22;
+  display: flex; justify-content: center; padding: calc(clamp(48px, 9vh, 112px) + 56px) 0 calc(var(--ov) + 56px); }
 .y2-top > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; transform: scale(1.02); animation: y2-drift 26s ease-in-out infinite alternate; }
 @keyframes y2-drift { to { transform: scale(1.06); } }
 /* a calm, even shade over the top half so the words always read; the photo stays clear below */
@@ -35,29 +37,7 @@
 .y2-app { position: relative; z-index: 3; max-width: 1020px; margin: calc(-1 * var(--ov)) auto 0; padding: 0 12px; }
 .y2-peek { position: absolute; z-index: 2; width: 70px; height: 70px; right: 64px; top: -56px; animation: hop 3.6s ease-in-out infinite; }
 .y2-win { background: #fff; border-radius: 16px; border: 1.5px solid #1f1f1f; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(6,20,40,.55); }
-.y2-body { display: grid; grid-template-columns: 230px 1fr; min-height: 430px; }
-.y2-side { background: var(--beige); border-right: 1px solid var(--line); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; }
-.y2-side small { color: var(--ink-3); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; margin: 14px 8px 6px; }
-.y2-new { background: #fff; border-radius: 10px; padding: 9px 12px; font-weight: 500; box-shadow: inset 0 0 0 1px var(--line); }
-.y2-it { display: flex; align-items: center; gap: 9px; padding: 8px; border-radius: 9px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.y2-it.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-.y2-it [data-wisp] { width: 20px; height: 20px; flex: none; }
-.y2-team { margin-top: auto; }
-.y2-team div { display: flex; gap: 6px; padding: 0 8px; }
-.y2-team [data-wisp] { width: 26px; height: 26px; }
-.y2-main { padding: 22px 26px; display: flex; flex-direction: column; gap: 12px; font-size: 14px; }
-.y2-u { align-self: flex-end; background: #2f6bff; color: #fff; padding: 10px 14px; border-radius: 16px 16px 4px 16px; max-width: 74%; }
-.y2-a { display: flex; gap: 10px; align-items: flex-start; color: var(--ink); }
-.y2-a [data-wisp] { width: 26px; height: 26px; flex: none; margin-top: -2px; }
-.y2-work { border-radius: 12px; padding: 12px 14px; box-shadow: inset 0 0 0 1px var(--line); max-width: 460px; }
-.y2-wh { display: flex; align-items: center; gap: 8px; font-weight: 500; font-size: 13px; margin-bottom: 4px; }
-.y2-wh em { margin-left: auto; font-style: normal; color: var(--ink-3); font-weight: 400; }
-.y2-ok { display: flex; align-items: center; gap: 14px; justify-content: space-between; border-radius: 12px; padding: 12px 14px; background: var(--beige); max-width: 560px; }
-.y2-ok small { display: block; color: var(--ink-3); font-size: 12px; } .y2-ok b { font-weight: 500; font-size: 13.5px; }
-.y2-btns { display: flex; gap: 6px; flex: none; }
-.y2-btns span { font-size: 12.5px; padding: 6px 12px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
-.y2-btns .y { background: #111; color: #fff; box-shadow: none; }
-.y2-box { margin-top: auto; display: flex; align-items: center; justify-content: space-between; color: var(--ink-3); padding: 13px 15px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line), 0 4px 12px -8px rgba(0,0,0,.2); }
+
 
 /* ------- ask once, then go outside ------- */
 .y2-out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
@@ -111,22 +91,15 @@
 
 /* ------- phones and small laptops ------- */
 @media (max-width: 1080px) {
-  .y2-body { grid-template-columns: 190px 1fr; }
 }
 @media (max-width: 760px) {
-  .y2-hero { --ov: 210px; padding: 64px 8px 0; }
-  .y2-top { min-height: 0; border-radius: 18px; padding: 44px 0 calc(var(--ov) + 64px); }
+  .y2-hero { --ov: 210px; padding: 8px 8px 0; }
+  .y2-top { min-height: 0; border-radius: 18px; padding: 100px 0 calc(var(--ov) + 64px); }
   .y2-top > img { object-position: 58% 60%; }
   .y2-hc h1 { font-size: 42px; }
   .y2-hc p { font-size: 16px; }
   .y2-app { padding: 0 8px; }
   .y2-peek { width: 54px; height: 54px; right: 28px; top: -44px; }
-  .y2-body { grid-template-columns: 1fr; min-height: 0; }
-  .y2-side { display: none; }
-  .y2-main { padding: 16px; font-size: 13.5px; }
-  .y2-u { max-width: 88%; }
-  .y2-wh em { display: none; }
-  .y2-ok { flex-direction: column; align-items: flex-start; }
   .y2-out { grid-template-columns: 1fr; gap: 34px; margin-top: 32px; }
   .y2-pic { aspect-ratio: 1.1; }
 }

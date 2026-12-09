@@ -49,6 +49,10 @@
       "destination": "/team.html"
     },
     {
+      "source": "/lantern/download",
+      "destination": "/lantern-download.html"
+    },
+    {
       "source": "/lantern",
       "destination": "/lantern.html"
     },
