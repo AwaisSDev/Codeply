@@ -185,6 +185,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .num-l { margin-top: 6px; font-size: 17px; color: var(--ink-2); }
 .bx.big .num-l { color: rgba(255,255,255,.92); }
 .bx-h { font-size: clamp(30px, 3.2vw, 44px); font-weight: 300; line-height: 1.08; letter-spacing: -.03em; max-width: 14ch; }
+.bx-stat.r { align-self: flex-end; text-align: right; }
+.bx.big .bx-stat { text-shadow: 0 1px 14px rgba(0,0,0,.35); }
 .bx-foot { margin-top: auto; font-size: 15px; color: rgba(255,255,255,.92); }
 .bx-mid { margin: auto; width: min(360px, 90%); }
 .bx .logos { display: flex; gap: 10px; margin-top: auto; flex-wrap: wrap; }
