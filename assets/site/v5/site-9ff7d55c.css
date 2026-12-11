@@ -26,8 +26,6 @@ h1, h2, h3, h4, p { margin: 0; }
 [data-wisp] { display: inline-block; }
 [data-wisp] svg { width: 100%; height: 100%; }
 .bot { display: inline-block; flex: none; object-fit: contain; }
-.ya-ag .bot { width: 26px; height: 26px; margin: -2px; }
-.ya-with .bot { width: 18px; height: 18px; margin: -1px 0; }
 
 /* ---------- announcement + nav ---------- */
 .ann { display: flex; justify-content: center; align-items: center; gap: 12px; min-height: 44px; padding: 6px 16px; background: #efedea; font-size: 14px; color: var(--ink-2); text-align: center; }
@@ -148,9 +146,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .sheet { background: var(--white); --sq-r: 18px; padding: 16px; box-shadow: 0 24px 50px -24px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.04); font-size: 14px; line-height: 1.45; }
 .sheet-h { display: flex; align-items: center; gap: 9px; margin-bottom: 10px; }
 .sheet-h :is([data-wisp], .bot) { width: 22px; height: 22px; flex: none; }
-.sheet-h .bot { width: 28px; height: 28px; margin: -3px; }
-.bub.a .bot { width: 24px; height: 24px; margin: -2px; }
-.il.lib .bot { width: 36px; height: 36px; margin: -5px -3px; }
 .sheet-h b { font-weight: 600; font-size: 14.5px; }
 .sheet-h small { display: block; color: var(--ink-3); font-size: 12px; }
 .pill-st { margin-left: auto; flex: none; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 500; background: #e6f4ec; color: var(--ok); }
@@ -471,10 +466,27 @@ h1, h2, h3, h4, p { margin: 0; }
   .media-crew > span { width: calc(33% - 6px); padding: 12px 6px 10px; font-size: 13px; gap: 6px; }
   .media-crew :is([data-wisp], .bot) { width: 44px; height: 44px; }
   .media-crew .lead { order: -1; width: calc(33% - 6px); padding-top: 12px; }
-  .media-crew .lead :is([data-wisp], .bot) { width: 44px; height: 44px; }
+  .media-crew .lead :is([data-wisp], .bot) { width: 52px; height: 52px; }
 }
 .hero-top > div:first-child:has(> h1:only-child) + .hero-side { padding-bottom: 4px; }
 .ya-model .em { color: var(--ya-3); }
 .ya-sess .em, .ya-loop .em { margin-left: auto; font-size: 10.5px; color: var(--ya-3); }
 .ya-steps .em { color: #2f9e4b; font-size: 11px; }
 .ya-me .i { width: 24px; height: 24px; flex: none; border-radius: 50%; display: grid; place-items: center; background: #2f8f5b; color: #fff; font-weight: 600; font-size: 11px; }
+
+/* teammate mascots: drawn a size up from the old wisps */
+.ya-ag .bot { width: 34px; height: 34px; margin: -6px -5px -6px -6px; }
+.ya-with .bot { width: 24px; height: 24px; margin: -4px -1px; }
+.sheet-h .bot { width: 38px; height: 38px; margin: -6px -4px; }
+.bub.a .bot { width: 32px; height: 32px; margin: -5px -4px -4px; }
+.il.lib .bot { width: 52px; height: 52px; margin: -10px -6px -8px -8px; }
+.crewline:has(.bot) { display: grid; grid-template-columns: repeat(5, 50px); gap: 2px 4px; }
+.crewline .bot { width: 50px; height: 50px; margin: 0; }
+.tile .bot { width: 86%; height: 86%; }
+.callout .bot { width: 32px; height: 32px; margin: -4px; }
+.mate .fc .bot { width: 116px; height: 116px; }
+.media-crew .bot { width: 96px; height: 96px; margin: -8px 0 -4px; }
+@media (max-width: 760px) {
+  .media-crew .bot { width: 58px; height: 58px; margin: -6px 0 -2px; }
+  .il.lib .bot { width: 46px; height: 46px; }
+}
