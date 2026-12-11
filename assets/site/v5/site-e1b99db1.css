@@ -178,12 +178,13 @@ h1, h2, h3, h4, p { margin: 0; }
 .bx { position: relative; overflow: hidden; --sq-r: 22px; background: var(--card); padding: 22px 24px; min-height: 270px; display: flex; flex-direction: column; }
 .bx.big { min-height: 560px; color: #fff; background: #7a8a80; }
 .bx.big > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.bx.big::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28), rgba(0,0,0,0) 35%, rgba(0,0,0,0) 65%, rgba(0,0,0,.4)); }
+.bx.big::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,0) 38%, rgba(0,0,0,0) 62%, rgba(0,0,0,.45)); }
 .bx.big > :not(img) { position: relative; z-index: 1; }
 .num { font-size: clamp(40px, 4.4vw, 56px); font-weight: 300; line-height: 1; letter-spacing: -.04em; }
 .num sup { font-size: .32em; letter-spacing: 0; vertical-align: top; position: relative; top: .3em; margin-left: 2px; }
 .num-l { margin-top: 6px; font-size: 17px; color: var(--ink-2); }
 .bx.big .num-l { color: rgba(255,255,255,.92); }
+.bx-h { font-size: clamp(30px, 3.2vw, 44px); font-weight: 300; line-height: 1.08; letter-spacing: -.03em; max-width: 14ch; }
 .bx-foot { margin-top: auto; font-size: 15px; color: rgba(255,255,255,.92); }
 .bx-mid { margin: auto; width: min(360px, 90%); }
 .bx .logos { display: flex; gap: 10px; margin-top: auto; flex-wrap: wrap; }
@@ -250,16 +251,18 @@ h1, h2, h3, h4, p { margin: 0; }
 .faq-more { margin-top: 18px; font-size: 14px; color: var(--ink-2); }
 .faq-more a { color: inherit; }
 
-/* ---------- G. closing banner ---------- */
-.cta { position: relative; margin: 0 6px; max-width: 1428px; margin-inline: auto; width: calc(100% - 12px); min-height: 420px; overflow: hidden; --sq-r: 26px; display: grid; place-items: center; text-align: center; padding: 60px 20px; isolation: isolate; background: #c5d3da; }
-.cta > img { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(26px) saturate(1.1); transform: scale(1.06); z-index: -2; }
-.cta::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255,255,255,.28); }
-.cta-bar { display: inline-flex; align-items: center; gap: 16px; padding: 7px 7px 7px 22px; --sq-r: 999px; background: var(--ink); color: #fff; font-size: 18px; box-shadow: 0 18px 40px -18px rgba(0,0,0,.5); }
-.cta-bar [data-wisp] { width: 26px; height: 26px; margin-left: -8px; }
-.cta-bar .btn { background: #fff; color: var(--ink); height: 42px; }
-.cta-bar .btn:hover { background: #ecebe8; }
-.cta p { margin-top: 22px; color: #262626; font-size: 16px; }
-.cta p a { color: inherit; text-underline-offset: 3px; }
+/* ---------- G. closing card: the ask on the left, a yes on the right ---------- */
+.end { padding: 0 var(--pad); }
+.end-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); min-height: 460px; overflow: hidden; --sq-r: 28px; background: var(--card); }
+.end-c { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 56px 52px; }
+.end-c .h2 { margin-top: 24px; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.08; letter-spacing: -.03em; }
+.end-c .lead { margin-top: 14px; max-width: 38ch; }
+.end-c .btns { margin-top: 28px; }
+.end-note { margin-top: 16px; font-size: 14px; color: var(--ink-2); }
+.end-note a { color: var(--ink); text-underline-offset: 3px; }
+.end-v { position: relative; display: grid; place-items: center; padding: 36px; overflow: hidden; background: #b9c5c0; }
+.end-v > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.end-v .sheet { position: relative; width: min(380px, 100%); }
 
 /* ---------- footer ---------- */
 .ft { padding: 72px var(--pad) 40px; display: grid; grid-template-columns: 240px repeat(4, minmax(0, 1fr)); gap: 40px 28px; font-size: 14.5px; }
@@ -421,9 +424,9 @@ h1, h2, h3, h4, p { margin: 0; }
   .car-v { min-height: 420px; order: -1; }
   .car-pane { padding: 20px; }
   .faq { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .cta { width: 100%; min-height: 340px; --sq-r: 0px; border-radius: 0; }
-  .cta-bar { flex-direction: column; gap: 12px; padding: 20px 20px 14px; --sq-r: 26px; font-size: 17px; }
-  .cta-bar [data-wisp] { margin: 0; }
+  .end-card { grid-template-columns: minmax(0, 1fr); --sq-r: 22px; }
+  .end-c { padding: 36px 24px; }
+  .end-v { min-height: 360px; padding: 20px; }
   .ft { grid-template-columns: 1fr 1fr; }
   .mates { grid-template-columns: 1fr 1fr; }
   .tp { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 56px; }
