@@ -13,6 +13,9 @@
   dds.forEach(function (d) {
     var b = d.querySelector('button'), t = null, hovered = 0;
     function set(o) { closeAll(d); d.classList.toggle('open', o); b.setAttribute('aria-expanded', o); }
+    d.addEventListener('focusout', function (event) {
+      if (!d.contains(event.relatedTarget)) set(false);
+    });
     // a click right after the hover opened it should not close it again
     b.addEventListener('click', function () { if (Date.now() - hovered < 500) return; set(!d.classList.contains('open')); });
     if (matchMedia('(hover: hover)').matches) {
@@ -28,6 +31,25 @@
   function setMenu(o) { if (!burger) return; if (o) document.documentElement.style.setProperty('--nvb', Math.round(nav.getBoundingClientRect().bottom) + 'px'); nav.classList.toggle('open', o); document.body.classList.toggle('menu-open', o); burger.setAttribute('aria-expanded', o); }
   if (burger) burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
   document.querySelectorAll('.mnav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  // Mark the section at the reading edge, just below the sticky header.
+  var links = Array.from(document.querySelectorAll('.toc a[href^="#"]'));
+  var sections = links.map(function (link) { return document.getElementById(link.hash.slice(1)); });
+  if (links.length) {
+    var active;
+    function trackSection() {
+      var current = 0;
+      sections.forEach(function (section, index) {
+        if (section && section.getBoundingClientRect().top <= 120) current = index;
+      });
+      if (active === links[current]) return;
+      if (active) active.removeAttribute('aria-current');
+      active = links[current];
+      active.setAttribute('aria-current', 'location');
+    }
+    addEventListener('scroll', trackSection, { passive: true });
+    trackSection();
+  }
 
   // reveal on scroll, once
   var items = document.querySelectorAll('.rv');
