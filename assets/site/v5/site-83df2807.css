@@ -33,7 +33,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .nv.scrolled { box-shadow: 0 1px var(--line); }
 .nv-in { max-width: var(--frame); margin: 0 auto; height: var(--nav-height); display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 var(--pad); }
 .brand { display: inline-flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 600; letter-spacing: -.05em; text-decoration: none; }
-.brand img { width: 42px; height: 42px; margin: -5px; }
+.brand img { width: 32px; height: 32px; }
 .nv-links { display: flex; align-items: center; gap: 12px; }
 .nv-links > a, .nv-dd > button { display: inline-flex; align-items: center; gap: 4px; height: 36px; padding: 0 11px; border: 0; border-radius: 999px; background: none; font-size: 15px; color: var(--ink); text-decoration: none; cursor: pointer; }
 .nv-links > a:hover, .nv-dd > button:hover, .nv-dd.open > button { background: var(--card); }
@@ -66,8 +66,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .btn-ink:hover { background: #363636; }
 .btn-line { color: var(--ink); box-shadow: inset 0 0 0 1px #17171726; }
 .btn-line:hover { background: #17171708; }
-.btn-sm { background: #f3f4f5; height: 36px; padding: 0 17px; font-size: 14px; }
-.btn-sm:hover { background: #e9ebed; }
+.btn-sm { background: var(--ink); color: white; height: 40px; padding: 0 17px; font-size: 14px; }
+.btn-sm:hover { background: #363636; }
 .btns { display: flex; flex-wrap: wrap; gap: 14px; }
 .arrow-link { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 4px; }
 .arrow-link:hover { text-decoration-color: var(--ink); }
@@ -440,6 +440,9 @@ div.team-stat img { background: #fff; border-radius: 12px; padding: 8px; }
   .hero .btn { padding-inline: 14px; }
   .nv-links { display: none; }
   .burger { display: grid; }
+  .nv-end { flex: none; gap: 4px; }
+  .nv-end .btn-sm { height: 44px; gap: 6px; padding-inline: 16px; }
+  .mnav > * { flex: none; }
   .mnav { position: fixed; inset: var(--nvb, 64px) 0 0; z-index: 49; display: flex; flex-direction: column; gap: 2px; padding: 16px 20px 32px; background: var(--bg); overflow-y: auto; opacity: 0; visibility: hidden; transition: opacity .2s var(--ease), visibility .2s; }
   .mnav small { margin: 16px 0 4px; color: var(--ink-3); font-size: 13.5px; }
   .mnav a { display: block; padding: 10px 0; font-size: 22px; font-weight: 300; letter-spacing: -.01em; text-decoration: none; border-bottom: 1px solid var(--line); }
@@ -554,9 +557,9 @@ div.team-stat img { background: #fff; border-radius: 12px; padding: 8px; }
   .hero-note { text-wrap: balance; }
   .hero-top .in-cmd code { font-size: 12px; }
   .hero .btn { font-size: 14px; padding: 0 13px; gap: 6px; height: 44px; }
-  .nv-in { padding-right: 10px; }
+  .nv-in { padding-right: 10px; gap: 8px; }
   .brand { font-size: 21px; }
-  .brand img { width: 36px; height: 36px; }
+  .brand img { width: 28px; height: 28px; }
   .mates { grid-template-columns: 1fr; }
   .mate .fc { height: 130px; }
 }
@@ -586,4 +589,48 @@ div.team-stat img { background: #fff; border-radius: 12px; padding: 8px; }
 .mate .fc .bot { width: 116px; height: 116px; }
 @media (max-width: 760px) {
   .il.lib .bot { width: 46px; height: 46px; }
+}
+
+/* Yune Code terminal preview */
+.cli-demo { --mode: #79abff; background: #f1f5fa; text-align: center; padding: clamp(20px, 5vw, 64px) 16px 28px; }
+.cli-demo[data-mode="Plan"] { --mode: #f5c45d; }
+.cli-demo[data-mode="Ask"] { --mode: #81c995; }
+.cli-demo .term { margin: auto; max-width: 880px; background: #0e0e10; text-align: left; font-size: clamp(13px, 1.1vw, 15px); line-height: 1.45; box-shadow: 0 18px 38px -16px #16203855; }
+.cli-demo .term-b { height: 42px; position: relative; color: #d2d3d7; }
+.cli-demo .term-b i { background: #ff6059; }
+.cli-demo .term-b i:nth-child(2) { background: #ffbe30; }
+.cli-demo .term-b i:nth-child(3) { background: #29c840; }
+.cli-demo .term-b a { margin-left: auto; display: grid; place-items: center; width: 44px; height: 42px; margin-right: -10px; }
+.cli-demo .term-b a:focus-visible { outline: 2px solid white; outline-offset: -5px; }
+.cli-demo .term-b span { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; font-size: 13px; }
+.cli-body { padding: clamp(18px, 3vw, 36px); color: #9ca4b3; }
+.cli-banner { border: 1px solid #3868ca; width: fit-content; padding: 24px 30px; }
+.cli-welcome, .cli-prompt, .cli-status { display: flex; gap: 12px; align-items: center; }
+.cli-welcome { gap: 24px; }
+.cli-welcome svg { width: 80px; flex: none; }
+.cli-welcome b, .cli-welcome span { color: #f3f4f6; }
+.cli-banner dl { display: grid; grid-template-columns: auto 1fr; gap: 0 1ch; margin: 20px 0 0; }
+.cli-banner dd { margin: 0; color: #c6ccda; }
+.cli-demo .cli-warn { color: #f2c665; }
+.cli-prompt { margin-top: 36px; border: 1px solid #464951; padding: 10px 14px; }
+.cli-status { margin-top: 8px; justify-content: space-between; font-size: .92em; }
+.cli-demo [data-cli-mode] { color: var(--mode); }
+.cli-demo:not([data-mode="Build"]) .cli-prompt { border-color: var(--mode); }
+.cli-try { display: inline-flex; background: white; padding: 4px; border-radius: 40px; margin-top: 32px; box-shadow: var(--lift); }
+.cli-try button { cursor: pointer; background: none; border-radius: inherit; border: 0; font-size: 15px; padding: 0 22px; min-height: 44px; }
+.cli-try button[aria-pressed="true"] { background: var(--ink); color: white; }
+.cli-demo p { margin: 12px auto 0; color: var(--ink-2); font-size: 15px; text-wrap: balance; }
+@media (max-width: 680px) {
+  .cli-demo { padding: 10px 10px 18px; }
+  .cli-demo .term { font-size: 12px; }
+  .cli-body { padding: 16px 12px; }
+  .cli-welcome { flex-direction: column; text-align: center; gap: 12px; }
+  .cli-welcome svg { width: 50px; }
+  .cli-banner { padding: 18px 10px; width: 100%; }
+  .cli-banner dl { gap: 6px 1ch; overflow-wrap: anywhere; }
+  .cli-prompt { margin-top: 20px; padding: 8px; }
+  .cli-status { display: grid; gap: 4px; }
+  .cli-try { margin-top: 18px; }
+  .cli-try button { padding: 0 17px; }
+  .cli-demo p { font-size: 14px; }
 }

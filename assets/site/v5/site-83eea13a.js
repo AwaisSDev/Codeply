@@ -26,11 +26,29 @@
   document.addEventListener('click', function (e) { if (!e.target.closest('.nv-dd')) closeAll(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeAll(); setMenu(false); } });
 
+  var cli = document.querySelector('.cli-demo');
+  if (cli) {
+    var modes = cli.querySelectorAll('.cli-try button');
+    modes.forEach(function (button) {
+      button.addEventListener('click', function () {
+        var mode = button.textContent;
+        cli.dataset.mode = mode;
+        modes.forEach(function (item) { item.setAttribute('aria-pressed', item === button); });
+        cli.querySelectorAll('[data-cli-mode]').forEach(function (label) { label.textContent = mode + ' mode'; });
+        cli.querySelector('[role="status"]').textContent = button.dataset.hint;
+      });
+    });
+  }
+
   // phone menu
   var burger = document.querySelector('.burger');
   function setMenu(o) { if (!burger) return; if (o) document.documentElement.style.setProperty('--nvb', Math.round(nav.getBoundingClientRect().bottom) + 'px'); nav.classList.toggle('open', o); document.body.classList.toggle('menu-open', o); burger.setAttribute('aria-expanded', o); }
   if (burger) burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
-  document.querySelectorAll('.mnav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.querySelectorAll('.mnav a, .nv-end a, .nv .brand').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  addEventListener('resize', function () {
+    if (nav.classList.contains('open')) setMenu(matchMedia('(max-width: 900px)').matches);
+  });
 
   // Mark the section at the reading edge, just below the sticky header.
   var links = Array.from(document.querySelectorAll('.toc a[href^="#"]'));
