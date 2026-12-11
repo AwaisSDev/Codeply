@@ -26,17 +26,58 @@
   document.addEventListener('click', function (e) { if (!e.target.closest('.nv-dd')) closeAll(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeAll(); setMenu(false); } });
 
+  // Sample terminal transcripts. The preview never collects credentials.
   var cli = document.querySelector('.cli-demo');
   if (cli) {
-    var modes = cli.querySelectorAll('.cli-try button');
-    modes.forEach(function (button) {
-      button.addEventListener('click', function () {
-        var mode = button.textContent;
-        cli.dataset.mode = mode;
-        modes.forEach(function (item) { item.setAttribute('aria-pressed', item === button); });
-        cli.querySelectorAll('[data-cli-mode]').forEach(function (label) { label.textContent = mode + ' mode'; });
-        cli.querySelector('[role="status"]').textContent = button.dataset.hint;
+    var modes = cli.querySelectorAll('[data-scene]');
+    var captions = {
+      login: 'Sample account only. No email is sent.',
+      ask: 'Ask reads your project and answers without changing files.',
+      plan: 'Plan lays out the steps so you can review them before editing.',
+      build: 'Build edits files and checks the result. You approve changes first.'
+    };
+    var next = cli.querySelector('.cli-next');
+    var step = 0;
+    function updateAccount(signedIn) {
+      cli.querySelector('.cli-user').hidden = !signedIn;
+      cli.querySelector('.cli-welcome strong').textContent = signedIn ? 'Welcome back, Mira!' : 'Sign in to Yune Code';
+    }
+    function showScene(scene) {
+      cli.dataset.mode = scene;
+      modes.forEach(function (button) {
+        var selected = button.dataset.scene === scene;
+        button.setAttribute('aria-pressed', selected);
+        document.getElementById(button.getAttribute('aria-controls')).hidden = !selected;
+        if (selected) cli.querySelector('[data-cli-mode]').textContent = scene === 'login' ? 'Demo account' : button.textContent + ' mode';
       });
+      cli.querySelector('.cli-caption').textContent = captions[scene];
+      step = 0;
+      cli.querySelectorAll('[data-step]').forEach(function (row) { row.hidden = true; });
+      next.textContent = 'Use demo email →';
+      updateAccount(scene !== 'login');
+    }
+    modes.forEach(function (button) {
+      button.addEventListener('click', function () { showScene(button.dataset.scene); });
+    });
+    next.addEventListener('click', function () {
+      step++;
+      if (step === 1) {
+        cli.querySelector('[data-step="code"]').hidden = false;
+        next.textContent = 'Verify demo code →';
+      } else if (step === 2) {
+        cli.querySelector('[data-step="ready"]').hidden = false;
+        next.textContent = 'Try a question →';
+        updateAccount(true);
+        cli.querySelector('.cli-caption').textContent = 'Signed in for this demo. Start Yune Code in your project folder.';
+      } else {
+        showScene('ask');
+        cli.querySelector('[data-scene="ask"]').focus();
+      }
+    });
+    document.getElementById('show-login').addEventListener('click', function () {
+      showScene('login');
+      next.focus({ preventScroll: true });
+      cli.scrollIntoView({ block: 'start' });
     });
   }
 

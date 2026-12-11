@@ -591,46 +591,76 @@ div.team-stat img { background: #fff; border-radius: 12px; padding: 8px; }
   .il.lib .bot { width: 46px; height: 46px; }
 }
 
-/* Yune Code terminal preview */
-.cli-demo { --mode: #79abff; background: #f1f5fa; text-align: center; padding: clamp(20px, 5vw, 64px) 16px 28px; }
-.cli-demo[data-mode="Plan"] { --mode: #f5c45d; }
-.cli-demo[data-mode="Ask"] { --mode: #81c995; }
-.cli-demo .term { margin: auto; max-width: 880px; background: #0e0e10; text-align: left; font-size: clamp(13px, 1.1vw, 15px); line-height: 1.45; box-shadow: 0 18px 38px -16px #16203855; }
-.cli-demo .term-b { height: 42px; position: relative; color: #d2d3d7; }
+/* Yune Code sample session and setup */
+.cli-demo, #install { scroll-margin-top: calc(var(--nav-height) + 16px); }
+.cli-demo { --mode: #8cbaff; background: #f1f5fa; text-align: center; padding: 32px 16px; }
+.cli-demo[data-mode="plan"] { --mode: #f5c45d; }
+.cli-demo[data-mode="ask"] { --mode: #81c995; }
+.cli-demo [hidden] { display: none; }
+.cli-demo button { -webkit-tap-highlight-color: transparent; }
+.cli-try { display: inline-flex; background: white; padding: 4px; border-radius: 40px; margin-bottom: 26px; box-shadow: var(--lift); }
+.cli-try button { cursor: pointer; background: none; border-radius: inherit; border: 0; font-size: 15px; padding: 0 22px; min-height: 44px; }
+.cli-try button[aria-pressed="true"] { background: var(--ink); color: white; }
+.cli-demo .term { margin: auto; max-width: 850px; background: #111214; text-align: left; font-size: clamp(13px, 1.1vw, 15px); line-height: 1.55; box-shadow: 0 18px 38px -16px #16203855; }
+.cli-demo .term-b { height: 44px; position: relative; color: #d2d3d7; }
 .cli-demo .term-b i { background: #ff6059; }
 .cli-demo .term-b i:nth-child(2) { background: #ffbe30; }
 .cli-demo .term-b i:nth-child(3) { background: #29c840; }
-.cli-demo .term-b a { margin-left: auto; display: grid; place-items: center; width: 44px; height: 42px; margin-right: -10px; }
-.cli-demo .term-b a:focus-visible { outline: 2px solid white; outline-offset: -5px; }
 .cli-demo .term-b span { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; font-size: 13px; }
-.cli-body { padding: clamp(18px, 3vw, 36px); color: #9ca4b3; }
-.cli-banner { border: 1px solid #3868ca; width: fit-content; padding: 24px 30px; }
-.cli-welcome, .cli-prompt, .cli-status { display: flex; gap: 12px; align-items: center; }
-.cli-welcome { gap: 24px; }
-.cli-welcome svg { width: 80px; flex: none; }
-.cli-welcome b, .cli-welcome span { color: #f3f4f6; }
-.cli-banner dl { display: grid; grid-template-columns: auto 1fr; gap: 0 1ch; margin: 20px 0 0; }
-.cli-banner dd { margin: 0; color: #c6ccda; }
-.cli-demo .cli-warn { color: #f2c665; }
-.cli-prompt { margin-top: 36px; border: 1px solid #464951; padding: 10px 14px; }
-.cli-status { margin-top: 8px; justify-content: space-between; font-size: .92em; }
-.cli-demo [data-cli-mode] { color: var(--mode); }
-.cli-demo:not([data-mode="Build"]) .cli-prompt { border-color: var(--mode); }
-.cli-try { display: inline-flex; background: white; padding: 4px; border-radius: 40px; margin-top: 32px; box-shadow: var(--lift); }
-.cli-try button { cursor: pointer; background: none; border-radius: inherit; border: 0; font-size: 15px; padding: 0 22px; min-height: 44px; }
-.cli-try button[aria-pressed="true"] { background: var(--ink); color: white; }
-.cli-demo p { margin: 12px auto 0; color: var(--ink-2); font-size: 15px; text-wrap: balance; }
+.cli-demo .term-b small { margin-left: auto; color: #b8c0ce; font-size: 12px; }
+.cli-body { padding: 26px clamp(18px, 3vw, 36px) 18px; color: #b1b6bf; overflow-wrap: anywhere; }
+.cli-welcome, .cli-status { display: flex; gap: 16px; align-items: center; }
+.cli-welcome svg { width: 52px; flex: none; }
+.cli-welcome strong, .cli-body b, .cli-answer { color: #f4f5f6; }
+.cli-body b { font-weight: 450; }
+.cli-user { margin-left: auto; font-size: .93em; }
+.cli-transcript { min-height: 280px; padding-block: 26px; }
+.cli-transcript p + p, .cli-transcript ol { margin-top: 8px; }
+.cli-transcript ol { padding-left: 3ch; }
+.cli-question { color: white; margin-bottom: 22px; }
+.cli-question span, .cli-status span:first-child { color: var(--mode); }
+.cli-diff { margin: 8px 0 14px; }
+.cli-diff div { padding: 4px 12px; background: #301f24; color: #ffada8; }
+.cli-diff div + div { background: #142d22; color: #95ecb4; }
+.cli-transcript p.cli-answer { margin-top: 18px; }
+.cli-next { border: 0; border-radius: 10px; background: #263452; color: #c6daff; padding: 9px 14px; cursor: pointer; margin-top: 20px; min-height: 44px; }
+.cli-next:focus-visible { outline-color: white; }
+.cli-next:hover { background: #314366; }
+.cli-status { padding-top: 14px; justify-content: space-between; font-size: .93em; border-top: 1px solid #35373b; }
+.cli-caption { margin: 24px auto 0; color: var(--ink-2); font-size: 15px; text-wrap: balance; }
+.cli-guide { display: grid; grid-template-columns: 1fr 1.2fr; gap: 8%; }
+.cli-guide .lead { margin: 16px 0 24px; max-width: 38ch; }
+.cli-guide a, .hero-note a { text-underline-offset: 3px; }
+.cli-guide ol { list-style: none; padding: 0; margin: 0; counter-reset: setup; }
+.cli-guide li { position: relative; padding-left: 52px; counter-increment: setup; }
+.cli-guide li::before { content: counter(setup); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 32px; height: 32px; font-size: 15px; background: var(--card); border-radius: 50%; }
+.cli-guide li + li { margin-top: 32px; }
+.cli-guide h3 { font-size: 19px; letter-spacing: -.02em; font-weight: 530; }
+.cli-guide li p { color: var(--ink-2); font-size: 16px; margin-top: 5px; }
+.cli-guide .install { margin-top: 14px; max-width: 360px; }
+.cli-guide .in-cmd { box-shadow: var(--lift); }
+@media (max-width: 900px) {
+  .cli-guide { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .cli-guide .lead { margin: 12px 0 20px; font-size: 16px; }
+  .cli-guide li { padding-left: 40px; }
+  .cli-guide li + li { margin-top: 24px; }
+  .cli-guide h3 { font-size: 18px; }
+  .cli-guide li p { font-size: 15px; }
+  .cli-guide .in-cmd button, #install .in-cmd button, #install .in-tabs button { min-height: 44px; }
+  #install .in-cmd { padding-left: 10px; gap: 6px; }
+  #install .in-cmd button { padding-inline: 10px; }
+}
 @media (max-width: 680px) {
-  .cli-demo { padding: 10px 10px 18px; }
-  .cli-demo .term { font-size: 12px; }
-  .cli-body { padding: 16px 12px; }
-  .cli-welcome { flex-direction: column; text-align: center; gap: 12px; }
-  .cli-welcome svg { width: 50px; }
-  .cli-banner { padding: 18px 10px; width: 100%; }
-  .cli-banner dl { gap: 6px 1ch; overflow-wrap: anywhere; }
-  .cli-prompt { margin-top: 20px; padding: 8px; }
-  .cli-status { display: grid; gap: 4px; }
-  .cli-try { margin-top: 18px; }
-  .cli-try button { padding: 0 17px; }
-  .cli-demo p { font-size: 14px; }
+  .cli-demo { padding: 18px 10px; }
+  .cli-demo .term { font-size: 13px; }
+  #install .in-cmd code { font-size: clamp(11px, 3.35vw, 13px); }
+  .cli-body { padding: 16px 14px; }
+  .cli-welcome { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; }
+  .cli-welcome svg { width: 42px; grid-row: 1 / 3; }
+  .cli-user { grid-column: 2; margin: 0; }
+  .cli-try { margin-bottom: 18px; }
+  .cli-try button { padding-inline: clamp(10px, 3.4vw, 18px); font-size: 14px; }
+  .cli-transcript { min-height: 304px; padding-block: 20px; }
+  .cli-diff div { padding: 5px 6px; font-size: 12px; }
+  .cli-caption { margin: 16px auto 0; font-size: 14px; }
 }

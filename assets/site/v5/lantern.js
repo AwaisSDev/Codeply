@@ -1,14 +1,24 @@
 (function () {
-  var scenes = document.querySelector('.ln-scenes');
-  var controls = scenes.querySelectorAll('[data-view]');
-  var shots = scenes.querySelectorAll('img');
-  controls.forEach(function (button, index) {
-    button.addEventListener('click', function () {
-      scenes.dataset.view = button.dataset.view;
-      controls.forEach(function (item, i) {
-        item.setAttribute('aria-pressed', i === index);
-        shots[i].hidden = i !== index;
-      });
+  var stage = document.querySelector('.ln-stage');
+  var tabs = stage.querySelectorAll('[data-view]');
+  function showTab(tab) {
+    tabs.forEach(function (item) {
+      item.setAttribute('aria-pressed', item === tab);
+      document.getElementById(item.getAttribute('aria-controls')).hidden = item !== tab;
+    });
+  }
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { showTab(tab); });
+  });
+  stage.querySelector('.ln-recent').addEventListener('click', function () {
+    showTab(tabs[0]);
+    tabs[0].focus();
+  });
+  var agents = stage.querySelectorAll('[data-example]');
+  agents.forEach(function (agent) {
+    agent.addEventListener('click', function () {
+      agents.forEach(function (item) { item.setAttribute('aria-pressed', item === agent); });
+      stage.querySelector('.ln-compose p').textContent = agent.dataset.example;
     });
   });
 

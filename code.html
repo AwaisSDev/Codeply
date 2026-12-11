@@ -17,7 +17,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/squircle.css">
-<link rel="stylesheet" href="/assets/site/v5/site-83df2807.css">
+<link rel="stylesheet" href="/assets/site/v5/site-e26bd4c4.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -57,114 +57,98 @@
   <div class="intro">
     <div class="hero-top">
       <h1>Yune in your<br>terminal<span>.</span></h1>
-      <p>Yune edits your code, runs tests and shows you the changes.</p>
+      <p>Ask about your project, plan a change or let Yune make the edit and run your tests.</p>
       <div class="install" id="install">
         <div class="in-tabs" role="group" aria-label="Your system"><button class="on" type="button" aria-pressed="true" data-cmd="irm https://codeply.app/install.ps1 | iex">Windows</button><button type="button" aria-pressed="false" data-cmd="curl -fsSL https://codeply.app/install.sh | sh">macOS · Linux</button></div>
         <div class="in-cmd sq"><code>irm https://codeply.app/install.ps1 | iex</code><button type="button">Copy</button></div>
       </div>
-      <p class="hero-note">Requires <b>Node.js 18+ and npm.</b> Run <span class="kbd sq">codeply login</span> once.</p>
+      <p class="hero-note">Requires <b>Node.js 18+ and npm.</b> <a href="#signin">How to sign in</a></p>
     </div>
     <img class="hero-art" src="/assets/site/v5/code.webp" alt="" width="724" height="543" fetchpriority="high">
   </div>
-  <div class="preview cli-demo" data-mode="Build" role="group" aria-label="Yune Code terminal preview">
+  <div class="preview cli-demo" data-mode="build" role="group" aria-label="Interactive Yune Code demo">
+    <div class="cli-try" role="group" aria-label="Preview a terminal session">
+      <button type="button" data-scene="login" aria-pressed="false" aria-controls="cli-login">Sign in</button>
+      <button type="button" data-scene="ask" aria-pressed="false" aria-controls="cli-ask">Ask</button>
+      <button type="button" data-scene="plan" aria-pressed="false" aria-controls="cli-plan">Plan</button>
+      <button type="button" data-scene="build" aria-pressed="true" aria-controls="cli-build">Build</button>
+    </div>
     <div class="term sq">
-      <div class="term-b"><i></i><i></i><i></i><span>Yune Code</span>
-        <a href="/assets/site/google/cli.png" target="_blank" rel="noopener" aria-label="Open original CLI screenshot in a new tab" title="Open original CLI screenshot"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"/></svg></a>
-      </div>
+      <div class="term-b"><i></i><i></i><i></i><span>Yune Code</span><small>Demo</small></div>
       <div class="cli-body">
-        <!-- Responsive rendition of the codeply-cli 0.6.0 start screen. -->
-        <div class="cli-banner">
-          <div class="cli-welcome">
+        <div class="cli-welcome">
             <svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true">
               <defs><linearGradient id="cli-blue" x2="0" y2="1"><stop stop-color="#6fa3ff"/><stop offset="1" stop-color="#1f56e0"/></linearGradient></defs>
               <path fill="url(#cli-blue)" fill-rule="evenodd" d="M3 0h4v1h2v2h1v4H9v2H7v1H3V9H1V7H0V3h1V1h2zM3 3v2h1V3zM6 3v2h1V3z"/>
             </svg>
-            <div><b>Welcome to Codeply CLI!</b><br>Send <span>/help</span> for help, <span>?</span> for shortcuts<br><span class="b" data-cli-mode>Build mode</span> · tab to switch</div>
-          </div>
-          <dl>
-            <dt>Directory:</dt><dd>~/Desktop/brewlab-cafe</dd>
-            <dt>Account:</dt><dd class="cli-warn">not signed in, send /login to sign in</dd>
-            <dt>Model:</dt><dd>Haze 2 (auto)</dd>
-          </dl>
+          <div><strong>Welcome back, Mira!</strong><br><span>~/brewlab-cafe</span></div>
+          <div class="cli-user"><span class="g">●</span> mira@example.com</div>
         </div>
-        <div class="cli-prompt"><span class="b">›</span> Ask for a change, a fix, or an explanation</div>
-        <div class="cli-status"><span><span data-cli-mode>Build mode</span> (tab to switch) · ? for shortcuts</span><span class="cli-warn">not signed in · /login</span></div>
+        <div class="cli-transcript" id="cli-login" hidden>
+          <p class="cli-question"><span>$</span> codeply login</p>
+          <p>Email: <b>mira@example.com</b></p>
+          <div data-step="code" hidden>
+            <p>Code sent to mira@example.com.</p>
+            <p>Code from the email: <b>••••••</b></p>
+          </div>
+          <div data-step="ready" hidden>
+            <p class="g">✓ Signed in as mira@example.com.</p>
+            <p class="cli-question"><span>$</span> codeply</p>
+          </div>
+          <button class="cli-next" type="button">Use demo email →</button>
+        </div>
+        <div class="cli-transcript" id="cli-ask" hidden>
+          <p class="cli-question"><span>›</span> Where do we set the free shipping minimum?</p>
+          <p><span class="g">●</span> Search <b>shipping</b> in src/</p>
+          <p><span class="g">●</span> Read <b>src/cart.ts</b></p>
+          <p class="cli-answer">The cart checks <b>FREE_SHIPPING_MIN</b> in <b>src/cart.ts</b>. The minimum is $50, before tax.</p>
+        </div>
+        <div class="cli-transcript" id="cli-plan" hidden>
+          <p class="cli-question"><span>›</span> Plan a lower free shipping minimum of $35.</p>
+          <p><span class="g">●</span> Read <b>src/cart.ts</b> and <b>cart.test.ts</b></p>
+          <ol>
+            <li>Lower the minimum from $50 to $35.</li>
+            <li>Check totals of $34.99 and $35.</li>
+            <li>Run the cart tests.</li>
+          </ol>
+        </div>
+        <div class="cli-transcript" id="cli-build">
+          <p class="cli-question"><span>›</span> Make shipping free on orders of $35 or more.</p>
+          <p><span class="g">●</span> Update <b>src/cart.ts</b></p>
+          <div class="cli-diff"><div>− const FREE_SHIPPING_MIN = 50</div><div>+ const FREE_SHIPPING_MIN = 35</div></div>
+          <p><span class="g">●</span> Run <b>npm test</b> <span class="g">· 12 passed</span></p>
+          <p class="cli-answer">Free shipping now starts at $35.</p>
+        </div>
+        <div class="cli-status"><span data-cli-mode>Build mode</span><span>Haze 2 (auto)</span></div>
       </div>
     </div>
-    <div class="cli-try" role="group" aria-label="Preview a mode">
-      <button type="button" aria-pressed="true" data-hint="Reads, edits and verifies files.">Build</button>
-      <button type="button" aria-pressed="false" data-hint="Investigates, then writes a plan.">Plan</button>
-      <button type="button" aria-pressed="false" data-hint="Answers questions about your code without editing files.">Ask</button>
-    </div>
-    <p role="status">Reads, edits and verifies files.</p>
+    <p class="cli-caption" role="status">Build edits files and checks the result. You approve changes first.</p>
   </div>
 </section>
 
-<section class="sec" data-car>
-  <h2 class="h2 rv">Up and running in three steps</h2>
-  <div class="car sq rv">
-    <div class="car-p">
-      <ol>
-        <li><button class="t" type="button">Install with one line</button><p>Paste the install command into PowerShell, or a terminal on macOS, Linux or WSL.</p></li>
-        <li><button class="t" type="button">Sign in once</button><p>Enter the code from your email. It’s the same account as the Yune app.</p></li>
-        <li><button class="t" type="button">Give it a task</button><p>Run it in any project and say what you need. It reads, edits, runs and checks, then tells you what changed.</p></li>
-      </ol>
-      <div class="car-ctl"><button type="button" data-prev aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button type="button" data-next aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button><span class="car-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+<section class="sec" id="signin">
+  <div class="cli-guide">
+    <div>
+      <h2 class="h2">Sign in once.</h2>
+      <p class="lead">Use the same email as the <a href="/app">Yune app</a>. If you’re new, create your account in the desktop app first.</p>
+      <button type="button" class="btn btn-line" id="show-login">Try the sign-in demo <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
     </div>
-    <div class="car-v" aria-hidden="true">
-      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>PowerShell</span></div><div class="term-in">PS C:\code&gt; irm https://codeply.app/install.ps1 | iex
-<span class="d">Downloading…</span>
-<span class="g">●</span> Installed. Run <span class="w">codeply</span> to start.</div></div></div>
-      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>Terminal</span></div><div class="term-in">$ codeply login
-<span class="d">Email:</span> you@yourmail.com
-<span class="d">Enter the code:</span> ••••••
-<span class="g">●</span> Signed in</div></div></div>
-      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>yune code</span></div><div class="term-in"><span class="b">›</span> fix the failing test in math.js
-<span class="g">●</span> Read src/math.js
-<span class="g">●</span> Update src/math.js
-<span class="g">●</span> Run npm test <span class="d">· 12 passed</span></div></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" data-sw>
-  <h2 class="h2 rv">Build, Plan or Ask</h2>
-  <div class="sw">
-    <div class="sw-opts" role="tablist" aria-label="Modes">
-      <button type="button" role="tab">Build</button>
-      <button type="button" role="tab">Plan</button>
-      <button type="button" role="tab">Ask</button>
-    </div>
-    <div class="sw-vis" aria-hidden="true">
-      <div class="sw-pane"><div class="ppic sq">
-        <div class="term sq"><div class="term-in"><span class="b">Build mode</span>
-<span class="d">›</span> add a loading spinner to the save button
-<span class="g">●</span> Update src/Save.tsx
-<span class="g">●</span> Run npm test <span class="d">· 31 passed</span>
-<span class="w">●</span> Done. The button shows a spinner
-  while it saves.</div></div></div></div>
-      <div class="sw-pane"><div class="ppic sq">
-        <div class="term sq"><div class="term-in"><span class="b">Plan mode</span>
-<span class="d">›</span> move the cart to the new API
-<span class="g">●</span> Read 9 files
-<span class="w">Plan</span>
-  1. Swap fetchCart for api.cart.get
-  2. Update the 3 callers
-  3. Add a test for empty carts
-<span class="d">Nothing changed yet.</span></div></div></div></div>
-      <div class="sw-pane"><div class="ppic sq">
-        <div class="term sq"><div class="term-in"><span class="b">Ask mode</span>
-<span class="d">›</span> where do we check the user’s plan?
-<span class="g">●</span> Search “plan” in src/
-<span class="w">●</span> In src/auth/limits.ts, line 42.
-  checkPlan() runs before every
-  request. Read-only, nothing changed.</div></div></div></div>
-    </div>
-    <div class="sw-desc">
-      <div><p>Reads, edits and verifies files, then tells you what changed. Every edit and command asks first unless you turn approvals off.</p></div>
-      <div><p>Investigates first, then writes a plan before touching anything. Approve it and switch to Build to carry it out.</p></div>
-      <div><p>Answers questions from your codebase. Read-only: nothing changes.</p></div>
-    </div>
+    <ol>
+      <li>
+        <h3>Run the login command</h3>
+        <p>After <a href="#install">installing Yune Code</a>, open your terminal.</p>
+        <div class="install"><div class="in-cmd sq"><code>codeply login</code><button type="button" aria-label="Copy login command">Copy</button></div></div>
+      </li>
+      <li>
+        <h3>Check your inbox</h3>
+        <p>Enter your email address when prompted. Paste the one-time code from your inbox into the terminal.</p>
+      </li>
+      <li>
+        <h3>Start in your project folder</h3>
+        <p>Run this command and ask Yune for your first change.</p>
+        <div class="install"><div class="in-cmd sq"><code>codeply</code><button type="button" aria-label="Copy start command">Copy</button></div></div>
+      </li>
+    </ol>
   </div>
 </section>
 
@@ -191,7 +175,7 @@
     <h2 class="h2 rv">Questions about Yune Code</h2>
     <div>
       <div class="faq-l">
-        <details><summary>Where does it run?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Windows (PowerShell), macOS, Linux and WSL. Install Node.js 18 or newer with npm first. The installer adds Yune Code under the command <code>codeply</code>.</p></details>
+        <details><summary>Where does it run?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Windows (PowerShell), macOS, Linux and WSL. Install Node.js 18 or newer with npm first. The installer adds Yune Code under the command <code>codeply</code>. <a href="/assets/site/google/cli.png">View the CLI welcome screen</a>.</p></details>
         <details><summary>Is it the same account as the app?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Sign in with <code>codeply login</code> and you get the same account and memory as the Yune app.</p></details>
         <details><summary>Can I make a single edit without the full agent?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes: <code>codeply apply "&lt;instruction&gt;" --file path/to/file</code> makes one checked edit and exits.</p></details>
         <details><summary>Can I use a local model?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. <code>codeply provider ollama</code> switches to a local or cloud Ollama model.</p></details>
@@ -211,10 +195,10 @@
       <p class="end-note">Want the full app too? <a href="/download">Download Yune</a></p>
     </div>
     <div class="end-v" aria-hidden="true">
-      <div class="sheet sq"><div class="sheet-h"><img class="bot yune" src="/assets/site/v5/bots/yune.svg" alt=""><div><small>Yune wants to start</small><b>Your morning brief, every day at 7:30</b></div></div>
-        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Weather, calendar and what’s due</div></div>
-        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Mail that needs you, drafts ready</div></div>
-        <div class="ok2"><span>Not now</span><span class="y">Yes</span></div></div>
+      <div class="sheet sq"><div class="sheet-h"><img class="bot yune" src="/assets/site/v5/bots/yune.svg" alt=""><div><small>Yune Code wants to edit</small><b>Update the free shipping minimum</b></div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Change the cart minimum to $35</div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Run the cart tests</div></div>
+        <div class="ok2"><span>Not now</span><span class="y">Approve</span></div></div>
     </div>
   </div>
 </section>
@@ -229,6 +213,6 @@
 </div>
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
 <script src="/assets/site/v4/squircle.js"></script>
-<script src="/assets/site/v5/site-83eea13a.js"></script>
+<script src="/assets/site/v5/site-dbbe0012.js"></script>
 </body>
 </html>

@@ -17,8 +17,8 @@
 <link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site/v4/squircle.css">
-<link rel="stylesheet" href="/assets/site/v5/lantern.css?v=8726bda1">
-<link rel="stylesheet" href="/assets/site/v5/site-83df2807.css">
+<link rel="stylesheet" href="/assets/site/v5/lantern.css?v=5f65e991">
+<link rel="stylesheet" href="/assets/site/v5/site-e26bd4c4.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="lantern">
@@ -56,43 +56,96 @@
 <main id="main">
 <section class="ln-hero ln-land">
   <h1><img src="/assets/products/lantern/icon.svg" alt="" width="84" height="84">Lantern<span>.</span></h1>
-  <p class="lead">A browser with Yune built in. Give it a task across your tabs and step in before it books, pays or sends.</p>
-  <div class="btns"><a class="btn btn-ink" href="/lantern/download"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span>Download Lantern</span></a><a class="btn btn-line" href="#demo">Try a task <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+  <p class="lead">A browser with Yune built in. Your agents work across tabs and ask before they book, pay or send.</p>
+  <div class="btns"><a class="btn btn-ink" href="/lantern/download"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span>Download Lantern</span></a><a class="btn btn-line" href="#demo">Try the demo <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
   <p class="hero-note">Free for Windows, macOS and Linux</p>
-  <div class="ln-scenes" data-view="agent">
-    <div class="ln-window">
-      <img src="/assets/products/lantern/agent-1200.webp" srcset="/assets/products/lantern/agent-1200.webp 1200w, /assets/products/lantern/agent-2400.webp 2400w" sizes="(max-width: 680px) 300vw, (max-width: 1180px) 88vw, 1000px" width="1200" height="750" alt="Lantern researching Kyoto on Wikipedia with Yune’s itinerary and hotel approval in the sidebar" fetchpriority="high">
-      <img src="/assets/products/lantern/hero-1200.webp" srcset="/assets/products/lantern/hero-1200.webp 1200w, /assets/products/lantern/hero-2400.webp 2400w" sizes="(max-width: 680px) 300vw, (max-width: 1180px) 88vw, 1000px" width="1200" height="750" alt="Lantern new tab with the search box and a list of tasks for Yune" hidden>
-      <p class="ln-caption">Search the web, start a task or pick up where Yune left off.</p>
+
+  <div class="ln-stage" id="demo" role="group" aria-label="Interactive Lantern demo">
+    <div class="ln-browser">
+      <div class="ln-bar">
+        <span class="ln-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div class="ln-tabs" role="group" aria-label="Browser tabs">
+          <button type="button" data-view="stay" aria-pressed="true" aria-controls="ln-stay"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>Lake Tahoe</button>
+          <button type="button" data-view="new" aria-pressed="false" aria-controls="ln-new"><span aria-hidden="true">+</span> New tab</button>
+        </div>
+        <span class="ln-brand"><img src="/assets/products/lantern/icon.svg" alt="" width="24" height="24">Lantern</span>
+      </div>
+      <div class="ln-content">
+        <div class="ln-rail" aria-hidden="true">
+          <span>Agents</span>
+          <div><img src="/assets/site/v5/bots/yune.svg" class="bot" width="36" height="36" alt=""> Yune</div>
+          <div><img src="/assets/site/v5/bots/owl.svg" class="bot" width="36" height="36" alt=""> Research</div>
+          <div><img src="/assets/site/v5/bots/cockatoo.svg" class="bot" width="36" height="36" alt=""> Travel</div>
+          <div><img src="/assets/site/v5/bots/bluebird.svg" class="bot" width="36" height="36" alt=""> Inbox</div>
+          <div><img src="/assets/site/v5/bots/goldfish.svg" class="bot" width="36" height="36" alt=""> Finance</div>
+          <span>Favorites</span>
+          <div><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Mail</div>
+          <div><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Calendar</div>
+          <div><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Saved stays</div>
+        </div>
+        <div class="ln-page" id="ln-stay">
+          <div class="ln-book">
+            <div class="ln-lake">
+              <div><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Lake Tahoe, California</div>
+              <b>Shoreline Cabin</b>
+            </div>
+            <div class="ln-listing">
+              <div><strong>Entire cabin</strong><span>★ 4.96</span></div>
+              <p>2 guests · 1 bedroom · Lake access</p>
+              <div class="ln-dates">
+                <span>Check-in<b>Mar 14</b></span>
+                <span>Check-out<b>Mar 16</b></span>
+                <span>Guests<b>2 adults</b></span>
+              </div>
+              <div><strong>$280</strong> per night</div>
+            </div>
+          </div>
+          <div class="ln-conversation">
+            <div class="ln-chathead"><img src="/assets/site/v5/bots/yune.svg" class="bot" width="42" height="42" alt=""> Yune <small>Trip planning</small></div>
+            <p class="ln-ask">Find a cabin by the lake for two, under $300 a night.</p>
+            <div class="ln-work">
+              <div><img src="/assets/site/v5/bots/owl.svg" class="bot" width="36" height="36" alt=""><span>Compared 6 cabins</span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+              <div><img src="/assets/site/v5/bots/cockatoo.svg" class="bot" width="36" height="36" alt=""><span>Checked March 14–16</span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+            </div>
+            <div id="lnok">
+              <h3>Book Shoreline Cabin?</h3>
+              <p>2 nights · 2 guests · $560 total</p>
+              <div class="ln-acts">
+                <button type="button" class="btn btn-line" data-act="no">Not now</button>
+                <button type="button" class="btn btn-ink" data-act="yes">Approve</button>
+              </div>
+              <div class="ln-result" hidden><span role="status"></span><button type="button" class="btn btn-line" data-act="reset">Reset</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="ln-new" id="ln-new" hidden>
+          <div class="ln-picker" role="group" aria-label="Choose a teammate">
+            <button type="button" aria-pressed="false" data-example="Compare the cancellation policies in these tabs."><img src="/assets/site/v5/bots/owl.svg" class="bot" width="54" height="54" alt="">Research</button>
+            <button type="button" aria-pressed="true" data-example="Find a cabin by the lake for two, under $300 a night."><img src="/assets/site/v5/bots/yune.svg" class="bot" width="54" height="54" alt="">Yune</button>
+            <button type="button" aria-pressed="false" data-example="Plan a weekend in Tahoe with a stop at Emerald Bay."><img src="/assets/site/v5/bots/cockatoo.svg" class="bot" width="54" height="54" alt="">Travel</button>
+          </div>
+          <div class="ln-compose"><p aria-live="polite">Find a cabin by the lake for two, under $300 a night.</p>
+            <div><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg> Across open tabs</div>
+          </div>
+          <button type="button" class="ln-recent"><img src="/assets/site/v5/bots/yune.svg" class="bot" width="32" height="32" alt="">Resume Lake Tahoe trip <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </div>
+      </div>
     </div>
-    <div class="ln-controls" role="group" aria-label="Browser preview">
-      <button type="button" data-view="agent" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Agent view</button>
-      <button type="button" data-view="home" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>New tab</button>
-    </div>
+    <small>Interactive demo · No real booking</small>
   </div>
 </section>
 
-<section class="sec" id="demo">
+<section class="sec">
   <div class="ln-split">
     <div class="ln-copy">
       <h2 class="h2">You get the final say.</h2>
-      <p class="lead">Ask Yune to plan a weekend in Kyoto. It can compare inns, check dates and fill out the booking form in your signed-in tabs.</p>
-      <p class="lead">You can take over at any point. When it’s time to book, Yune waits for your approval.</p>
+      <p class="lead">Follow along in the sidebar or take over a tab at any time. Yune stops before a payment, booking or message and waits for your approval.</p>
     </div>
-    <div class="ln-test">
-      <div class="ln-request">Find a ryokan with a private onsen for under $320 a night.</div>
-      <div class="ln-card" id="lnok">
-        <div class="ln-from"><img class="bot" src="/assets/site/v5/bots/yune.svg" alt="" width="40" height="40">Yune <small>Booking.com</small></div>
-        <h3>Book Hiiragiya Annex?</h3>
-        <p>March 14–16 · 2 guests · $596 total</p>
-        <div class="ln-acts">
-          <button type="button" class="btn btn-line" data-act="no">Not now</button>
-          <button type="button" class="btn btn-ink" data-act="yes">Approve</button>
-        </div>
-        <div class="ln-result" hidden><span role="status"></span><button type="button" class="btn btn-line" data-act="reset">Reset</button></div>
-      </div>
-      <small>Interactive demo · No real booking</small>
-    </div>
+    <ul class="ln-team">
+      <li><img src="/assets/site/v5/bots/owl.svg" class="bot" width="60" height="60" alt=""><div><b>Research</b><p>Compares listings across your open tabs.</p></div></li>
+      <li><img src="/assets/site/v5/bots/cockatoo.svg" class="bot" width="60" height="60" alt=""><div><b>Travel</b><p>Checks your dates and fills in the details.</p></div></li>
+      <li><img src="/assets/site/v5/bots/bluebird.svg" class="bot" width="60" height="60" alt=""><div><b>Inbox</b><p>Finds the confirmation when it arrives.</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -100,11 +153,11 @@
   <div class="ln-split">
     <div class="ln-copy">
       <h2 class="h2">Bring your own agent.</h2>
-      <p class="lead">Use Yune’s built-in tools or connect another agent. Each task appears in the sidebar with the same approval rules.</p>
-      <p class="lead">Lantern’s MCP server runs on your computer. Replace the access token to disconnect all clients.</p>
+      <p class="lead">Connect your favorite tools to Lantern. Every agent follows the same approval rules.</p>
+      <p class="lead">Lantern runs its MCP server locally. You can revoke access at any time.</p>
     </div>
     <ul class="ln-agents">
-      <li><img src="/assets/site/v4/yune-logo.svg?v=2" alt="">Codeply harness <small>Default</small></li>
+      <li><img src="/assets/site/v4/yune-logo.svg?v=2" alt="">Yune <small>Default</small></li>
       <li><img src="/assets/logos/claude.svg" alt="">Claude Code <small>Your Claude plan</small></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>OpenCode <small>Your providers</small></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg>Custom command <small>Via MCP</small></li>
@@ -114,12 +167,12 @@
 <section class="sec">
   <h2 class="h2">Inside the browser.</h2>
   <div class="ln-features">
-    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 4v16"/></svg>Vertical tabs</h3><p>With favorites up top and the agents beside them.</p></div>
+    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 4v16"/></svg>Vertical tabs</h3><p>Keep favorites and agents beside your tabs.</p></div>
     <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/></svg>One address bar</h3><p>Searches your tabs, bookmarks and history as you type.</p></div>
-    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>Tracker blocking</h3><p>Ad networks and cross-site trackers, blocked by default.</p></div>
-    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Dark pages</h3><p>Every site in dark, when you want it.</p></div>
-    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Routines</h3><p>A morning brief, a price watch, a weekly reading list, on a schedule.</p></div>
-    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.7L4 15M4 20v-5h5"/></svg>Updates itself</h3><p>New versions download in the background and install on restart.</p></div>
+    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>Tracker blocking</h3><p>Block ad networks and cross-site trackers by default.</p></div>
+    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Dark pages</h3><p>Switch any site to dark mode.</p></div>
+    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Routines</h3><p>Schedule a morning brief or track a price.</p></div>
+    <div><h3><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.7L4 15M4 20v-5h5"/></svg>Automatic updates</h3><p>New versions download in the background and install on restart.</p></div>
   </div>
 </section>
 <section class="sec" id="faq">
@@ -153,7 +206,7 @@
 </footer>
 </div>
 <script src="/assets/site/v4/squircle.js"></script>
-<script src="/assets/site/v5/site-83eea13a.js"></script>
-<script src="/assets/site/v5/lantern.js?v=c1545eaf"></script>
+<script src="/assets/site/v5/site-dbbe0012.js"></script>
+<script src="/assets/site/v5/lantern.js?v=c07468f2"></script>
 </body>
 </html>
