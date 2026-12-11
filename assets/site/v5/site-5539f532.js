@@ -47,6 +47,7 @@
       if (extra) extra(i);
     }
     function stop() { touched = true; clearInterval(timer); }
+    root.addEventListener('focusin', stop);
     opts.forEach(function (o, n) { o.addEventListener('click', function () { stop(); show(n); }); });
     if (!reduce && every && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (es) {
@@ -59,7 +60,33 @@
   }
   document.querySelectorAll('[data-sw]').forEach(function (root) {
     var opts = [].slice.call(root.querySelectorAll('.sw-opts button'));
-    group(root, opts, [[].slice.call(root.querySelectorAll('.sw-pane')), [].slice.call(root.querySelectorAll('.sw-desc > div'))], null, 5200);
+    var descriptions = [].slice.call(root.querySelectorAll('.sw-desc > div'));
+    var tabs = root.querySelector('.sw-opts');
+    var layout = matchMedia('(max-width: 900px)');
+    function orient() { tabs.setAttribute('aria-orientation', layout.matches ? 'horizontal' : 'vertical'); }
+    orient();
+    layout.addEventListener('change', orient);
+    opts.forEach(function (tab, i) {
+      tab.id = 'feature-tab-' + i;
+      descriptions[i].id = 'feature-panel-' + i;
+      descriptions[i].setAttribute('role', 'tabpanel');
+      descriptions[i].setAttribute('aria-labelledby', tab.id);
+      tab.setAttribute('aria-controls', descriptions[i].id);
+    });
+    var features = group(root, opts, [root.querySelectorAll('.sw-pane'), descriptions], function (i) {
+      opts.forEach(function (tab, n) { tab.tabIndex = i === n ? 0 : -1; });
+    }, 5200);
+    tabs.addEventListener('keydown', function (event) {
+      var next = features.i;
+      if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = opts.length - 1;
+      else if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next++;
+      else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next--;
+      else return;
+      event.preventDefault();
+      features.show(next);
+      opts[features.i].focus();
+    });
   });
   document.querySelectorAll('[data-car]').forEach(function (root) {
     var opts = [].slice.call(root.querySelectorAll('button.t')), dots = [].slice.call(root.querySelectorAll('.car-dots i'));
