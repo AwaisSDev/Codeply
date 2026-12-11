@@ -59,9 +59,13 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
+  // On small screens the panel height follows the selected example.
+  // Only advance automatically when there is room for the fixed desktop layout.
+  var compact = matchMedia('(max-width: 900px)');
+
   // a group of options that shows one pane at a time; advances on its own while in view until you pick one
   function group(root, opts, panes, extra, every) {
-    var i = 0, timer = null, touched = false, seen = false;
+    var i = 0, timer = null, touched = false, visible = false;
     function show(k) {
       i = (k + opts.length) % opts.length;
       opts.forEach(function (o, n) { o.setAttribute('aria-selected', n === i); if (o.closest('li')) o.closest('li').classList.toggle('on', n === i); });
@@ -72,9 +76,16 @@
     root.addEventListener('focusin', stop);
     opts.forEach(function (o, n) { o.addEventListener('click', function () { stop(); show(n); }); });
     if (!reduce && every && 'IntersectionObserver' in window) {
+      function syncTimer() {
+        clearInterval(timer);
+        if (visible && !touched && !compact.matches) {
+          timer = setInterval(function () { show(i + 1); }, every);
+        }
+      }
+      compact.addEventListener('change', syncTimer);
       new IntersectionObserver(function (es) {
-        var v = es[0].isIntersecting; clearInterval(timer);
-        if (v && !touched) timer = setInterval(function () { show(i + 1); }, every);
+        visible = es[0].intersectionRatio >= .4;
+        syncTimer();
       }, { threshold: .4 }).observe(root);
     }
     show(0);
@@ -84,10 +95,9 @@
     var opts = [].slice.call(root.querySelectorAll('.sw-opts button'));
     var descriptions = [].slice.call(root.querySelectorAll('.sw-desc > div'));
     var tabs = root.querySelector('.sw-opts');
-    var layout = matchMedia('(max-width: 900px)');
-    function orient() { tabs.setAttribute('aria-orientation', layout.matches ? 'horizontal' : 'vertical'); }
+    function orient() { tabs.setAttribute('aria-orientation', compact.matches ? 'horizontal' : 'vertical'); }
     orient();
-    layout.addEventListener('change', orient);
+    compact.addEventListener('change', orient);
     opts.forEach(function (tab, i) {
       tab.id = 'feature-tab-' + i;
       descriptions[i].id = 'feature-panel-' + i;
