@@ -4,79 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yune: chat and code in one app</title>
-<meta name="description" content="Yune is the app for Windows and macOS. A Chat mode for your inbox, calendar and research, and a Code mode for your projects.">
+<meta name="description" content="The Yune app for Windows and macOS. Ask in plain words: Yune sorts your inbox, plans your week and builds your projects, then checks its work before it tells you it’s done.">
 <link rel="canonical" href="https://codeply.app/app">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yune">
 <meta property="og:title" content="Yune: chat and code in one app">
-<meta property="og:description" content="Yune is the app for Windows and macOS. A Chat mode for your inbox, calendar and research, and a Code mode for your projects.">
+<meta property="og:description" content="The Yune app for Windows and macOS. Ask in plain words: Yune sorts your inbox, plans your week and builds your projects, then checks its work before it tells you it’s done.">
 <meta property="og:url" content="https://codeply.app/app">
 <meta property="og:image" content="https://codeply.app/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fdfcfc">
 <link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
-<link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
 <link rel="stylesheet" href="/assets/site/v4/squircle.css">
-<link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
-<link rel="stylesheet" href="/assets/site/v4/sub.css">
 <link rel="stylesheet" href="/assets/site/v4/app-window.css">
-<script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
+<link rel="stylesheet" href="/assets/site/v5/site-fa806c32.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="ph-photo">
-<!-- ink doodles, Notion style -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
-  <symbol id="d-plane" viewBox="0 0 48 40"><path d="M3 18 45 3 33 37 22 25Z"/><path d="M22 25 45 3M22 25l-2 11 7-6"/></symbol>
-  <symbol id="d-env" viewBox="0 0 48 36"><rect x="3" y="3" width="42" height="30" rx="4"/><path d="M4 6l20 15L44 6"/></symbol>
-  <symbol id="d-cal" viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="29" rx="5"/><path d="M4 16h32M13 3v8M27 3v8"/><path d="M12 24l4 4 9-9"/></symbol>
-  <symbol id="d-code" viewBox="0 0 48 32"><path d="M15 6 4 16l11 10M33 6l11 10-11 10M27 3l-6 26"/></symbol>
-  <symbol id="d-check" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><path d="M11 18.5l5 5 9-10"/></symbol>
-  <symbol id="d-squig" viewBox="0 0 80 16"><path d="M2 9c6-8 12 8 19 0s12-8 19 0 12 8 19 0 12-8 19 0"/></symbol>
-  <symbol id="d-bars" viewBox="0 0 44 36"><path d="M4 33h36"/><rect x="8" y="18" width="7" height="15" rx="2"/><rect x="19" y="10" width="7" height="23" rx="2"/><rect x="30" y="4" width="7" height="29" rx="2"/></symbol>
-  <symbol id="d-cup" viewBox="0 0 40 40"><path d="M7 15h22v9a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z"/><path d="M29 18h3a4 4 0 0 1 0 8h-3M14 4c-2 3 2 5 0 8M21 4c-2 3 2 5 0 8"/></symbol>
-</svg>
-<header class="nv gx" id="nv">
-  <div class="gx-bar">
-    <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t on" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
-    <div class="gx-end">
-      <a class="pill pill-ink" href="/download">Download</a>
-      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-    </div>
-<div class="gx-panel">
-        <div class="gx-p" id="gx-products" data-menu="products" aria-hidden="true">
-          <div class="gx-intro"><b>One Yune, everywhere</b><p>The same Yune and the same team on your desktop, in your terminal and in your browser.</p><a class="gx-cta" href="/download">Download <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/app">Yune<small>Chat and code in one app</small></a><a href="/code">Yune Code<small>The agent in your terminal</small></a><a href="/lantern">Lantern<small>Your browser, with agents inside</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/app"><img src="/assets/site/v4/nav/yune.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune</span></a><a class="gx-tile" href="/code"><img src="/assets/site/v4/nav/code.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune Code</span></a><a class="gx-tile" href="/lantern"><img src="/assets/site/v4/nav/lantern.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Lantern</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
-          <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
-          <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/docs">Docs<small>Getting started</small></a><a href="/changelog">Changelog<small>What’s new</small></a><a href="/blog">Blog<small>Notes from Yune</small></a><a href="/careers">Careers<small>Work with us</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/changelog"><img src="/assets/site/v4/nav/new.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">What’s new</span></a></div>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></symbol><symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></symbol><symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></svg>
+<div class="ann"><span><b>Yune 3.0 is out.</b> The team keeps working while your PC is off.</span><a href="/changelog#v3">See what’s new</a></div>
+<header class="nv" id="nv">
+  <div class="nv-in">
+    <a class="brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a>
+    <nav class="nv-links" aria-label="Main">
+      <div class="nv-dd"><button type="button" aria-expanded="false" aria-controls="m-products">Products<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        <div class="nv-menu sq" id="m-products">
+          <a class="feat sq" href="/download"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy"><span><b>Get Yune</b><small>Free on Windows and macOS</small></span></a>
+          <a class="sq" href="/app"><span class="tile sq"><img src="/assets/site/v4/yune-logo.svg?v=2" alt=""></span><span><b>Yune</b><small>Chat and code in one app</small></span></a>
+          <a class="sq" href="/code"><span class="tile sq"><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg></span><span><b>Yune Code</b><small>The agent in your terminal</small></span></a>
+          <a class="sq" href="/lantern"><span class="tile sq"><img src="/assets/products/lantern/icon.svg" alt=""></span><span><b>Lantern</b><small>Your browser, with agents inside</small></span></a>
         </div>
       </div>
+      <a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a>
+    </nav>
+    <div class="nv-end">
+      <a class="btn btn-line btn-sm" href="/code">Get Yune Code</a>
+      <a class="btn btn-ink btn-sm" href="/download">Download</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic m" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic x" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
   </div>
 </header>
-<nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
-<main>
-
-<section class="ph" style="--ph-img:url(/assets/site/v4/nature2/mountains-fog.webp)">
-  <span class="kick">The Yune app for Windows and macOS</span>
-  <h1>Chat and code, in one app</h1>
-  <p class="lede">Ask in plain words. Yune sorts your inbox, plans your week and builds your projects, then checks its work before it tells you it’s done.</p>
-  <div class="hero-ctas center"><a class="pill pill-ink" href="/download">Download Yune</a><a class="pill pill-soft" href="/docs">Read the docs</a></div>
-  <div class="ph-art"><svg class="dd pa-sp1"><use href="#d-spark"/></svg><svg class="dd pa-sp2"><use href="#d-spark"/></svg><svg class="dd pa-sq"><use href="#d-squig"/></svg><svg class="dd pa-pl"><use href="#d-plane"/></svg>
-    <div class="appwin ya" aria-hidden="true">
+<nav class="mnav" aria-label="Menu"><small>Products</small><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><small>Explore</small><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a><a class="btn btn-ink" href="/download">Download Yune</a></nav>
+<div class="frame">
+<main id="main">
+<section class="hero">
+  <span class="tile sq"><img src="/assets/site/v4/yune-logo.svg?v=2" alt=""></span>
+  <div class="hero-top">
+    <div>
+      <h1>The Yune app: chat and code in one window, on Windows and macOS</h1>
+      <div class="btns"><a class="btn btn-ink" href="/download">Download Yune</a><a class="btn btn-line" href="/docs">Read the docs</a></div>
+      <p class="hero-note"><b>Free to start.</b> For Windows, and Macs with Apple silicon or Intel.</p>
+    </div>
+    <div class="hero-side"><p>Ask in plain words. Yune sorts your inbox, plans your week and builds your projects, then checks its work before it tells you it’s done.</p></div>
+  </div>
+  <div class="media sq" style="--wt:172px">
+    <img class="bg" src="/assets/site/v4/nature2/redwoods.webp" alt="Tall redwoods in morning light" fetchpriority="high">
+    <p class="media-t">Make me a florist website</p>
+    <div class="media-win ya-wrap" aria-hidden="true">
+<div class="ya">
       <svg width="0" height="0" style="position:absolute">
         <symbol id="ya-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
         <symbol id="ya-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol>
@@ -120,7 +106,7 @@
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><div><b>Security</b><span>Security</span></div></div>
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="blob" data-color="#4BBF63"></span><div><b>Testing</b><span>Testing &amp; QA</span></div></div>
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="circle" data-color="#2F9BFF"></span><div><b>Docs</b><span>Documentation &amp; Writing</span></div></div>
-          <div class="ya-me"><i>S</i><div><b>Sam</b><span>Signed in</span></div><svg><use href="#ya-chart-column"/></svg></div>
+          <div class="ya-me"><span class="i">S</span><div><b>Sam</b><span>Signed in</span></div><svg><use href="#ya-chart-column"/></svg></div>
         </aside>
         <div class="ya-main">
           <div class="ya-head"><span data-wisp="sm"></span><b>Wisp</b><span class="ya-sub">Your agent</span></div>
@@ -135,8 +121,8 @@
               <li><b>Testing:</b> Opened it in a real browser at three sizes. No errors, nothing overflows.</li>
             </ul>
             <div class="ya-steps">
-              <div><svg><use href="#ya-check"/></svg>Wrote index.html <em>+214</em></div>
-              <div><svg><use href="#ya-check"/></svg>Wrote styles.css <em>+168</em></div>
+              <div><svg><use href="#ya-check"/></svg>Wrote index.html <span class="em">+214</span></div>
+              <div><svg><use href="#ya-check"/></svg>Wrote styles.css <span class="em">+168</span></div>
             </div>
             <div class="sq ya-ok"><div><small>Wisp wants to publish</small><b>bloom-florist to Vercel</b></div><div class="ya-btns"><span>Not now</span><span class="y">Allow</span></div></div>
           </div>
@@ -145,7 +131,7 @@
             <div class="ya-row">
               <svg class="ic"><use href="#ya-plus"/></svg>
               <span class="ya-perm ok"><svg><use href="#ya-shield-check"/></svg>Accept edits</span>
-              <span class="ya-model">Opus 5.5 <em>High</em><svg><use href="#ya-chevron-down"/></svg></span>
+              <span class="ya-model">Opus 5.5 <span class="em">High</span><svg><use href="#ya-chevron-down"/></svg></span>
               <svg class="ic"><use href="#ya-mic"/></svg>
               <span class="ya-send"><svg><use href="#ya-arrow-up"/></svg></span>
             </div>
@@ -156,125 +142,169 @@
           <b class="ya-name">Wisp</b><span class="ya-role">Your agent</span>
           <div class="sq ya-pc"><span class="sq"><i data-wisp="sm"></i></span><div><b>Wisp’s computer</b><span>Working on bloom-florist</span></div></div>
           <div class="ya-lh">Sessions<svg><use href="#ya-plus"/></svg></div>
-          <div class="sq ya-sess"><svg><use href="#ya-message-circle"/></svg>Florist site<em>now</em></div>
+          <div class="sq ya-sess"><svg><use href="#ya-message-circle"/></svg>Florist site<span class="em">now</span></div>
           <div class="ya-lh">Loops</div>
           <div class="ya-none">No loops yet.</div>
           <div class="ya-add"><svg><use href="#ya-plus"/></svg>Create a loop</div>
         </aside>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="split2">
-    <div class="s-c">
-      <h2 class="rv">Two modes, one Yune</h2>
-      <p class="rv d1">Switch between Chat and Code right in the message box. Same memory, same team, same rules.</p>
-      <div class="pts rv d2">
-        <div><b>Chat</b> for your inbox, calendar, research and the small jobs that fill a day.</div>
-        <div><b>Code</b> to build, fix and ship your projects, checked in a real browser.</div>
-      </div>
-    </div>
-    <div class="s-v blue rv">
-      <div class="card chat">
-        <div class="msg me"><p>Anything from the landlord today?</p></div>
-        <div class="msg"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span><div><b>Inbox</b><p>One email at 9:40: the plumber comes Thursday at 10. Want me to put it in your calendar?</p></div></div>
-        <div class="msg me"><p>Yes please</p></div>
-        <div class="msg"><span data-wisp="sm" aria-hidden="true"></span><div><b>Yune</b><p>Done. Thursday 10:00, plumber, with the address from the email.</p></div></div>
-      </div>
     </div>
   </div>
 </section>
 
-<section class="sec">
-  <div class="split2 flip">
-    <div class="s-c">
-      <h2 class="rv">Yune leads every chat</h2>
-      <p class="rv d1">Yune is the main agent of every chat. It brings in a teammate with its own face and colour when a job needs one, and you can talk to any of them with @Name.</p>
-      <p class="rv d2"><a class="pill pill-line" href="/team">Meet the team</a></p>
+<section class="sec" data-sw>
+  <h2 class="h2 c rv">Two modes, one Yune</h2>
+  <div class="sw">
+    <div class="sw-opts" role="tablist" aria-label="Ways to use Yune">
+      <button type="button" role="tab">Chat for your day</button>
+      <button type="button" role="tab">Code for your projects</button>
+      <button type="button" role="tab">A shortcut in any app</button>
+      <button type="button" role="tab">Voice, when typing is too much</button>
     </div>
-    <div class="s-v pink rv">
-      <div class="card chat">
-        <div class="msg"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D" aria-hidden="true"></span><div><b>Frontend</b><p>The total added tax twice in cart.ts. Fixed, and the page shows the right number now.</p></div></div>
-        <div class="msg"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c" aria-hidden="true"></span><div><b>Testing</b><p>Ran the cart tests and added one for tax. 24 of 24 pass.</p></div></div>
-        <div class="msg"><span data-wisp="sm" aria-hidden="true"></span><div><b>Yune</b><p>Done and checked. Want me to merge it into main?</p></div></div>
-      </div>
+    <div class="sw-vis" aria-hidden="true">
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/lake-mist.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg>Chat</span>
+        <div class="stack"><div class="bub u sq">Anything from the landlord today?</div>
+          <div class="bub a sq"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><span><b>Inbox</b><br>One email at 9:40: the plumber comes Thursday at 10. Want me to put it in your calendar?</span></div>
+          <div class="bub u sq">Yes please</div>
+          <div class="bub a sq"><span data-wisp="sm"></span><span>Done. Thursday 10:00, plumber, with the address from the email.</span></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/redwoods.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Code</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><div><b>Frontend</b><small>shop-web · src/cart.ts</small></div><span class="pill-st">Checked</span></div>
+          <div class="diff sq"><div class="rm">−  total = price + tax + tax</div><div class="ad">+  total = price + tax</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>The page shows the right total now</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Testing added one for tax. 24 of 24 pass</div></div>
+          <div class="ok2"><span>Not now</span><span class="y">Merge into main</span></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature/forest.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-keyboard"/></svg>Alt + C</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm"></span><div><b>Yune</b><small>In the corner of any app</small></div></div>
+          <div class="row"><div>Fix the typo in the hero headline</div><span class="pill-st grey"><svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-folder"/></svg><div><small>launch-site · same projects, models and history</small></div></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/mountains-fog.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg>Voice mode</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="cloud" data-color="#14B8A6"></span><div><b>Trips</b><small>Answering in its own voice</small></div><span class="pill-st grey">Listening</span></div>
+          <div class="row"><div>“What time do I need to leave for the airport?”</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>7:15. Traffic is light, and your cab is booked.</div></div></div></div></div>
     </div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="split2">
-    <div class="s-c">
-      <h2 class="rv">One shortcut. Any app.</h2>
-      <p class="rv d1">Press <span class="kbd">Alt</span> + <span class="kbd">C</span> on Windows or <span class="kbd">Option</span> + <span class="kbd">C</span> on Mac and Yune drops into the corner of your screen, with the same projects, models and history.</p>
-    </div>
-    <div class="s-v green rv">
-      <div class="card"><div class="aw-comp" style="margin:0">Fix the typo in the hero headline<span class="send" style="width:28px;height:28px;border-radius:50%;background:#111;display:grid;place-items:center;color:#fff">↑</span></div>
-      <div style="display:flex;gap:8px;margin-top:10px;font-size:12.5px;color:var(--ink-3)"><span class="kbd">Alt</span><span class="kbd">C</span><span style="align-self:center">from anywhere</span></div></div>
+    <div class="sw-desc">
+      <div><p>Your inbox, calendar, research and the small jobs that fill a day. Switch modes right in the message box: same memory, same team, same rules.</p></div>
+      <div><p>Build, fix and ship your projects. Yune edits the files, runs the tests and opens the result in a real browser before it says it’s done.</p><a class="arrow-link" href="/code">Prefer the terminal? Yune Code<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+      <div><p>Press <span class="kbd sq">Alt</span> + <span class="kbd sq">C</span> on Windows or <span class="kbd sq">Option</span> + <span class="kbd sq">C</span> on a Mac and Yune drops into the corner of your screen, with the same projects, models and history.</p></div>
+      <div><p>Talk instead of typing. Switch to a teammate in voice mode and it answers in its own voice, with web search and sources.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
-  <div class="split2 flip">
-    <div class="s-c">
-      <h2 class="rv">You decide how much it does alone</h2>
-      <p class="rv d1">Four permission modes, right in the message box. Change them in the middle of a chat.</p>
-      <div class="pts rv d2">
-        <div><b>Approve manually.</b> Every edit and command waits for you.</div>
-        <div><b>Accept edits.</b> File edits run, commands still ask.</div>
-        <div><b>Plan.</b> It makes a plan and changes nothing.</div>
-        <div><b>Full access.</b> It just gets on with it.</div>
+  <h2 class="h2 rv">Everything Yune needs, in one app</h2>
+  <div class="bento">
+    <div class="bx big sq rv">
+      <img src="/assets/site/v4/nature/fall.webp" alt="" loading="lazy" style="object-position:50% 40%">
+      <p class="num">280<sup>+</sup></p><p class="num-l">skills, picked for each step</p>
+      <div class="bx-mid sheet sq" aria-hidden="true" style="color:var(--ink)"><div class="sheet-h"><span data-wisp="sm"></span><b>Wisp</b><span class="pill-st grey">Working</span></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Research: what the best florist sites do</div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Frontend: hero, gallery, booking form</div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><div>Testing: three sizes in a real browser</div></div></div>
+      <p class="bx-foot">A teammate for every job: Frontend, Backend, Inbox, Research and more.</p>
+    </div>
+    <div class="side">
+      <div class="bx sq rv d1">
+        <p class="num">6</p><p class="num-l">model providers, plus local models with Ollama</p>
+        <div class="logos" aria-label="OpenAI, Claude, Gemini, DeepSeek and Ollama">
+          <span class="sq"><img src="/assets/logos/openai.svg" alt=""></span><span class="sq"><img src="/assets/logos/claude.svg" alt=""></span><span class="sq"><img src="/assets/logos/gemini.svg" alt=""></span><span class="sq"><img src="/assets/logos/deepseek.svg" alt=""></span><span class="sq"><img src="/assets/logos/ollama.svg" alt=""></span>
+        </div>
+      </div>
+      <div class="bx sq rv d2">
+        <p class="num">1</p><p class="num-l">click to publish, on your own Vercel with Supabase set up</p>
+        <div class="logos"><span class="sq"><img src="/assets/vercel.webp" alt="Vercel"></span><span class="sq"><img src="/assets/supabase.webp" alt="Supabase"></span><span class="sq"><img src="/assets/github.webp" alt="GitHub"></span></div>
       </div>
     </div>
-    <div class="s-v violet rv">
-      <div class="models card" style="padding:8px">
-        <div class="mo on"><i></i><div><b>Approve manually</b><small>Asks before every change</small></div><em>✓</em></div>
-        <div class="mo"><i style="background:#4bbf63"></i><div><b>Accept edits</b><small>Edits run, commands ask</small></div></div>
-        <div class="mo"><i style="background:#f08a3c"></i><div><b>Plan</b><small>Makes a plan, changes nothing</small></div></div>
-        <div class="mo"><i style="background:#E5484D"></i><div><b>Full access</b><small>Works on its own</small></div></div>
-      </div>
+  </div>
+  <p class="notes">Providers: OpenAI, Anthropic, Google Gemini, OpenRouter, Groq and DeepSeek, with a real effort slider where the model supports it. Or let Yune pick for each step.</p>
+</section>
+
+<section class="sec">
+  <div class="g3">
+    <div class="lab rv"><h2>Built into the app</h2><p>Chat, projects, a terminal, a real browser panel and your apps, with the cloud right there.</p><a class="btn btn-line" href="/download">Download Yune</a></div>
+    <div class="ft3 rv"><h3><svg class="ic" aria-hidden="true"><use href="#i-monitor"/></svg>A real browser panel</h3><p>Yune opens what it built, clicks through it and reads the console, right beside the chat.</p></div>
+    <div class="ft3 rv d1"><h3><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg>Any app, connected</h3><p>GitHub, Slack, Vercel, Supabase and thousands more over remote MCP. New apps ask once before connecting.</p></div>
+    <div class="ft3 rv"><h3><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg>Keeps going in the cloud</h3><p>Chats, bots and schedules keep running with your PC asleep, then the PC picks them up.</p></div>
+    <div class="ft3 rv d1"><h3><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Updates itself</h3><p>New versions download in the background and install on restart. Nothing to manage.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="l2">
+    <div class="rv">
+      <h2 class="h3s">You decide how much it does alone</h2>
+      <p class="lead">Four permission modes, right in the message box. Change them in the middle of a chat, and undo a whole message with one click.</p>
+    </div>
+    <ul class="il rv d1">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Approve manually<small>Every edit and command waits for you</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span>Accept edits<small>File edits run, commands still ask</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><span>Plan<small>Makes a plan and changes nothing</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span>Full access<small>It just gets on with it</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg><span>Undo a message<small>Roll back everything it changed</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><span>A visible diff<small>See each change before you allow it</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" data-car>
+  <h2 class="h2 rv">Yune leads every chat</h2>
+  <div class="car sq rv">
+    <div class="car-p">
+      <ol>
+        <li><button class="t" type="button">One agent you talk to</button><p>Yune is the main agent of every chat. Ask once and it does the work.</p></li>
+        <li><button class="t" type="button">A teammate when it’s needed</button><p>It brings in a teammate with its own face and colour when a job needs one.</p></li>
+        <li><button class="t" type="button">Checked before it’s done</button><p>Testing opens the result and runs the tests before Yune reports back.</p></li>
+      </ol>
+      <div class="car-ctl"><button type="button" data-prev aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button type="button" data-next aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button><span class="car-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="car-v" aria-hidden="true">
+      <img src="/assets/site/v4/nature/valley.webp" alt="" loading="lazy" style="object-position:50% 50%">
+      <div class="car-pane"><div class="stack"><div class="bub u sq">The cart total looks wrong on the shop site</div><div class="bub a sq"><span data-wisp="sm"></span><span>Looking into it. Frontend will take the fix.</span></div></div></div>
+      <div class="car-pane"><div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><b>Frontend</b></div><p>The total added tax twice in cart.ts. Fixed, and the page shows the right number now.</p></div></div>
+      <div class="car-pane"><div class="stack"><div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="square" data-color="#5E6A7D"></span><b>Testing</b><span class="pill-st">24 of 24</span></div><p>Ran the cart tests and added one for tax.</p></div><div class="bub a sq"><span data-wisp="sm"></span><span>Done and checked. Want me to merge it into main?</span></div></div></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
-  <h2 class="t-c rv">Everything in one app</h2>
-  <p class="sub t-c rv d1">Chat, projects, a built-in terminal, a real browser panel and your apps, with the cloud right there.</p>
-  <div class="fgrid">
-    <div class="fg rv"><span class="fi" style="--c:#1a1a1a"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><circle cx="16.5" cy="10.5" r="2.4"/><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M14 15.2c2.8-.6 5 .8 6 3.8"/></svg></span><b>A teammate for every job</b><p>Yune brings in Frontend, Backend, Inbox, Research and more, and reaches for the right one of 280+ skills on its own.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 9h6v6H9z"/></svg></span><b>Your models</b><p>Let Yune pick, or bring OpenAI, Claude, Gemini, OpenRouter, Groq, DeepSeek or a local Ollama model, with a real effort slider.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#4bbf63"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>Nothing without your yes</b><p>Four permission modes with a visible diff. Undo a whole message with one click.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#1a1a1a"><svg viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0zM12 16v5"/></svg></span><b>Any app, connected</b><p>Connect any app with a remote MCP server: GitHub, Slack, Vercel, Supabase and 34,000+ more.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#f08a3c"><svg viewBox="0 0 24 24"><path d="M5 19c0-3 1-5 3-6l3 3c-1 2-3 3-6 3zM9 13l6-6c2-2 4-3 6-3 0 2-1 4-3 6l-6 6"/><circle cx="15.5" cy="8.5" r="1.3"/></svg></span><b>Publish in one click</b><p>Hit Publish and your project goes live on your own Vercel, with Supabase set up for you.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.7L4 15M4 20v-5h5"/></svg></span><b>Updates itself</b><p>New versions download in the background and install on restart. Nothing to manage.</p></div>
+  <div class="faq">
+    <h2 class="h2 rv">Questions about the app</h2>
+    <div>
+      <div class="faq-l">
+        <details><summary>What do I need to run it?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Windows, or a Mac with Apple silicon or Intel. Sign in with your email and a 6-digit code: no password, no API key to paste.</p></details>
+        <details><summary>What’s the difference between Chat and Code?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Chat handles your day: mail, calendar, research and errands. Code works in a project folder, edits files and checks the result. Switch in the message box; the memory and team are shared.</p></details>
+        <details><summary>Can I use my own model?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Let Yune pick, or bring keys for OpenAI, Claude, Gemini, OpenRouter, Groq or DeepSeek, or connect a local Ollama model.</p></details>
+        <details><summary>Does it need to stay open?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>No. Yune lives quietly in your system tray, and tasks sent to the cloud keep running even with the PC off.</p></details>
+        <details><summary>How do I publish a project?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Hit Publish. Yune deploys to your own Vercel account and sets up Supabase if the project needs a database. It asks before anything goes live.</p></details>
+      </div>
+      <p class="faq-more">Step-by-step setup is in the <a href="/docs">docs</a>.</p>
+    </div>
   </div>
-</section>
-<section class="band rv">
-  <div class="b-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D" aria-hidden="true"></span><span class="big" data-wisp="md" data-mood="happy" aria-hidden="true"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span></div>
-  <h2>Put Yune to work</h2>
-  <p>Free to start. Ask once, then go do something else.</p>
-  <div class="hero-ctas center"><a class="pill pill-ink" href="/download">Download Yune</a><a class="pill pill-line" href="/code">Get Yune Code</a></div>
 </section>
 </main>
+</div>
+<section class="cta sq" aria-label="Get Yune">
+  <img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy">
+  <div><div class="cta-bar sq"><span data-wisp="sm" aria-hidden="true"></span><span>Ask once, then go do something else.</span><a class="btn" href="/download">Download Yune</a></div>
+  <p>Live in a terminal? <a href="/code">Get Yune Code</a></p></div>
+</section>
+<div class="frame">
 <footer class="ft">
-  <div class="ft-top">
-    <div><b>Nothing happens without your yes</b><small>Every change is in the open and can be undone.</small></div>
-    <a class="pill pill-ink" href="/download">Download Yune</a>
-  </div>
-  <div class="ft-mid">
-    <div class="ft-brand"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a><small>Your AI that’s already on it.</small></div>
-    <nav><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
-    <nav><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
-    <nav><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
-  </div>
-  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></span></div>
+  <div class="ft-b"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a><small>Your AI that’s already on it.</small></div>
+  <nav aria-label="Products"><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
+  <nav aria-label="Explore"><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
+  <nav aria-label="Company"><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></nav>
+  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><details class="pc"><summary>Photo credits</summary><p>Nature photos via Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg">Upper Yosemite Fall</a> by Brocken Inaglory (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg">Tunnel View</a> by Diliff (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg">Golden Gate Bridge</a> by Frank Schulenburg · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg">Maligne Lake</a> by Sergey Pesterev · <a href="https://commons.wikimedia.org/wiki/File:Bothe-Napa_Valley_State_Park_(01811).jpg">Bothe-Napa Valley forest</a> by Rhododendrites · <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark,_Damwild_--_2021_--_9033.jpg">Deer</a> by Dietmar Rabich (all four <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg">Lake Tahoe at morning</a> by John D. (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details></span></div>
 </footer>
+</div>
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
-<script src="/assets/site/v4/home-e75b3eef.js"></script>
-<script src="/assets/site/v4/nav-4b9d2e17.js"></script>
-<script src="/assets/site/v4/squircle.js" defer></script>
+<script src="/assets/site/v4/squircle.js"></script>
+<script src="/assets/site/v5/site-a649a239.js"></script>
 </body>
 </html>

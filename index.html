@@ -3,91 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yune: your AI companion, always there</title>
+<title>Yune: your AI companion, already on it</title>
 <meta name="description" content="Yune is your personal AI companion. It remembers what you like, notices what’s coming up and gets things done, from cabs and bookings to email and code.">
 <link rel="canonical" href="https://codeply.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yune">
-<meta property="og:title" content="Yune: your AI companion, always there">
+<meta property="og:title" content="Yune: your AI companion, already on it">
 <meta property="og:description" content="Yune is your personal AI companion. It remembers what you like, notices what’s coming up and gets things done, from cabs and bookings to email and code.">
 <meta property="og:url" content="https://codeply.app/">
 <meta property="og:image" content="https://codeply.app/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fdfcfc">
 <link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
-<link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
 <link rel="stylesheet" href="/assets/site/v4/squircle.css">
-<link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
 <link rel="stylesheet" href="/assets/site/v4/app-window.css">
-<link rel="stylesheet" href="/assets/site/v4/yune2.css">
-<script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
+<link rel="stylesheet" href="/assets/site/v5/site-fa806c32.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="y2">
-
-<!-- ink doodles, Notion style -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
-  <symbol id="d-plane" viewBox="0 0 48 40"><path d="M3 18 45 3 33 37 22 25Z"/><path d="M22 25 45 3M22 25l-2 11 7-6"/></symbol>
-  <symbol id="d-env" viewBox="0 0 48 36"><rect x="3" y="3" width="42" height="30" rx="4"/><path d="M4 6l20 15L44 6"/></symbol>
-  <symbol id="d-cal" viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="29" rx="5"/><path d="M4 16h32M13 3v8M27 3v8"/><path d="M12 24l4 4 9-9"/></symbol>
-  <symbol id="d-code" viewBox="0 0 48 32"><path d="M15 6 4 16l11 10M33 6l11 10-11 10M27 3l-6 26"/></symbol>
-  <symbol id="d-check" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><path d="M11 18.5l5 5 9-10"/></symbol>
-  <symbol id="d-squig" viewBox="0 0 80 16"><path d="M2 9c6-8 12 8 19 0s12-8 19 0 12 8 19 0 12-8 19 0"/></symbol>
-  <symbol id="d-bars" viewBox="0 0 44 36"><path d="M4 33h36"/><rect x="8" y="18" width="7" height="15" rx="2"/><rect x="19" y="10" width="7" height="23" rx="2"/><rect x="30" y="4" width="7" height="29" rx="2"/></symbol>
-  <symbol id="d-cup" viewBox="0 0 40 40"><path d="M7 15h22v9a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z"/><path d="M29 18h3a4 4 0 0 1 0 8h-3M14 4c-2 3 2 5 0 8M21 4c-2 3 2 5 0 8"/></symbol>
-</svg>
-
-<!-- NAV: full width at the top, a floating pill once you scroll -->
-<header class="nv gx" id="nv">
-  <div class="gx-bar">
-    <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
-    <div class="gx-end">
-      <a class="pill pill-ink" href="/download">Download</a>
-      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-    </div>
-<div class="gx-panel">
-        <div class="gx-p" id="gx-products" data-menu="products" aria-hidden="true">
-          <div class="gx-intro"><b>One Yune, everywhere</b><p>The same Yune and the same team on your desktop, in your terminal and in your browser.</p><a class="gx-cta" href="/download">Download <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/app">Yune<small>Chat and code in one app</small></a><a href="/code">Yune Code<small>The agent in your terminal</small></a><a href="/lantern">Lantern<small>Your browser, with agents inside</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/app"><img src="/assets/site/v4/nav/yune.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune</span></a><a class="gx-tile" href="/code"><img src="/assets/site/v4/nav/code.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune Code</span></a><a class="gx-tile" href="/lantern"><img src="/assets/site/v4/nav/lantern.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Lantern</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
-          <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
-          <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/docs">Docs<small>Getting started</small></a><a href="/changelog">Changelog<small>What’s new</small></a><a href="/blog">Blog<small>Notes from Yune</small></a><a href="/careers">Careers<small>Work with us</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/changelog"><img src="/assets/site/v4/nav/new.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">What’s new</span></a></div>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></symbol><symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></svg>
+<div class="ann"><span><b>Yune 3.0 is out.</b> The team keeps working while your PC is off.</span><a href="/changelog#v3">See what’s new</a></div>
+<header class="nv" id="nv">
+  <div class="nv-in">
+    <a class="brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a>
+    <nav class="nv-links" aria-label="Main">
+      <div class="nv-dd"><button type="button" aria-expanded="false" aria-controls="m-products">Products<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        <div class="nv-menu sq" id="m-products">
+          <a class="feat sq" href="/download"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy"><span><b>Get Yune</b><small>Free on Windows and macOS</small></span></a>
+          <a class="sq" href="/app"><span class="tile sq"><img src="/assets/site/v4/yune-logo.svg?v=2" alt=""></span><span><b>Yune</b><small>Chat and code in one app</small></span></a>
+          <a class="sq" href="/code"><span class="tile sq"><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg></span><span><b>Yune Code</b><small>The agent in your terminal</small></span></a>
+          <a class="sq" href="/lantern"><span class="tile sq"><img src="/assets/products/lantern/icon.svg" alt=""></span><span><b>Lantern</b><small>Your browser, with agents inside</small></span></a>
         </div>
       </div>
-  </div>
-</header>
-<nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
-
-<main>
-
-<!-- HERO: a wall of nature, with the app sitting in front of it -->
-<section class="y2-hero">
-  <div class="y2-top">
-    <img src="/assets/site/v4/nature2/hero-lake.webp" alt="A turquoise mountain lake under a blue sky">
-    <div class="y2-hc">
-      <span class="y2-eyebrow">Your personal AI companion</span>
-      <h1>Step away.<br>Yune’s on it.</h1>
-      <p>The cab, the inbox, the bookings, the code. Handled before you even ask.</p>
-      <div class="hero-ctas center"><a class="pill pill-white" href="/download">Download Yune</a><a class="pill pill-glass" href="#how">See how it works</a></div>
+      <a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a>
+    </nav>
+    <div class="nv-end">
+      <a class="btn btn-line btn-sm" href="/code">Get Yune Code</a>
+      <a class="btn btn-ink btn-sm" href="/download">Download</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic m" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic x" aria-hidden="true"><use href="#i-x"/></svg></button>
     </div>
   </div>
-  <div class="y2-app rv" aria-hidden="true">
-    <span class="y2-peek" data-wisp="lg"></span>
-    <div class="y2-win ya">
+</header>
+<nav class="mnav" aria-label="Menu"><small>Products</small><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><small>Explore</small><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a><a class="btn btn-ink" href="/download">Download Yune</a></nav>
+<div class="frame">
+<main id="main">
+<section class="hero">
+  <span class="tile sq"><img src="/assets/site/v4/yune-logo.svg?v=2" alt=""></span>
+  <div class="hero-top">
+    <div>
+      <h1>Yune: an AI companion that handles your day before you ask</h1>
+      <div class="btns"><a class="btn btn-ink" href="/download">Download Yune</a><a class="btn btn-line" href="/code">Get Yune Code</a></div>
+      <p class="hero-note"><b>Free on Windows and macOS.</b> Yune Code runs in any terminal, Linux included.</p>
+    </div>
+    <div class="hero-side"><p>It remembers what you like, notices what’s coming and takes care of it in the background: the cab, the inbox, the bookings, the code. Anything that sends, books or pays waits for your yes.</p></div>
+  </div>
+  <div class="media sq" style="--wt:196px">
+    <img class="bg" src="/assets/site/v4/nature2/hero-lake.webp" alt="A turquoise mountain lake under a blue sky" fetchpriority="high">
+    <p class="media-t">Step away. Yune’s on it.</p>
+    <div class="media-win ya-wrap" aria-hidden="true">
+<div class="ya">
       <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <symbol id="ya-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
         <symbol id="ya-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol>
@@ -129,7 +104,7 @@
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="triangle" data-color="#F2A818"></span><div><b>People</b><span>Mum’s birthday is Sunday</span></div></div>
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="square" data-color="#5E6A7D"></span><div><b>Research</b><span>Finds things</span></div></div>
           <div class="sq ya-ag"><span data-wisp="sm" data-shape="star" data-color="#E5484D"></span><div><b>Money</b><span>Rent is due on the 1st</span></div></div>
-          <div class="ya-me"><i>S</i><div><b>Sam</b><span>Signed in</span></div><svg><use href="#ya-chart-column"/></svg></div>
+          <div class="ya-me"><span class="i">S</span><div><b>Sam</b><span>Signed in</span></div><svg><use href="#ya-chart-column"/></svg></div>
         </aside>
         <div class="ya-main">
           <div class="ya-head"><span data-wisp="sm"></span><b>Wisp</b><span class="ya-sub">Your agent</span></div>
@@ -154,7 +129,7 @@
             <div class="ya-row">
               <svg class="ic"><use href="#ya-plus"/></svg>
               <span class="ya-perm"><svg><use href="#ya-shield-alert"/></svg>Full access</span>
-              <span class="ya-model">Opus 5.5 <em>High</em><svg><use href="#ya-chevron-down"/></svg></span>
+              <span class="ya-model">Opus 5.5 <span class="em">High</span><svg><use href="#ya-chevron-down"/></svg></span>
               <svg class="ic"><use href="#ya-mic"/></svg>
               <span class="ya-send"><svg><use href="#ya-arrow-up"/></svg></span>
             </div>
@@ -165,349 +140,197 @@
           <b class="ya-name">Wisp</b><span class="ya-role">Your agent</span>
           <div class="sq ya-pc"><span class="sq"><i data-wisp="sm"></i></span><div><b>Wisp’s computer</b><span>Idle</span></div></div>
           <div class="ya-lh">Sessions<svg><use href="#ya-plus"/></svg></div>
-          <div class="sq ya-sess"><svg><use href="#ya-message-circle"/></svg>Trip to Lisbon<em>now</em></div>
+          <div class="sq ya-sess"><svg><use href="#ya-message-circle"/></svg>Trip to Lisbon<span class="em">now</span></div>
           <div class="ya-lh">Loops</div>
-          <div class="ya-loop"><b>Morning brief</b><em>Every day, 7:30</em></div>
+          <div class="ya-loop"><b>Morning brief</b><span class="em">Every day, 7:30</span></div>
           <div class="ya-add"><svg><use href="#ya-plus"/></svg>Create a loop</div>
         </aside>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- MODELS -->
-<section class="strip" aria-label="Works with the models you already use">
-  <span><img src="/assets/logos/openai.svg" alt="">OpenAI</span>
-  <span><img src="/assets/logos/claude.svg" alt="">Claude</span>
-  <span><img src="/assets/logos/gemini.svg" alt="">Gemini</span>
-  <span><img src="/assets/logos/mistral.svg" alt="">Mistral</span>
-  <span><img src="/assets/logos/deepseek.svg" alt="">DeepSeek</span>
-  <span><img src="/assets/logos/ollama.svg" alt="">Ollama</span>
-</section>
-
-<!-- ALWAYS THERE, WITHOUT BEING ASKED -->
-<section class="sec">
-  <h2 class="t-c rv">Always there, without being asked</h2>
-  <p class="sub t-c rv d1">Yune keeps an eye on what’s coming and handles it in the background. You get on with your day, and say yes when it matters.</p>
-  <div class="y2-out">
-    <figure class="y2-card rv">
-      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/forest-fog.webp" alt="" style="object-position:50% 50%">
-        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>On a hike</span><span class="y2-ago">Now</span>
-        <div class="y2-chip">
-          <div class="y2-ch-h"><span data-wisp="sm"></span><b>Yune</b><span class="y2-st">Done</span></div>
-          <div class="y2-ch-l">Rain from 4pm, so your pickup is now 3:30</div><div class="y2-ch-l">Driver knows which trailhead</div>
-        </div></div>
-      <h3>It plans around your day</h3><p>It saw the weather before you did.</p>
-    </figure>
-    <figure class="y2-card rv d1">
-      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/lake-mist.webp" alt="" style="object-position:50% 50%">
-        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>At sunrise</span><span class="y2-ago">Before coffee</span>
-        <div class="y2-chip">
-          <div class="y2-ch-h"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><b>Inbox</b><span class="y2-st">Done</span></div>
-          <div class="y2-ch-l">42 emails sorted</div><div class="y2-ch-l">3 replies written in your voice</div>
-        </div></div>
-      <h3>It clears the busywork</h3><p>Your inbox is calm before you are up.</p>
-    </figure>
-    <figure class="y2-card rv d2">
-      <div class="y2-pic" aria-hidden="true"><img src="/assets/site/v4/nature2/mountains-fog.webp" alt="" style="object-position:50% 45%">
-        <span class="y2-tag"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Off the grid</span><span class="y2-ago">Sunday</span>
-        <div class="y2-chip">
-          <div class="y2-ch-h"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span><b>Research</b><span class="y2-st wait">Needs your yes</span></div>
-          <div class="y2-ch-l">Mum’s birthday is Sunday</div><div class="y2-ch-l">Her favourite flowers, ready to order</div>
-        </div></div>
-      <h3>It remembers what matters</h3><p>The dates, the details, the people you love.</p>
-    </figure>
-  </div>
-</section>
-
-<!-- A COMPANION THAT GROWS WITH YOU -->
-<section class="sec">
-  <h2 class="t-c rv">A companion that grows with you</h2>
-  <p class="sub t-c rv d1">The longer you use Yune, the more it understands, and the less you have to ask.</p>
-  <div class="yes3">
-    <article class="rv">
-      <div class="y-v" aria-hidden="true">
-        <div class="y2-mini">
-          <div class="y2-mh"><span data-wisp="sm"></span><b>What Yune knows about you</b></div>
-          <div class="y2-mem"><i style="--c:#2f6bff"></i>Window seat, every time</div>
-          <div class="y2-mem"><i style="--c:#4bbf63"></i>Oat milk, no sugar</div>
-          <div class="y2-mem"><i style="--c:#e8649a"></i>Gym on Tue and Thu, before work</div>
-          <div class="y2-mem new"><i style="--c:#6a57f5"></i>Ana doesn’t eat mushrooms<em>Just learned</em></div>
-        </div>
-      </div>
-      <h3>It remembers you</h3>
-      <p>What you like, what you don’t, how you write and who matters to you. It picks it up as you go, and you can see and change all of it.</p>
-    </article>
-    <article class="rv d1">
-      <div class="y-v" aria-hidden="true">
-        <div class="y2-mini">
-          <div class="y2-mh"><span data-wisp="sm" data-shape="cloud" data-color="#14b8a6"></span><div><b>Trip Planner</b><small>New specialist</small></div><span class="y2-st">Ready</span></div>
-          <div class="y2-kv"><small>Knows</small>Your budget, the airlines you like, window seats</div>
-          <div class="y2-kv"><small>Can</small>Search flights, hold seats, book hotels</div>
-          <div class="y2-kv"><small>Asks first</small>Before paying for anything</div>
-        </div>
-      </div>
-      <h3>It builds specialists</h3>
-      <p>Need help with something new? Yune sets up a specialist for it, with its own skills and memory, and puts it to work.</p>
-    </article>
-    <article class="rv d2">
-      <div class="y-v" aria-hidden="true">
-        <div class="y2-mini">
-          <div class="y2-mh"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><b>On your schedule</b></div>
-          <div class="y2-sch"><div><b>Morning brief</b><small>Every day · 7:30</small></div><span class="y2-tg on"></span></div>
-          <div class="y2-sch"><div><b>Weekly report</b><small>Fridays · 9:00</small></div><span class="y2-tg on"></span></div>
-          <div class="y2-sch"><div><b>Check in before trips</b><small>The night before you fly</small></div><span class="y2-tg on"></span></div>
-          <div class="y2-sch"><div><b>Rent reminder</b><small>1st of the month</small></div><span class="y2-tg"></span></div>
-        </div>
-      </div>
-      <h3>It runs on your schedule</h3>
-      <p>Morning briefs, weekly reports, a check before every trip. Set it once and Yune shows up on time, every time.</p>
-    </article>
-  </div>
-</section>
-
-<!-- EVERYTHING IN ONE PLACE (interactive) -->
-<section class="sec" id="tour">
-  <div class="tour">
-    <div class="tour-v rv" aria-hidden="true">
-      <div class="flat y2-ph"><img src="/assets/site/v4/nature/mountain.webp" alt="" style="object-position:50% 40%"></div>
-      <div class="tv-win">
-        <div class="tv-bar"><i></i><i></i><i></i><span>Yune</span></div>
-        <div class="tv-body">
-          <div class="pane on" data-pane="inbox">
-            <div class="pn-h"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span>Inbox<em>42 sorted</em></div>
-            <div class="ml"><span class="av" style="--c:#e8649a">L</span><div><b>Landlord</b><small>Boiler service on Thursday?</small></div><em class="tg ask">Draft ready</em></div>
-            <div class="ml"><span class="av" style="--c:#f08a3c">A</span><div><b>Airline</b><small>Your booking is confirmed</small></div><em class="tg">Filed</em></div>
-            <div class="ml"><span class="av" style="--c:#2f6bff">S</span><div><b>Sam from Acme</b><small>Can we move the demo to 3pm?</small></div><em class="tg ok">Moved</em></div>
-          </div>
-          <div class="pane" data-pane="code">
-            <div class="pn-h"><span data-wisp="sm" data-shape="triangle" data-color="#e8649a"></span>Frontend<em>launch-site</em></div>
-            <div class="diff"><div class="rm">−  const total = price + tax + tax</div><div class="ad">+  const total = price + tax</div></div>
-            <div class="ck"><i>✓</i>Opened checkout in a real browser</div>
-            <div class="ck"><i>✓</i>No console errors</div>
-            <div class="ck"><i>✓</i>24 tests pass</div>
-          </div>
-          <div class="pane" data-pane="research">
-            <div class="pn-h"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span>Research<em>Friday</em></div>
-            <div class="opt"><b>09:40 · Direct</b><small>2 h 35 m · $342</small><em class="tg ok">Best</em></div>
-            <div class="opt"><b>12:15 · Direct</b><small>2 h 40 m · $379</small></div>
-            <div class="opt"><b>07:05 · 1 stop</b><small>4 h 10 m · $298</small></div>
-          </div>
-          <div class="pane" data-pane="cloud">
-            <div class="pn-h"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span>Backend<em>Cloud · 6 min</em></div>
-            <div class="rb-l done">Read 12 files</div><div class="rb-l done">Edited 4 files <span class="add">+117</span> <span class="del">−6</span></div><div class="rb-l done">Ran the tests</div><div class="rb-l now">Opening a pull request…</div>
-          </div>
-          <div class="pane pane-cli" data-pane="cli"><div data-cli="short"></div></div>
-        </div>
-      </div>
-    </div>
-    <div class="tour-c">
-      <h2 class="rv">Everything in one place</h2>
-      <p class="sub rv d1">Choose one to see it in Yune.</p>
-      <div class="tabs" role="tablist">
-        <button class="tab on" data-tab="inbox" role="tab"><i class="ti" style="--c:#4bbf63"><svg viewBox="0 0 24 24"><path d="M4 7h16v11H4zM4 7l8 6 8-6"/></svg></i><span><b>Inbox and calendar</b><small>Sorted, drafted, booked</small></span></button>
-        <button class="tab" data-tab="code" role="tab"><i class="ti" style="--c:#e8649a"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i><span><b>Code that checks itself</b><small>Opened in a real browser</small></span></button>
-        <button class="tab" data-tab="research" role="tab"><i class="ti" style="--c:#6a57f5"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg></i><span><b>Research</b><small>Options, compared for you</small></span></button>
-        <button class="tab" data-tab="cloud" role="tab"><i class="ti" style="--c:#f08a3c"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.6 1.5A3.3 3.3 0 0 1 17.5 18Z"/></svg></i><span><b>Keeps going in the cloud</b><small>Even with the laptop closed</small></span></button>
-        <button class="tab" data-tab="cli" role="tab"><i class="ti" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><path d="M5 7l5 5-5 5M12 18h7"/></svg></i><span><b>Yune Code</b><small>The same agent in your terminal</small></span></button>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="sec" id="how">
-  <h2 class="t-c rv">How it works</h2>
-  <p class="sub t-c rv d1">One companion who knows you, with a team of specialists behind it.</p>
-  <div class="steps">
-    <article class="rv">
-      <div class="st-v" aria-hidden="true"><b class="num">1</b>
-        <div class="bub u">Ana’s coming Friday. She doesn’t eat mushrooms</div>
-        <div class="bub a"><span data-wisp="sm"></span>Noted. I’ll remember.</div>
-      </div>
-      <h3>Just live your life</h3>
-      <p>Talk to Yune like a friend, or don’t. It learns from what you share and the apps you connect.</p>
-    </article>
-    <article class="rv d1">
-      <div class="st-v" aria-hidden="true"><b class="num">2</b>
-        <div class="pick"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><div><b>Flight on Friday</b><small>Spotted in your inbox</small></div></div>
-        <div class="pick dim"><span data-wisp="sm" data-shape="square" data-color="#6a57f5"></span><div><b>Dinner with Ana</b><small>Spotted in your calendar</small></div></div>
-      </div>
-      <h3>It notices</h3>
-      <p>A flight, a birthday, a bill that’s due. Yune sees what’s coming before you do.</p>
-    </article>
-    <article class="rv d2">
-      <div class="st-v" aria-hidden="true"><b class="num">3</b>
-        <div class="runbox"><div class="rb-h"><i class="live"></i>In the cloud</div>
-          <div class="rb-l done">Booked a cab for 7:15</div><div class="rb-l done">Checked you in</div><div class="rb-l now">Finding a table, no mushrooms…</div></div>
-      </div>
-      <h3>It gets it done</h3>
-      <p>The right specialist takes it from there, even with your laptop closed.</p>
-    </article>
-    <article class="rv d3">
-      <div class="st-v" aria-hidden="true"><b class="num">4</b>
-        <div class="ok-card"><small>Yune wants to send</small><b>Table for 2, Friday 8pm</b><div class="ok-b"><span>Not now</span><span class="y">Send</span></div></div>
-      </div>
-      <h3>You say yes</h3>
-      <p>Anything that matters waits for you. One click and it’s done.</p>
-    </article>
+<section class="sec" data-sw>
+  <h2 class="h2 c rv">Yune gives you your day back</h2>
+  <div class="sw">
+    <div class="sw-opts" role="tablist" aria-label="What Yune does">
+      <button type="button" role="tab">Plans around your day</button>
+      <button type="button" role="tab">Clears your inbox</button>
+      <button type="button" role="tab">Remembers what matters</button>
+      <button type="button" role="tab">Builds and fixes code</button>
+      <button type="button" role="tab">Runs on your schedule</button>
+    </div>
+    <div class="sw-vis" aria-hidden="true">
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/forest-fog.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>On a hike</span><span class="ppic-when">Now</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm"></span><b>Yune</b><span class="pill-st">Done</span></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Rain from 4pm, so your pickup is now 3:30</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>The driver knows which trailhead</div></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/lake-mist.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Before coffee</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><div><b>Inbox</b><small>42 sorted overnight</small></div></div>
+          <div class="row"><span class="av" style="--c:#c0563b">L</span><div><b>Landlord</b><small>Boiler service on Thursday?</small></div><span class="pill-st wait">Draft ready</span></div>
+          <div class="row"><span class="av" style="--c:#b77a1b">T</span><div><b>Flight booking</b><small>Lisbon, Friday 9:40 is confirmed</small></div><span class="pill-st grey">Filed</span></div>
+          <div class="row"><span class="av" style="--c:#2f6bff">K</span><div><b>Kenji at Lumen</b><small>Can we move the demo to 3pm?</small></div><span class="pill-st">Moved</span></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/mountains-fog.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>Sunday</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm"></span><b>What Yune knows about you</b></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Window seat, every time</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Oat milk, no sugar</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Mum’s birthday is Sunday. Peonies, not roses</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Ana doesn’t eat mushrooms</div><span class="new">Just learned</span></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/redwoods.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>launch-site</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><div><b>Frontend</b><small>src/cart.ts</small></div><span class="pill-st">Checked</span></div>
+          <div class="diff sq"><div class="rm">−  const total = price + tax + tax</div><div class="ad">+  const total = price + tax</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Opened checkout in a real browser</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>No console errors</div></div>
+          <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>24 of 24 tests pass</div></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy">
+        <span class="ppic-tag"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Every week</span>
+        <div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><b>On your schedule</b></div>
+          <div class="row"><div><b>Morning brief</b><small>Every day · 7:30</small></div><span class="tg on"></span></div>
+          <div class="row"><div><b>Weekly report</b><small>Fridays · 9:00</small></div><span class="tg on"></span></div>
+          <div class="row"><div><b>Check in before trips</b><small>The night before you fly</small></div><span class="tg on"></span></div>
+          <div class="row"><div><b>Rent reminder</b><small>1st of the month</small></div><span class="tg"></span></div></div></div></div>
+    </div>
+    <div class="sw-desc">
+      <div><p>Yune watches the weather, the traffic and your calendar, and moves things before they become a problem. It saw the rain before you did.</p></div>
+      <div><p>Your inbox is sorted before you’re up. Yune files the noise, moves meetings and drafts replies in your voice, then leaves them for you to send.</p></div>
+      <div><p>The seat you always pick, the friend who doesn’t eat mushrooms, the birthday on Sunday. Yune learns as you go, and you can see and change all of it.</p></div>
+      <div><p>Code mode reads your project, makes the change, runs the tests and opens the result in a real browser before it says it’s done.</p><a class="arrow-link" href="/app">See the Yune app<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+      <div><p>Morning briefs, weekly reports, a check before every trip. Set it once and Yune shows up on time, even with your laptop closed.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- TEAM -->
-<section class="sec" id="team">
-  <h2 class="t-c rv">Meet your team</h2>
-  <p class="sub t-c rv d1">Specialists with their own face and colour. Talk to any of them with @Name, or let Yune build a new one for whatever you need.</p>
-  <div class="crew">
-    <article class="mate lead rv"><div class="mt-v" style="--bg:#dfe8ff"><span data-wisp="lg" data-mood="neutral"></span></div><b>Yune</b><small>YOUR COMPANION</small><p>Knows you best. Picks who does what and keeps you posted.</p></article>
-    <article class="mate rv d1"><div class="mt-v" style="--bg:#ffe1ec"><span data-wisp="lg" data-shape="triangle" data-color="#e8649a"></span></div><b>Frontend</b><small>BUILDS IT</small><p>Pages, screens and anything you can click.</p></article>
-    <article class="mate rv d2"><div class="mt-v" style="--bg:#ffe8d6"><span data-wisp="lg" data-shape="cloud" data-color="#f08a3c"></span></div><b>Backend</b><small>WIRES IT UP</small><p>Data, accounts, limits and the plumbing behind it.</p></article>
-    <article class="mate rv d3"><div class="mt-v" style="--bg:#dff3e3"><span data-wisp="lg" data-shape="circle" data-color="#4bbf63"></span></div><b>Inbox</b><small>ANSWERS MAIL</small><p>Sorts, drafts and books, then waits for your OK.</p></article>
-    <article class="mate rv d4"><div class="mt-v" style="--bg:#e6e1ff"><span data-wisp="lg" data-shape="square" data-color="#6a57f5"></span></div><b>Research</b><small>FINDS THINGS</small><p>Venues, flights, facts and options, compared.</p></article>
-  </div>
-</section>
-
-<!-- PRODUCTS -->
-<section class="sec" id="products">
-  <h2 class="t-c rv">Yune and Yune Code</h2>
-  <p class="sub t-c rv d1">The app for your whole day, and Code for your terminal. One account, one memory, the same team.</p>
-  <div class="prods">
-    <article class="prod rv">
-      <div class="pd-v" aria-hidden="true">
-        <div class="flat y2-ph"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" style="object-position:50% 50%"></div>
-        <span class="pd-on">On Windows and macOS</span>
-        <div class="pd-win"><div class="tv-bar"><i></i><i></i><i></i></div><div class="pd-in"><span data-wisp="md" data-mood="neutral"></span><b>What should we do today?</b><div class="pd-box">Ask Yune anything<span class="mode"><i class="on">Chat</i><i>Code</i></span></div></div></div>
-      </div>
-      <div class="pd-c">
-        <h3>Yune</h3>
-        <span class="lbl">THE APP · CHAT AND CODE</span>
-        <ul><li>Chat mode for your day: email, plans, bookings and rides</li><li>Code mode that builds and fixes real projects</li><li>Specialists and schedules that work on their own</li><li>Keeps going in the cloud when you leave</li></ul>
-        <a class="pill pill-ink" href="/download">Download Yune</a>
-      </div>
-    </article>
-    <article class="prod rv d1">
-      <div class="pd-v" aria-hidden="true">
-        <div class="flat y2-ph dim"><img src="/assets/site/v4/nature2/redwoods.webp" alt="" style="object-position:50% 50%"></div>
-        <span class="pd-on">In your terminal</span>
-        <div class="pd-cli"><div data-cli="short"></div></div>
-      </div>
-      <div class="pd-c">
-        <h3>Yune Code</h3>
-        <span class="lbl">FOR YOUR TERMINAL</span>
-        <ul><li>A serious coding agent, in plain English</li><li>Reads your code, edits and runs it</li><li>Same account and memory as the Yune app</li><li>Asks before every change</li></ul>
-        <a class="pill pill-line" href="/code">Get Yune Code</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- WHY -->
-<section class="sec why">
-  <div class="why-m" aria-hidden="true">
-    <span class="star s1">✦</span><span class="star s2">✦</span>
-    <span data-wisp="lg" data-mood="neutral"></span>
-  </div>
-  <h2 class="t-c rv">Why we built Yune</h2>
-  <div class="why-t rv d1">
-    <p>Most AI sits in a box and waits for you to type. The best people in your life don’t work like that. They remember the little things, notice when you’re stretched, and help before you have to ask.</p>
-    <p>That’s what we built Yune to be: a calm, always-there companion that knows your life, takes care of the boring parts, and never does anything important without your yes.</p>
-  </div>
-</section>
-
-<!-- TRUST -->
 <section class="sec">
-  <h2 class="t-c rv">Nothing happens without your yes</h2>
-  <p class="sub t-c rv d1">Yune knows a lot about your life. You stay in charge of all of it, and every step is in the open.</p>
-  <div class="yes3">
-    <article class="rv">
-      <div class="y-v" aria-hidden="true">
-        <div class="ask">
-          <div class="ask-h"><span data-wisp="sm"></span><div><small>Yune wants to edit</small><b>src/cart.ts</b></div></div>
-          <div class="ask-d"><div class="rm">− total = price + tax + tax</div><div class="ad">+ total = price + tax</div></div>
-          <div class="ask-b"><span>Deny</span><span class="y">Allow</span></div>
+  <h2 class="h2 rv">A whole team behind one companion, still working while you’re away</h2>
+  <div class="bento">
+    <div class="bx big sq rv">
+      <img src="/assets/site/v4/nature/valley.webp" alt="" loading="lazy" style="object-position:50% 45%">
+      <p class="num">280<sup>+</sup></p><p class="num-l">skills to reach for</p>
+      <div class="bx-mid stack" aria-hidden="true">
+        <div class="bub u sq">Make me a florist website. Something soft.</div>
+        <div class="bub a sq"><span data-wisp="sm"></span><span>Asking Research what the best florist sites do first, then Frontend builds it.</span></div>
+      </div>
+      <p class="bx-foot">Yune picks the right skill and the right teammate for each step on its own.</p>
+    </div>
+    <div class="side">
+      <div class="bx sq rv d1">
+        <p class="num">34,000<sup>+</sup></p><p class="num-l">apps you can connect¹</p>
+        <div class="logos" aria-label="Including GitHub, Gmail, Slack, Vercel and Supabase">
+          <span class="sq"><img src="/assets/github.webp" alt=""></span><span class="sq"><img src="/assets/gmail.webp" alt=""></span><span class="sq"><img src="/assets/slack.webp" alt=""></span><span class="sq"><img src="/assets/vercel.webp" alt=""></span><span class="sq"><img src="/assets/supabase.webp" alt=""></span>
         </div>
       </div>
-      <h3>It asks first</h3>
-      <p>Every edit, email and command waits for your yes, with the change right in front of you.</p>
-    </article>
-    <article class="rv d1">
-      <div class="y-v" aria-hidden="true">
-        <div class="undo-msg">
-          <div class="um-u">Clean up my inbox</div>
-          <div class="um-a"><span data-wisp="sm"></span>Archived 38 emails and drafted 3 replies.</div>
-          <div class="um-bar"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><span>Changed 41 things</span><b>Undo</b></div>
-        </div>
+      <div class="bx sq rv d2">
+        <p class="num">12</p><p class="num-l">teammates at most, each with its own face and memory</p>
+        <div class="crewline" aria-hidden="true"><span data-wisp="sm"></span><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span><span data-wisp="sm" data-shape="square" data-color="#5E6A7D"></span><small>The five you start with</small></div>
       </div>
-      <h3>Undo anything</h3>
-      <p>Roll back a whole message in one click.</p>
-    </article>
-    <article class="rv d2">
-      <div class="y-v" aria-hidden="true">
-        <div class="models">
-          <div class="mo on"><i></i><div><b>Auto</b><small>Picks a model for each step</small></div><em>✓</em></div>
-          <div class="mo"><img src="/assets/logos/claude.svg" alt=""><div><b>Claude</b><small>Anthropic</small></div></div>
-          <div class="mo"><img src="/assets/logos/openai.svg" alt=""><div><b>GPT</b><small>OpenAI</small></div></div>
-          <div class="mo"><img src="/assets/logos/ollama.svg" alt=""><div><b>Local model</b><small>On your own PC</small></div></div>
-        </div>
-      </div>
-      <h3>Your models, or ours</h3>
-      <p>Let Yune choose, or bring OpenAI, Claude, Gemini or a model that runs on your PC.</p>
-    </article>
+    </div>
+  </div>
+  <p class="notes">1. Remote MCP servers in the official MCP Registry. 22 Featured apps run on each vendor’s own server.</p>
+</section>
+
+<section class="sec">
+  <div class="g3">
+    <div class="lab rv"><h2>For your projects</h2><p>Code mode in the app, and the same agent in your terminal.</p><a class="btn btn-line" href="/code">Yune Code</a></div>
+    <div class="ft3 rv"><h3><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg>Code that checks itself</h3><p>It opens what it changed in a real browser and reads back real errors, not a guess.</p></div>
+    <div class="ft3 rv d1"><h3><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg>Keeps going in the cloud</h3><p>Send a task to the cloud and it keeps running with your PC off, then merges when it’s done.</p></div>
+    <div class="ft3 rv"><h3><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>Publish in one click</h3><p>Hit Publish and the project goes live on your own Vercel, with Supabase set up for you.</p></div>
+    <div class="ft3 rv d1"><h3><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg>Hands off to Claude Code</h3><p>Connect Claude Code and Yune can give it the bigger refactors, on your own Claude plan.</p></div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="sec" id="faq">
-  <h2 class="t-c rv">Frequently asked questions</h2>
+<section class="sec">
+  <div class="l2">
+    <div class="rv">
+      <h2 class="h3s">Nothing happens without your yes</h2>
+      <p class="lead">Yune knows a lot about your life. You stay in charge of all of it, and every step happens in the open.</p>
+      <a class="arrow-link" href="/privacy">Read the privacy policy<svg class="ic" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+    <ul class="il rv d1">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Asks before every edit<small>The change is right in front of you</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg><span>Undo a whole message<small>One click rolls it all back</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-list-checks"/></svg><span>Four permission modes<small>From approve-everything to full access</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><span>Plan mode changes nothing<small>Read the plan first, then decide</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><span>Your models, or ours<small>OpenAI, Claude, Gemini and more</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-laptop"/></svg><span>Local models with Ollama<small>Run it on your own PC</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>Drafts, never sends<small>Mail from others becomes a draft</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span>We don’t sell your data<small>Not to anyone, ever</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" data-car>
+  <h2 class="h2 rv">From one message to the work that’s done</h2>
+  <div class="car sq rv">
+    <div class="car-p">
+      <ol>
+        <li><button class="t" type="button">You mention it once</button><p>Talk to Yune like a friend, or don’t. It learns from what you share and the apps you connect.</p></li>
+        <li><button class="t" type="button">It notices what’s coming</button><p>A flight, a birthday, a bill that’s due. Yune sees it before you do.</p></li>
+        <li><button class="t" type="button">The team gets it done</button><p>The right teammate takes it from there, even with your laptop closed.</p></li>
+        <li><button class="t" type="button">You say yes</button><p>Anything that matters waits for you. One tap and it’s done.</p></li>
+      </ol>
+      <div class="car-ctl"><button type="button" data-prev aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button type="button" data-next aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button><span class="car-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="car-v" aria-hidden="true">
+      <img src="/assets/site/v4/nature/mountain.webp" alt="" loading="lazy" style="object-position:50% 35%">
+      <div class="car-pane"><div class="stack"><div class="bub u sq">Ana’s coming Friday. She doesn’t eat mushrooms</div><div class="bub a sq"><span data-wisp="sm"></span><span>Noted. I’ll remember.</span></div></div></div>
+      <div class="car-pane"><div class="sheet sq"><div class="sheet-h"><span data-wisp="sm"></span><b>Coming up</b></div>
+        <div class="row"><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" style="width:26px;height:26px"></span><div><b>Flight to Lisbon, Friday 9:40</b><small>Spotted in your inbox</small></div></div>
+        <div class="row"><span data-wisp="sm" data-shape="square" data-color="#5E6A7D" style="width:26px;height:26px"></span><div><b>Dinner with Ana, Friday 8pm</b><small>Spotted in your calendar</small></div></div>
+        <div class="row"><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c" style="width:26px;height:26px"></span><div><b>Rent, due on the 1st</b><small>From last month’s receipt</small></div></div></div></div>
+      <div class="car-pane"><div class="sheet sq"><div class="sheet-h"><span data-wisp="sm" data-shape="cloud" data-color="#14B8A6"></span><div><b>Trips</b><small>In the cloud · laptop closed</small></div><span class="pill-st grey">Working</span></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Booked a cab for 7:15, room for two bags</div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div>Checked you in, window seat</div></div>
+        <div class="row"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><div>Finding a table for Friday, no mushrooms</div></div></div></div>
+      <div class="car-pane"><div class="sheet sq"><div class="sheet-h"><span data-wisp="sm"></span><div><small>Yune wants to book</small><b>Table for 2, Friday 8pm</b></div></div>
+        <div class="row"><div><b>A tasca in Alfama, Lisbon</b><small>Menu checked: nothing with mushrooms</small></div></div>
+        <div class="ok2"><span>Not now</span><span class="y">Book it</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
   <div class="faq">
-    <details><summary>What is Yune?</summary><p>Yune is your personal AI companion. It learns what you like, notices what’s coming up and takes care of it: bookings, rides, email, plans and code. It works in the background, so you don’t have to keep prompting it.</p></details>
-    <details><summary>How does Yune remember things?</summary><p>It picks things up from your chats and the apps you connect, like the seat you always choose or the friend who doesn’t eat mushrooms. You can see, change or delete anything it remembers.</p></details>
-    <details><summary>Will it do things without me asking?</summary><p>It can start on its own, like spotting your flight and lining up a ride. But anything that sends, books, pays or changes something waits for your yes.</p></details>
-    <details><summary>What are specialists?</summary><p>Focused agents with their own skills and memory. Yune comes with a team, and it can build a new specialist whenever you need help with something specific.</p></details>
-    <details><summary>Can I schedule things?</summary><p>Yes. Morning briefs, weekly reports, reminders, checks before a trip. Set a time once and Yune runs it for you, even when your laptop is closed.</p></details>
-    <details><summary>Can it really code?</summary><p>Yes. Code mode in the app and Yune Code in your terminal read your project, make changes, run the tests and check the result in a real browser before calling it done.</p></details>
-    <details><summary>How much does Yune cost?</summary><p>Yune is free to start.</p></details>
-  </div>
-</section>
-
-<!-- NATURE MOSAIC CTA (Eris-style) -->
-<section class="nature" id="start">
-  <div class="mosaic">
-    <figure class="mz a"><img src="/assets/site/v4/nature/fall.webp" alt="Upper Yosemite Fall reflected in a meadow pool" style="object-position:50% 40%"></figure>
-    <figure class="mz b"><img src="/assets/site/v4/nature/valley.webp" alt="Yosemite Valley from Tunnel View" style="object-position:50% 45%"></figure>
-    <figure class="mz c"><img src="/assets/site/v4/nature/bridge.webp" alt="A tower of the Golden Gate Bridge" style="object-position:40% 55%"></figure>
-    <figure class="mz d"><img src="/assets/site/v4/nature/mountain.webp" alt="Snowy mountains over a lake" style="object-position:50% 30%"></figure>
-    <figure class="mz e"><img src="/assets/site/v4/nature/forest.webp" alt="A mossy forest" style="object-position:40% 50%"></figure>
-    <figure class="mz f"><img src="/assets/site/v4/nature/tahoe.webp" alt="Rocks in Lake Tahoe at dawn" style="object-position:30% 50%"></figure>
-    <figure class="mz g"><img src="/assets/site/v4/nature/deer.webp" alt="Deer in a woodland" style="object-position:62% 60%"></figure>
-    <figure class="mz h"><img src="/assets/site/v4/nature/bridge.webp" alt="Rocks and water under the bridge" style="object-position:75% 85%"></figure>
-    <div class="mz-c">
-      <h2>Go live your life. Yune’s got the rest.</h2>
-      <p>Free to start. Your companion is already on it.</p>
-      <div class="hero-ctas center"><a class="pill pill-white" href="/download">Download Yune</a><a class="pill pill-glass" href="/code">Get Yune Code</a></div>
+    <h2 class="h2 rv">Frequently<br>asked questions</h2>
+    <div>
+      <div class="faq-l">
+        <details><summary>What is Yune?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yune is your personal AI companion. It learns what you like, notices what’s coming up and takes care of it: bookings, rides, email, plans and code. It works in the background, so you don’t have to keep prompting it.</p></details>
+        <details><summary>How does Yune remember things?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>It picks things up from your chats and the apps you connect, like the seat you always choose or the friend who doesn’t eat mushrooms. You can see, change or delete anything it remembers.</p></details>
+        <details><summary>Will it do things without me asking?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>It can start on its own, like spotting your flight and lining up a ride. But anything that sends, books, pays or changes something waits for your yes.</p></details>
+        <details><summary>What are teammates?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Focused agents with their own face, colour, skills and memory. You start with five, can add more from the library, or ask Yune to make one for a job you do again and again. <a href="/team">Meet the team</a>.</p></details>
+        <details><summary>Can I schedule things?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Morning briefs, weekly reports, reminders, checks before a trip. Set a time once and Yune runs it for you, even when your laptop is closed.</p></details>
+        <details><summary>Can it really code?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Code mode in the app and Yune Code in your terminal read your project, make changes, run the tests and check the result in a real browser before calling it done.</p></details>
+        <details><summary>Which platforms does Yune run on?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>The Yune app runs on Windows and macOS, on Apple silicon and Intel. Yune Code runs on Windows, macOS, Linux and WSL.</p></details>
+        <details><summary>What is Lantern?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Lantern is a browser from the Yune team, with Yune’s agents working inside your tabs. <a href="/lantern">See Lantern</a>.</p></details>
+        <details><summary>How much does Yune cost?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yune is free to start.</p></details>
+      </div>
+      <p class="faq-more">More in the <a href="/docs">docs</a>, the <a href="/terms">terms</a> and the <a href="/privacy">privacy policy</a>.</p>
     </div>
   </div>
 </section>
-
 </main>
-
+</div>
+<section class="cta sq" aria-label="Get Yune">
+  <img src="/assets/site/v4/nature2/hero-lake.webp" alt="" loading="lazy">
+  <div><div class="cta-bar sq"><span data-wisp="sm" aria-hidden="true"></span><span>Ask once. Go live your life.</span><a class="btn" href="/download">Download Yune</a></div>
+  <p>Live in a terminal? <a href="/code">Get Yune Code</a></p></div>
+</section>
+<div class="frame">
 <footer class="ft">
-  <div class="ft-top">
-    <div><b>Nothing happens without your yes</b><small>Every change is in the open and can be undone.</small></div>
-    <a class="pill pill-ink" href="/download">Download Yune</a>
-  </div>
-  <div class="ft-mid">
-    <div class="ft-brand"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a><small>Your companion, always there.</small></div>
-    <nav><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
-    <nav><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
-    <nav><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
-  </div>
-  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><details class="pc"><summary>Photo credits</summary><p>Nature photos via Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg">Upper Yosemite Fall</a> by Brocken Inaglory (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg">Tunnel View</a> by Diliff (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg">Golden Gate Bridge</a> by Frank Schulenburg · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg">Maligne Lake</a> by Sergey Pesterev · <a href="https://commons.wikimedia.org/wiki/File:Bothe-Napa_Valley_State_Park_(01811).jpg">Bothe-Napa Valley forest</a> by Rhododendrites · <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark,_Damwild_--_2021_--_9033.jpg">Deer</a> by Dietmar Rabich (all four <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg">Lake Tahoe at morning</a> by John D. (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></span></div>
+  <div class="ft-b"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a><small>Your AI that’s already on it.</small></div>
+  <nav aria-label="Products"><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
+  <nav aria-label="Explore"><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
+  <nav aria-label="Company"><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></nav>
+  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><details class="pc"><summary>Photo credits</summary><p>Nature photos via Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg">Upper Yosemite Fall</a> by Brocken Inaglory (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg">Tunnel View</a> by Diliff (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg">Golden Gate Bridge</a> by Frank Schulenburg · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg">Maligne Lake</a> by Sergey Pesterev · <a href="https://commons.wikimedia.org/wiki/File:Bothe-Napa_Valley_State_Park_(01811).jpg">Bothe-Napa Valley forest</a> by Rhododendrites · <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark,_Damwild_--_2021_--_9033.jpg">Deer</a> by Dietmar Rabich (all four <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg">Lake Tahoe at morning</a> by John D. (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details></span></div>
 </footer>
-
+</div>
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
-<script src="/assets/site/v4/home-e75b3eef.js"></script>
-<script src="/assets/site/v4/nav-4b9d2e17.js"></script>
-<script src="/assets/site/v4/squircle.js" defer></script>
+<script src="/assets/site/v4/squircle.js"></script>
+<script src="/assets/site/v5/site-a649a239.js"></script>
 </body>
 </html>

@@ -4,138 +4,208 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yune Code: the agent in your terminal</title>
-<meta name="description" content="Yune Code is the same agent in your terminal. Give it a task in plain English and it reads your code, edits it, runs commands and checks its work.">
+<meta name="description" content="Give Yune Code a task in plain English. It reads your code, edits it, runs commands and checks its work. Same account as the Yune app.">
 <link rel="canonical" href="https://codeply.app/code">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yune">
 <meta property="og:title" content="Yune Code: the agent in your terminal">
-<meta property="og:description" content="Yune Code is the same agent in your terminal. Give it a task in plain English and it reads your code, edits it, runs commands and checks its work.">
+<meta property="og:description" content="Give Yune Code a task in plain English. It reads your code, edits it, runs commands and checks its work. Same account as the Yune app.">
 <meta property="og:url" content="https://codeply.app/code">
 <meta property="og:image" content="https://codeply.app/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#fdfcfc">
 <link rel="icon" type="image/svg+xml" href="/assets/site/v4/yune-logo.svg?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" href="/assets/fonts/yune-sans/YuneSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site/v4/home-9e602c1d.css">
-<link rel="stylesheet" href="/assets/site/v4/pages-5e959e31.css">
 <link rel="stylesheet" href="/assets/site/v4/squircle.css">
-<link rel="stylesheet" href="/assets/site/v4/nav-4b9d2e17.css">
-<link rel="stylesheet" href="/assets/site/v4/sub.css">
-<script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
+<link rel="stylesheet" href="/assets/site/v5/site-fa806c32.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="ph-photo">
-<!-- ink doodles, Notion style -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="d-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.6 9 9.5-6.4 1.9-8.4 4.9-9 9.5-.6-4.6-2.6-7.6-9-9.5 6.4-1.9 8.4-4.9 9-9.5Z"/></symbol>
-  <symbol id="d-plane" viewBox="0 0 48 40"><path d="M3 18 45 3 33 37 22 25Z"/><path d="M22 25 45 3M22 25l-2 11 7-6"/></symbol>
-  <symbol id="d-env" viewBox="0 0 48 36"><rect x="3" y="3" width="42" height="30" rx="4"/><path d="M4 6l20 15L44 6"/></symbol>
-  <symbol id="d-cal" viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="29" rx="5"/><path d="M4 16h32M13 3v8M27 3v8"/><path d="M12 24l4 4 9-9"/></symbol>
-  <symbol id="d-code" viewBox="0 0 48 32"><path d="M15 6 4 16l11 10M33 6l11 10-11 10M27 3l-6 26"/></symbol>
-  <symbol id="d-check" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><path d="M11 18.5l5 5 9-10"/></symbol>
-  <symbol id="d-squig" viewBox="0 0 80 16"><path d="M2 9c6-8 12 8 19 0s12-8 19 0 12 8 19 0 12-8 19 0"/></symbol>
-  <symbol id="d-bars" viewBox="0 0 44 36"><path d="M4 33h36"/><rect x="8" y="18" width="7" height="15" rx="2"/><rect x="19" y="10" width="7" height="23" rx="2"/><rect x="30" y="4" width="7" height="29" rx="2"/></symbol>
-  <symbol id="d-cup" viewBox="0 0 40 40"><path d="M7 15h22v9a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9Z"/><path d="M29 18h3a4 4 0 0 1 0 8h-3M14 4c-2 3 2 5 0 8M21 4c-2 3 2 5 0 8"/></symbol>
-</svg>
-<header class="nv gx" id="nv">
-  <div class="gx-bar">
-    <a class="gx-brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="22" height="22">Yune</a>
-    <nav class="gx-menus" aria-label="Main"><button class="gx-t on" type="button" data-menu="products" aria-expanded="false" aria-controls="gx-products">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="team" aria-expanded="false" aria-controls="gx-team">Team<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><button class="gx-t" type="button" data-menu="learn" aria-expanded="false" aria-controls="gx-learn">Learn<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button><a class="gx-l" href="/about">About</a></nav>
-    <div class="gx-end">
-      <a class="pill pill-ink" href="/download">Download</a>
-      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-    </div>
-<div class="gx-panel">
-        <div class="gx-p" id="gx-products" data-menu="products" aria-hidden="true">
-          <div class="gx-intro"><b>One Yune, everywhere</b><p>The same Yune and the same team on your desktop, in your terminal and in your browser.</p><a class="gx-cta" href="/download">Download <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/app">Yune<small>Chat and code in one app</small></a><a href="/code">Yune Code<small>The agent in your terminal</small></a><a href="/lantern">Lantern<small>Your browser, with agents inside</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/app"><img src="/assets/site/v4/nav/yune.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune</span></a><a class="gx-tile" href="/code"><img src="/assets/site/v4/nav/code.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Yune Code</span></a><a class="gx-tile" href="/lantern"><img src="/assets/site/v4/nav/lantern.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">Lantern</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-team" data-menu="team" aria-hidden="true">
-          <div class="gx-intro"><b>One agent leads</b><p>Yune does the work and brings in a teammate when a job needs one. Call any of them with @Name.</p><a class="gx-cta" href="/team">Meet the team <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/team">Frontend<small>Builds it</small></a><a href="/team">Backend<small>Wires it up</small></a><a href="/team">Inbox<small>Answers mail</small></a><a href="/team">Research<small>Finds things</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile crew" href="/team"><span class="gx-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D"></span><span data-wisp="sm" data-mood="happy"></span><span data-wisp="sm" data-shape="cloud" data-color="#f08a3c"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63"></span></span><span class="gx-cap">The team</span></a></div>
-        </div>
-        <div class="gx-p" id="gx-learn" data-menu="learn" aria-hidden="true">
-          <div class="gx-intro"><b>Learn Yune</b><p>Get started in a few minutes, and see what’s new in every release.</p><a class="gx-cta" href="/docs">Read the docs <span aria-hidden="true">→</span></a></div>
-          <div class="gx-links"><a href="/docs">Docs<small>Getting started</small></a><a href="/changelog">Changelog<small>What’s new</small></a><a href="/blog">Blog<small>Notes from Yune</small></a><a href="/careers">Careers<small>Work with us</small></a></div>
-          <div class="gx-tiles"><a class="gx-tile" href="/changelog"><img src="/assets/site/v4/nav/new.webp" alt="" loading="lazy" width="300" height="400"><span class="gx-cap">What’s new</span></a></div>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M10 8h.01"/><path d="M12 12h.01"/><path d="M14 8h.01"/><path d="M16 12h.01"/><path d="M18 8h.01"/><path d="M6 8h.01"/><path d="M7 16h10"/><path d="M8 12h.01"/><rect width="20" height="16" x="2" y="4" rx="2"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></svg>
+<div class="ann"><span><b>Yune 3.0 is out.</b> The team keeps working while your PC is off.</span><a href="/changelog#v3">See what’s new</a></div>
+<header class="nv" id="nv">
+  <div class="nv-in">
+    <a class="brand" href="/" aria-label="Yune home"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a>
+    <nav class="nv-links" aria-label="Main">
+      <div class="nv-dd"><button type="button" aria-expanded="false" aria-controls="m-products">Products<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        <div class="nv-menu sq" id="m-products">
+          <a class="feat sq" href="/download"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy"><span><b>Get Yune</b><small>Free on Windows and macOS</small></span></a>
+          <a class="sq" href="/app"><span class="tile sq"><img src="/assets/site/v4/yune-logo.svg?v=2" alt=""></span><span><b>Yune</b><small>Chat and code in one app</small></span></a>
+          <a class="sq" href="/code"><span class="tile sq"><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg></span><span><b>Yune Code</b><small>The agent in your terminal</small></span></a>
+          <a class="sq" href="/lantern"><span class="tile sq"><img src="/assets/products/lantern/icon.svg" alt=""></span><span><b>Lantern</b><small>Your browser, with agents inside</small></span></a>
         </div>
       </div>
+      <a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a>
+    </nav>
+    <div class="nv-end">
+      <a class="btn btn-line btn-sm" href="/code">Get Yune Code</a>
+      <a class="btn btn-ink btn-sm" href="/download">Download</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="ic m" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic x" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
   </div>
 </header>
-<nav class="mnav" aria-label="Menu"><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/about">About</a><a class="pill pill-ink" href="/download">Download Yune</a></nav>
-<main>
+<nav class="mnav" aria-label="Menu"><small>Products</small><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><small>Explore</small><a href="/team">Team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a><a href="/about">About</a><a class="btn btn-ink" href="/download">Download Yune</a></nav>
+<div class="frame">
+<main id="main">
+<section class="hero">
+  <span class="tile sq"><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+  <div class="hero-top">
+    <div>
+      <h1>Yune Code: the same agent, in your terminal</h1>
+      <div class="install" id="install">
+        <div class="in-tabs" role="group" aria-label="Your system"><button class="on" type="button" aria-pressed="true" data-cmd="irm https://codeply.app/install.ps1 | iex">Windows</button><button type="button" aria-pressed="false" data-cmd="curl -fsSL https://codeply.app/install.sh | sh">macOS · Linux</button></div>
+        <div class="in-cmd sq"><code>irm https://codeply.app/install.ps1 | iex</code><button type="button">Copy</button></div>
+      </div>
+      <p class="hero-note"><b>No npm needed.</b> Then run <span class="kbd sq">codeply login</span> once.</p>
+    </div>
+    <div class="hero-side"><p>Give it a task in plain English. It reads your code, edits it, runs commands and checks its work, then tells you what changed. Same account and memory as the Yune app.</p></div>
+  </div>
+  <div class="media sq" style="--wt:150px;--wtm:130px">
+    <img class="bg" src="/assets/site/v4/nature/forest.webp" alt="A mossy forest" fetchpriority="high">
+    <p class="media-t">Fix the failing test</p>
+    <div class="media-win" style="width:min(820px, calc(100% - 32px))" aria-hidden="true">
+      <div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>yune code · ~/code/lumen-site</span></div>
+<div class="term-in"><span class="w">Hey there, I’m Yune Code. What are we building?</span>
+<span class="d">Directory:</span> ~/code/lumen-site   <span class="d">Model:</span> Auto   <span class="b">Build mode</span><span class="d"> · tab to switch</span>
 
-<section class="ph deep" style="--ph-img:url(/assets/site/v4/nature2/redwoods.webp)">
-  <span class="kick">Yune Code</span>
-  <h1>The agent in your terminal</h1>
-  <p class="lede">Give it a task in plain English. It reads your code, edits it, runs commands and checks its work. Same account as the Yune app.</p>
-  <div class="install">
-  <div class="in-tabs"><button class="on" type="button" data-cmd="irm https://codeply.app/install.ps1 | iex">Windows</button><button type="button" data-cmd="curl -fsSL https://codeply.app/install.sh | sh">macOS · Linux</button></div>
-  <div class="in-cmd"><code>irm https://codeply.app/install.ps1 | iex</code><button type="button">Copy</button></div>
-</div>
-  <p class="in-note">Then run <code>codeply login</code> once.</p>
-  <div class="ph-art"><svg class="dd pa-sp1"><use href="#d-spark"/></svg><svg class="dd pa-sp2"><use href="#d-spark"/></svg><svg class="dd pa-sq"><use href="#d-squig"/></svg>
-    <div style="width:min(760px,100%)"><div data-cli></div></div>
+<span class="d">›</span> <span class="w">fix the failing test in math.js</span>
+
+<span class="g">●</span> <span class="w">Read</span> src/math.js
+<span class="g">●</span> <span class="w">Update</span> src/math.js
+  <span class="d">⎿  1 line changed</span>
+<span class="g">●</span> <span class="w">Run</span> npm test
+  <span class="d">⎿  Tests: 12 passed, 12 total</span>
+
+<span class="w">●</span> Fixed. sum() rounded before adding, so totals were a cent off.
+  All 12 tests pass.
+
+<span class="d">── Worked for 14s · 3 steps · changed src/math.js ──────────</span>
+
+<span class="b">›</span> <span class="d">Ask for a change, a fix, or an explanation</span></div></div>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="how">
-  <h2 class="t-c rv">Up and running in three steps</h2>
-  <div class="steps three">
-    <article class="rv"><div class="st-v" aria-hidden="true"><b class="num">1</b><div class="codebox" style="margin:0;font-size:12px"><span class="mu">PS C:\code&gt;</span> irm https://codeply.app/install.ps1 | iex
-Downloading...
-<span style="color:#59d38c">✓ Installed. Run codeply to start.</span></div></div>
-      <h3>Install with one line</h3><p>Paste the install command into PowerShell, or a terminal on macOS and Linux.</p></article>
-    <article class="rv d1"><div class="st-v" aria-hidden="true"><b class="num">2</b><div class="codebox" style="margin:0;font-size:12px"><span class="pr">$</span> codeply login
-Email: you@yourmail.com
-Enter the code: ••••••
-<span style="color:#59d38c">✓ Signed in</span></div></div>
-      <h3>Sign in once</h3><p>Enter the code from your email. It’s the same account as the Yune app.</p></article>
-    <article class="rv d2"><div class="st-v" aria-hidden="true"><b class="num">3</b><div class="codebox" style="margin:0;font-size:12px"><span class="pr">›</span> fix the failing test in math.js
-<span style="color:#59d38c">●</span> Read src/math.js
-<span style="color:#59d38c">●</span> Update src/math.js
-<span style="color:#59d38c">●</span> Run npm test · 12 passed</div></div>
-      <h3>Give it a task</h3><p>Run it in any project and say what you need. It reads, edits, runs and checks, then tells you what changed.</p></article>
+<section class="sec" data-car>
+  <h2 class="h2 rv">Up and running in three steps</h2>
+  <div class="car sq rv">
+    <div class="car-p">
+      <ol>
+        <li><button class="t" type="button">Install with one line</button><p>Paste the install command into PowerShell, or a terminal on macOS, Linux or WSL.</p></li>
+        <li><button class="t" type="button">Sign in once</button><p>Enter the code from your email. It’s the same account as the Yune app.</p></li>
+        <li><button class="t" type="button">Give it a task</button><p>Run it in any project and say what you need. It reads, edits, runs and checks, then tells you what changed.</p></li>
+      </ol>
+      <div class="car-ctl"><button type="button" data-prev aria-label="Previous"><svg class="ic" aria-hidden="true"><use href="#i-chevron-left"/></svg></button><button type="button" data-next aria-label="Next"><svg class="ic" aria-hidden="true"><use href="#i-chevron-right"/></svg></button><span class="car-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="car-v" aria-hidden="true">
+      <img src="/assets/site/v4/nature2/mountains-fog.webp" alt="" loading="lazy">
+      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>PowerShell</span></div><div class="term-in">PS C:\code&gt; irm https://codeply.app/install.ps1 | iex
+<span class="d">Downloading…</span>
+<span class="g">●</span> Installed. Run <span class="w">codeply</span> to start.</div></div></div>
+      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>Terminal</span></div><div class="term-in">$ codeply login
+<span class="d">Email:</span> you@yourmail.com
+<span class="d">Enter the code:</span> ••••••
+<span class="g">●</span> Signed in</div></div></div>
+      <div class="car-pane"><div class="term sq"><div class="term-b"><i></i><i></i><i></i><span>yune code</span></div><div class="term-in"><span class="b">›</span> fix the failing test in math.js
+<span class="g">●</span> Read src/math.js
+<span class="g">●</span> Update src/math.js
+<span class="g">●</span> Run npm test <span class="d">· 12 passed</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-sw>
+  <h2 class="h2 c rv">Build, Plan or Ask</h2>
+  <div class="sw">
+    <div class="sw-opts" role="tablist" aria-label="Modes">
+      <button type="button" role="tab">Build</button>
+      <button type="button" role="tab">Plan</button>
+      <button type="button" role="tab">Ask</button>
+    </div>
+    <div class="sw-vis" aria-hidden="true">
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/forest-fog.webp" alt="" loading="lazy">
+        <div class="term sq"><div class="term-in"><span class="b">Build mode</span>
+<span class="d">›</span> add a loading spinner to the save button
+<span class="g">●</span> Update src/Save.tsx
+<span class="g">●</span> Run npm test <span class="d">· 31 passed</span>
+<span class="w">●</span> Done. The button shows a spinner
+  while it saves.</div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/lake-mist.webp" alt="" loading="lazy">
+        <div class="term sq"><div class="term-in"><span class="b">Plan mode</span>
+<span class="d">›</span> move the cart to the new API
+<span class="g">●</span> Read 9 files
+<span class="w">Plan</span>
+  1. Swap fetchCart for api.cart.get
+  2. Update the 3 callers
+  3. Add a test for empty carts
+<span class="d">Nothing changed yet.</span></div></div></div></div>
+      <div class="sw-pane"><div class="ppic sq"><img src="/assets/site/v4/nature2/turquoise-lake.webp" alt="" loading="lazy">
+        <div class="term sq"><div class="term-in"><span class="b">Ask mode</span>
+<span class="d">›</span> where do we check the user’s plan?
+<span class="g">●</span> Search “plan” in src/
+<span class="w">●</span> In src/auth/limits.ts, line 42.
+  checkPlan() runs before every
+  request. Read-only, nothing changed.</div></div></div></div>
+    </div>
+    <div class="sw-desc">
+      <div><p>Reads, edits and verifies files, then tells you what changed. Every edit and command asks first unless you turn approvals off.</p></div>
+      <div><p>Investigates first, then writes a plan before touching anything. Approve it and switch to Build to carry it out.</p></div>
+      <div><p>Answers questions from your codebase. Read-only: nothing changes.</p></div>
+    </div>
   </div>
 </section>
 
 <section class="sec">
-  <h2 class="t-c rv">Build, Plan or Ask</h2>
-  <p class="sub t-c rv d1">Press <span class="kbd">Tab</span> to switch modes without leaving the prompt.</p>
-  <div class="fgrid">
-    <div class="fg rv"><span class="fi" style="--c:#2f6bff"><svg viewBox="0 0 24 24"><path d="M5 19c0-3 1-5 3-6l3 3c-1 2-3 3-6 3zM9 13l6-6c2-2 4-3 6-3 0 2-1 4-3 6l-6 6"/><circle cx="15.5" cy="8.5" r="1.3"/></svg></span><b>Build</b><p>Reads, edits and verifies files, then tells you what changed.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#1a1a1a"><svg viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3v.5A3 3 0 0 0 4 10.5a3 3 0 0 0 1 2.2A3 3 0 0 0 6 18a3 3 0 0 0 3 2h0V4zM15 4a3 3 0 0 1 3 3v.5a3 3 0 0 1 2 3 3 3 0 0 1-1 2.2A3 3 0 0 1 18 18a3 3 0 0 1-3 2V4z"/></svg></span><b>Plan</b><p>Investigates first, then writes a plan before touching anything.</p></div>
-    <div class="fg rv"><span class="fi" style="--c:#4bbf63"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.8 2.5 14.2 0 17M12 3.5c-2.5 2.8-2.5 14.2 0 17"/></svg></span><b>Ask</b><p>Answers questions from your codebase. Read-only, nothing changes.</p></div>
+  <div class="l2">
+    <div class="rv">
+      <h2 class="h3s">Keys you’ll use</h2>
+      <p class="lead">Press <span class="kbd sq">Tab</span> to switch modes without leaving the prompt. Everything else is plain English.</p>
+      <a class="arrow-link" href="/docs#terminal">Yune Code in the docs<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+    <ul class="il rv d1">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-keyboard"/></svg><span><span class="kbd sq">Tab</span> switches mode<small>Build, Plan or Ask</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span><span class="kbd sq">Esc</span> stops a run<small>Mid-step is fine</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><span><span class="kbd sq">Ctrl</span> <span class="kbd sq">J</span> new line<small>For longer asks</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-list-checks"/></svg><span><span class="kbd sq">Shift</span> <span class="kbd sq">Tab</span> toggles approvals<small>Ask first, or just do it</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-terminal"/></svg><span><span class="kbd sq">/</span> commands<small>Type / to see them all</small></span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-laptop"/></svg><span>codeply provider ollama<small>Switch to a local model</small></span></li>
+    </ul>
   </div>
-  <p class="in-note rv" style="margin-top:22px"><span class="kbd">Esc</span> stops a run · <span class="kbd">Ctrl</span> <span class="kbd">J</span> new line · <span class="kbd">/</span> commands · <span class="kbd">Shift</span> <span class="kbd">Tab</span> toggles approvals</p>
 </section>
-<section class="band rv">
-  <div class="b-crew" aria-hidden="true"><span data-wisp="sm" data-shape="triangle" data-color="#E5484D" aria-hidden="true"></span><span class="big" data-wisp="md" data-mood="happy" aria-hidden="true"></span><span data-wisp="sm" data-shape="circle" data-color="#4bbf63" aria-hidden="true"></span></div>
-  <h2>Want the full app too?</h2>
-  <p>Yune for Windows and macOS: Chat and Code, a real browser panel and the whole team.</p>
-  <div class="hero-ctas center"><a class="pill pill-ink" href="/download">Download Yune</a><a class="pill pill-line" href="/code">Get Yune Code</a></div>
+
+<section class="sec">
+  <div class="faq">
+    <h2 class="h2 rv">Questions about Yune Code</h2>
+    <div>
+      <div class="faq-l">
+        <details><summary>Where does it run?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Windows (PowerShell), macOS, Linux and WSL. Install with one line, no npm needed.</p></details>
+        <details><summary>Is it the same account as the app?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Sign in with <code>codeply login</code> and you get the same account and memory as the Yune app.</p></details>
+        <details><summary>Can I make a single edit without the full agent?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes: <code>codeply apply "&lt;instruction&gt;" --file path/to/file</code> makes one checked edit and exits.</p></details>
+        <details><summary>Can I use a local model?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. <code>codeply provider ollama</code> switches to a local or cloud Ollama model.</p></details>
+        <details><summary>Will it change files without asking?<svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Not unless you let it. Edits and commands ask first; <span class="kbd sq">Shift</span> + <span class="kbd sq">Tab</span> toggles approvals.</p></details>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
+</div>
+<section class="cta sq" aria-label="Get Yune">
+  <img src="/assets/site/v4/nature2/lake-mist.webp" alt="" loading="lazy">
+  <div><div class="cta-bar sq"><span data-wisp="sm" aria-hidden="true"></span><span>One line to install. Then just ask.</span><a class="btn" href="#install">Install Yune Code</a></div>
+  <p>Want the full app too? <a href="/download">Download Yune</a></p></div>
+</section>
+<div class="frame">
 <footer class="ft">
-  <div class="ft-top">
-    <div><b>Nothing happens without your yes</b><small>Every change is in the open and can be undone.</small></div>
-    <a class="pill pill-ink" href="/download">Download Yune</a>
-  </div>
-  <div class="ft-mid">
-    <div class="ft-brand"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="26" height="26">Yune</a><small>Your AI that’s already on it.</small></div>
-    <nav><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
-    <nav><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
-    <nav><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
-  </div>
-  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></span></div>
+  <div class="ft-b"><a class="brand" href="/"><img src="/assets/site/v4/yune-logo.svg?v=2" alt="" width="24" height="24">Yune</a><small>Your AI that’s already on it.</small></div>
+  <nav aria-label="Products"><b>Products</b><a href="/app">Yune</a><a href="/code">Yune Code</a><a href="/lantern">Lantern</a><a href="/download">Download</a></nav>
+  <nav aria-label="Explore"><b>Explore</b><a href="/team">The team</a><a href="/docs">Docs</a><a href="/changelog">Changelog</a><a href="/blog">Blog</a></nav>
+  <nav aria-label="Company"><b>Company</b><a href="/about">About</a><a href="/careers">Careers</a><a href="mailto:mawais9171@gmail.com">Contact</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/eula">EULA</a></nav>
+  <div class="ft-legal"><span>© 2026 Yune · A product of Eris Labs</span><span><details class="pc"><summary>Photo credits</summary><p>Nature photos via Wikimedia Commons, cropped: <a href="https://commons.wikimedia.org/wiki/File:Upper_Yosemite_fall_with_reflection_1.jpg">Upper Yosemite Fall</a> by Brocken Inaglory (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg">Tunnel View</a> by Diliff (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Marshall%E2%80%99s_Beach,_March_2018.jpg">Golden Gate Bridge</a> by Frank Schulenburg · <a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg">Maligne Lake</a> by Sergey Pesterev · <a href="https://commons.wikimedia.org/wiki/File:Bothe-Napa_Valley_State_Park_(01811).jpg">Bothe-Napa Valley forest</a> by Rhododendrites · <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark,_Damwild_--_2021_--_9033.jpg">Deer</a> by Dietmar Rabich (all four <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://commons.wikimedia.org/wiki/File:Lake_Tahoe_at_morning_-_7-2023.jpg">Lake Tahoe at morning</a> by John D. (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p></details></span></div>
 </footer>
+</div>
 <script src="/assets/site/v4/wisp-2e1a14da.js"></script>
-<script src="/assets/site/v4/home-e75b3eef.js"></script>
-<script src="/assets/site/v4/nav-4b9d2e17.js"></script>
-<script src="/assets/site/v4/squircle.js" defer></script>
+<script src="/assets/site/v4/squircle.js"></script>
+<script src="/assets/site/v5/site-a649a239.js"></script>
 </body>
 </html>

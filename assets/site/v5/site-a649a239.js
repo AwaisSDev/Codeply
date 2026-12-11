@@ -1,0 +1,84 @@
+// Yune site v5: nav menus, phone menu, switchers, carousels, reveal, install tabs and copy buttons.
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav = document.getElementById('nv');
+
+  // sticky nav gets a hairline once you scroll
+  function onScroll() { nav.classList.toggle('scrolled', scrollY > 8); }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // dropdown menus: click to open, hover on mouse devices, Escape or outside click to close
+  var dds = [].slice.call(document.querySelectorAll('.nv-dd'));
+  function closeAll(except) { dds.forEach(function (d) { if (d !== except) { d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
+  dds.forEach(function (d) {
+    var b = d.querySelector('button'), t = null, hovered = 0;
+    function set(o) { closeAll(d); d.classList.toggle('open', o); b.setAttribute('aria-expanded', o); }
+    // a click right after the hover opened it should not close it again
+    b.addEventListener('click', function () { if (Date.now() - hovered < 500) return; set(!d.classList.contains('open')); });
+    if (matchMedia('(hover: hover)').matches) {
+      d.addEventListener('mouseenter', function () { clearTimeout(t); if (!d.classList.contains('open')) hovered = Date.now(); set(true); });
+      d.addEventListener('mouseleave', function () { t = setTimeout(function () { set(false); }, 160); });
+    }
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.nv-dd')) closeAll(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeAll(); setMenu(false); } });
+
+  // phone menu
+  var burger = document.querySelector('.burger');
+  function setMenu(o) { if (!burger) return; if (o) document.documentElement.style.setProperty('--nvb', Math.round(nav.getBoundingClientRect().bottom) + 'px'); nav.classList.toggle('open', o); document.body.classList.toggle('menu-open', o); burger.setAttribute('aria-expanded', o); }
+  if (burger) burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  document.querySelectorAll('.mnav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  // reveal on scroll, once
+  var items = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) items.forEach(function (el) { el.classList.add('in'); });
+  else {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px', threshold: .05 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  // a group of options that shows one pane at a time; advances on its own while in view until you pick one
+  function group(root, opts, panes, extra, every) {
+    var i = 0, timer = null, touched = false, seen = false;
+    function show(k) {
+      i = (k + opts.length) % opts.length;
+      opts.forEach(function (o, n) { o.setAttribute('aria-selected', n === i); if (o.closest('li')) o.closest('li').classList.toggle('on', n === i); });
+      panes.forEach(function (p) { p.forEach(function (el, n) { el.classList.toggle('on', n === i); }); });
+      if (extra) extra(i);
+    }
+    function stop() { touched = true; clearInterval(timer); }
+    opts.forEach(function (o, n) { o.addEventListener('click', function () { stop(); show(n); }); });
+    if (!reduce && every && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var v = es[0].isIntersecting; clearInterval(timer);
+        if (v && !touched) timer = setInterval(function () { show(i + 1); }, every);
+      }, { threshold: .4 }).observe(root);
+    }
+    show(0);
+    return { show: function (k) { stop(); show(k); }, get i() { return i; } };
+  }
+  document.querySelectorAll('[data-sw]').forEach(function (root) {
+    var opts = [].slice.call(root.querySelectorAll('.sw-opts button'));
+    group(root, opts, [[].slice.call(root.querySelectorAll('.sw-pane')), [].slice.call(root.querySelectorAll('.sw-desc > div'))], null, 5200);
+  });
+  document.querySelectorAll('[data-car]').forEach(function (root) {
+    var opts = [].slice.call(root.querySelectorAll('button.t')), dots = [].slice.call(root.querySelectorAll('.car-dots i'));
+    var g = group(root, opts, [[].slice.call(root.querySelectorAll('.car-pane')), dots], null, 5600);
+    var prev = root.querySelector('[data-prev]'), next = root.querySelector('[data-next]');
+    if (prev) prev.addEventListener('click', function () { g.show(g.i - 1); });
+    if (next) next.addEventListener('click', function () { g.show(g.i + 1); });
+  });
+
+  // install command: OS tabs and copy
+  document.querySelectorAll('.install').forEach(function (box) {
+    var code = box.querySelector('code'), tabs = box.querySelectorAll('.in-tabs button');
+    tabs.forEach(function (t) { t.addEventListener('click', function () { tabs.forEach(function (x) { x.classList.toggle('on', x === t); x.setAttribute('aria-pressed', x === t); }); code.textContent = t.dataset.cmd; }); });
+    if (tabs[1] && /Mac|Linux/.test(navigator.platform)) tabs[1].click();
+    var btn = box.querySelector('.in-cmd button');
+    if (btn) btn.addEventListener('click', function () {
+      (navigator.clipboard ? navigator.clipboard.writeText(code.textContent) : Promise.reject()).then(function () {
+        btn.textContent = 'Copied'; btn.classList.add('done'); setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1600);
+      }, function () {});
+    });
+  });
+})();
