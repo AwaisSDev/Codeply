@@ -111,6 +111,22 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero-top .in-cmd { box-shadow: var(--lift); }
 .hero-top .in-cmd code { white-space: normal; overflow-wrap: anywhere; }
 
+/* Homepage name change */
+.name-change {
+  display: inline-flex; align-items: center; vertical-align: top; gap: 10px;
+  padding: 7px 13px 7px 9px; margin-bottom: 22px; border-radius: 999px;
+  background: var(--card); color: var(--ink); text-decoration: none;
+  font-size: 14px; line-height: 20px; font-weight: 470;
+}
+.name-change:hover { background: #efefef; }
+.name-change .marks { display: flex; align-items: center; }
+.name-change img + img { margin-left: -2px; border-radius: 50%; box-shadow: 0 0 0 1.5px var(--bg); }
+.name-change .label { position: relative; top: .5px; }
+.name-change .ic { color: var(--ink-2); width: 16px; height: 16px; stroke-width: 1.7; }
+@media (max-width: 760px) {
+  .name-change { margin-bottom: 16px; font-size: 13px; gap: 9px; }
+}
+
 /* Yune and the supporting cast */
 .constellation { position: relative; aspect-ratio: 4 / 3; }
 .constellation > * { position: absolute; translate: -50% -50%; }
