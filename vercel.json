@@ -117,10 +117,6 @@
       }
     },
     {
-      "src": "/lantern/download/?",
-      "dest": "/lantern-download.html"
-    },
-    {
       "src": "/chat/[0-9a-z]{6,40}/?",
       "dest": "/chat"
     },
