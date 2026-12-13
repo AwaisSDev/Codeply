@@ -68,6 +68,55 @@
   "cleanUrls": true,
   "routes": [
     {
+      "src": "/(.*)",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?:api/.*|admin-analytics(?:\\.html)?)",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
+      "continue": true
+    },
+    {
+      "src": "/",
+      "headers": {
+        "Link": "<https://www.codeply.app/llms.txt>; rel=\"describedby\"; type=\"text/markdown\", <https://www.codeply.app/llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\", <https://www.codeply.app/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?:robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt)",
+      "headers": {
+        "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
+        "Access-Control-Allow-Origin": "*"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?:llms\\.txt|llms-full\\.txt)",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "src": "/sitemap\\.xml",
+      "headers": {
+        "Content-Type": "application/xml; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(?:[^/]*\\.sql|git|favicon_io\\.zip|lib/.*|tools/.*|README\\.md|package(?:-lock)?\\.json|\\.vercelignore|\\.gitignore)",
+      "status": 404,
+      "dest": "/404.html"
+    },
+    {
       "src": "/yune(?:\\.html)?/?",
       "status": 308,
       "headers": {

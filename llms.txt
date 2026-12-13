@@ -1,34 +1,45 @@
 # Yune
 
-> Yune is a personal AI companion. It learns what you like, notices what's coming up and takes care of it: bookings, rides, email, plans and code. It keeps working in the background, and anything that sends, books, pays or changes something waits for your yes. Free to start. Yune was previously called Codeply; codeply.app is its home.
+> Yune is a personal AI companion. It learns what you like, notices what's coming up and takes care of it: bookings, rides, email, plans and code. It keeps working in the background, and anything that sends, books, pays or changes something waits for your yes. Free to start. Yune was previously called Codeply; www.codeply.app is its home. Made by Eris Labs.
+
+Also known as (old name → current name):
+
+- Codeply → Yune (the company and the product)
+- Codeply Craft, the Codeply app → the Yune app
+- Codeply CLI → Yune Code (the command is still `codeply`)
+- Codeply Wisp, Codeply Crew, Codeply specialists → the team
+- Codeply web app → the Yune web app at /chat
+- The Codeply harness keeps its name: it is the engine Yune and Lantern run on.
+
+Key facts: Yune app 3.0 for Windows and macOS (Apple silicon and Intel). Yune Code for Windows, macOS, Linux and WSL (needs Node.js 18+). Lantern is coming soon for Windows, macOS and Linux. Price: free to start. Anything that sends, books, pays or changes something waits for the person's yes.
 
 ## Products
 
-- [Yune](https://codeply.app/app): The app for Windows and macOS. Chat mode for your inbox, calendar and research; Code mode to build, fix and ship projects, checked in a real browser panel. Alt+C (Option+C on Mac) opens it from any app.
-- [Yune Code](https://codeply.app/code): The same agent in your terminal. Install with `irm https://codeply.app/install.ps1 | iex` (Windows) or `curl -fsSL https://codeply.app/install.sh | sh` (macOS, Linux, WSL), then `codeply login`.
-- [Lantern](https://codeply.app/lantern): The browser from Yune, for Windows, macOS and Linux. Agents work in your real tabs, signed in as you, and wait for your OK before anything that pays, books or sends. Runs on the Codeply harness, the built-in engine, Claude Code, OpenCode or your own command, and is an MCP server for outside agents. Open source.
-- [The team](https://codeply.app/team): Yune leads; Frontend, Backend, Inbox, Research and more join when a job needs them. Talk to any of them with @Name.
-- [Web app](https://codeply.app/chat): Chat with Yune in your browser.
+- [Yune](https://www.codeply.app/app): The app for Windows and macOS. Chat mode for your inbox, calendar and research; Code mode to build, fix and ship projects, checked in a real browser panel. Alt+C (Option+C on Mac) opens it from any app.
+- [Yune Code](https://www.codeply.app/code): The same agent in your terminal. Install with `irm https://codeply.app/install.ps1 | iex` (Windows) or `curl -fsSL https://codeply.app/install.sh | sh` (macOS, Linux, WSL), then `codeply login`.
+- [Lantern](https://www.codeply.app/lantern): The browser from Yune, coming soon for Windows, macOS and Linux ([status](https://www.codeply.app/lantern-download)). Agents work in your real tabs, signed in as you, and wait for your OK before anything that pays, books or sends. Runs on the Codeply harness, the built-in engine, Claude Code, OpenCode or your own command, and is an MCP server for outside agents. Open source.
+- [The team](https://www.codeply.app/team): Yune leads; Frontend, Backend, Inbox, Research and more join when a job needs them. Talk to any of them with @Name.
+- [Web app](https://www.codeply.app/chat): Chat with Yune in your browser.
 
 ## Get started
 
-- [Download](https://codeply.app/download): The Yune app, Yune Code and Lantern. Free to start.
-- [Documentation](https://codeply.app/docs): Getting started.
-- [Changelog](https://codeply.app/changelog): Every release, newest first.
+- [Download](https://www.codeply.app/download): The Yune app (Windows, macOS) and Yune Code (terminal). Free to start.
+- [Documentation](https://www.codeply.app/docs): Getting started.
+- [Changelog](https://www.codeply.app/changelog): Every release, newest first.
 
 ## Company
 
-- [About](https://codeply.app/about): Why Yune is built this way.
-- [Blog](https://codeply.app/blog)
-- [Careers](https://codeply.app/careers)
+- [About](https://www.codeply.app/about): Why Yune is built this way.
+- [Blog](https://www.codeply.app/blog)
+- [Careers](https://www.codeply.app/careers)
 
 ## Legal
 
-- [Privacy Policy](https://codeply.app/privacy)
-- [Terms of Service](https://codeply.app/terms)
-- [End User License Agreement](https://codeply.app/eula)
+- [Privacy Policy](https://www.codeply.app/privacy)
+- [Terms of Service](https://www.codeply.app/terms)
+- [End User License Agreement](https://www.codeply.app/eula)
 
 ## Optional
 
-- [Full text for LLMs](https://codeply.app/llms-full.txt)
-- [Sitemap](https://codeply.app/sitemap.xml)
+- [Full text for LLMs](https://www.codeply.app/llms-full.txt)
+- [Sitemap](https://www.codeply.app/sitemap.xml)

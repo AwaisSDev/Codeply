@@ -1,120 +1,59 @@
-# Codeply
+# Yune (formerly Codeply)
 
-A modern, interactive coding platform designed to help developers learn, practice, and showcase their coding skills.
+**Yune**, previously called **Codeply**, is a personal AI companion. It remembers what you like, notices what's coming up and gets things done: email, plans, bookings and code. Anything that sends, books, pays or changes something waits for your yes. Free to start.
 
-## Overview
+This repository is the website at **[www.codeply.app](https://www.codeply.app)**.
 
-Codeply is a web-based application built with HTML and JavaScript that provides an intuitive interface for writing, testing, and executing code. Whether you're a beginner learning to code or an experienced developer looking to practice, Codeply offers a seamless coding experience.
+| Product | What it is | Old Codeply name |
+|---|---|---|
+| [Yune](https://www.codeply.app/app) | The app for Windows and macOS: Chat mode for your day, Code mode for your projects | Codeply Craft |
+| [Yune Code](https://www.codeply.app/code) | The AI coding agent in your terminal (Windows, macOS, Linux, WSL). The command is `codeply` | Codeply CLI |
+| [Lantern](https://www.codeply.app/lantern) | A browser with Yune's agents working in your real tabs. Coming soon | |
+| [The team](https://www.codeply.app/team) | AI teammates that Yune brings in when a job needs one | Codeply Wisp, Crew |
+| [Web app](https://www.codeply.app/chat) | Chat with Yune in your browser | Codeply web app |
 
-## Features
+Get it at [www.codeply.app/download](https://www.codeply.app/download). Install Yune Code:
 
-- 🎯 **Interactive Code Editor** - Write and edit code with syntax highlighting
-- ⚡ **Live Code Execution** - Run your code instantly and see results in real-time
-- 💾 **Save & Share** - Store your projects and share them with others
-- 🎨 **Clean Interface** - Minimalist and user-friendly design
-- 📱 **Responsive Design** - Works seamlessly on desktop and mobile devices
-- 🚀 **Fast Performance** - Optimized for quick load times and smooth interactions
-
-## Tech Stack
-
-- **Frontend**: HTML5 & CSS3
-- **Scripting**: JavaScript (ES6+)
-- **Architecture**: Client-side web application
-
-## Language Composition
-
-- HTML: 95.9%
-- JavaScript: 4.1%
-
-## Getting Started
-
-### Prerequisites
-
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- Internet connection for online features
-
-### Installation
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/AwaisSDev/Codeply.git
+curl -fsSL https://codeply.app/install.sh | sh      # macOS, Linux, WSL
 ```
 
-2. Navigate to the project directory:
-```bash
-cd Codeply
+```powershell
+irm https://codeply.app/install.ps1 | iex           # Windows
 ```
 
-3. Open the application in your web browser:
-- Simply open `index.html` in your default browser, or
-- Use a local development server:
-```bash
-# Using Python 3
-python -m http.server 8000
+## The website
 
-# Using Node.js (with http-server)
-npx http-server
-```
+Static HTML on Vercel, with serverless functions in `api/` (Supabase for data, Whop for checkout).
 
-4. Visit `http://localhost:8000` in your browser
+- `*.html`: the pages. `vercel.json` maps clean URLs (`/app`, `/lantern`, ...) to them, redirects old Codeply and `/yune/...` addresses, and serves `404.html` for anything else.
+- `chat.html` and `chat/`: the web app, built by the codeply-craft repo (`scripts/build-web.js`). Change it there; its metadata here is kept in step by `tools/seo.py`.
+- `assets/`: styles, scripts, fonts, logos and product art.
+- `api/`, `lib/`: serverless functions and their helpers. `lib/` is not served.
+- `install.sh`, `install.ps1`: the Yune Code installers.
 
-## Usage
+## Search and AI search
 
-1. **Write Code** - Enter your code in the editor
-2. **Execute** - Click the run button to execute your code
-3. **View Results** - See output and results in real-time
-4. **Save Project** - Save your work locally or in the cloud
-5. **Share** - Share your projects with others via link or embed
+The canonical address is **https://www.codeply.app** (`codeply.app` and `codeply.vercel.app` redirect to it). Every page names both Yune and Codeply, so people who still search for Codeply find Yune.
 
-## Project Structure
+- `tools/seo.py` sets every page's title, description, Open Graph and Twitter tags, keywords and JSON-LD (Organization, WebSite, the products as SoftwareApplication, breadcrumbs, and an FAQPage built from each page's visible questions), and rebuilds `sitemap.xml` with each page's last change. Edit the `PAGES` and `PRODUCTS` tables in it, never the `<!-- seo:start -->` block in a page. Run it after any page change and commit the result:
 
-```
-Codeply/
-├── index.html          # Main HTML file
-├── styles/            # CSS stylesheets
-├── js/                # JavaScript files
-└── assets/            # Images and media files
-```
+  ```bash
+  python3 tools/seo.py
+  ```
 
-## Contributing
-
-Contributions are welcome! To contribute to Codeply:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+- `robots.txt`: open to search engines, AI search and assistants (ChatGPT, Claude, Perplexity, ...) and AI training crawlers by name. Closed: `/api/`, `/admin-analytics`, `/lib/` and people's chat links (`/chat/<id>`). The scripts under `/chat/` stay open so Google can render `/chat`.
+- `llms.txt`, `llms-full.txt`: what Yune is, for AI agents, including the old Codeply names. Update them when products or releases change.
+- `.well-known/security.txt` (renew `Expires` before the end of 2027).
+- `<32 hex>.txt`: the IndexNow key. After a deploy that changes content, `sh tools/indexnow.sh` asks Bing (which also feeds ChatGPT search and Copilot), Yandex, Seznam and Naver to re-crawl.
+- `vercel.json` also adds security headers, `noindex` for the API and admin, and returns 404 for files that aren't part of the site (`*.sql`, `lib/`, `tools/`, `README.md`, `package.json`).
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.
 
-## Author
+## Contact
 
-**Awais** - [GitHub Profile](https://github.com/AwaisSDev)
+[mawais9171@gmail.com](mailto:mawais9171@gmail.com) · [Issues](https://github.com/AwaisSDev/Codeply/issues)
 
-## Support
-
-For issues, questions, or suggestions:
-- Open an [Issue](https://github.com/AwaisSDev/Codeply/issues)
-- Create a [Discussion](https://github.com/AwaisSDev/Codeply/discussions)
-- Contact via GitHub
-
-## Roadmap
-
-- [ ] Support for multiple programming languages
-- [ ] Advanced code editor features (autocomplete, snippets)
-- [ ] User authentication and cloud storage
-- [ ] Collaboration tools for pair programming
-- [ ] Code sharing and portfolio features
-- [ ] Performance improvements and optimization
-
-## Acknowledgments
-
-- Inspired by modern code learning platforms
-- Built with passion for the developer community
-
----
-
-**Happy Coding! 🚀**
+© 2026 Yune, a product of Eris Labs.

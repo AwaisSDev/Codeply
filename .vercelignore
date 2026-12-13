@@ -1,2 +1,6 @@
 api/cors.js
 api/supabaseClient.js
+README.md
+tools
+*.sql
+favicon_io.zip
