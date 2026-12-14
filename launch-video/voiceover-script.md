@@ -1,98 +1,62 @@
-# Yune launch film: voiceover script (ElevenLabs v3)
+# Yune launch film: voiceover script v2 (playful, cheerful)
 
-Format follows Claude Duet: one first-person narrator telling his own story, documentary-style, plus a few
-"brain-dump" voice memos he says into his phone. No narrator over the end card.
+Same story beats and timing as the current cut. The tone changes from reflective to playful: Sam is telling a
+friend about something that genuinely made his life better. He's smiling the whole time and a little cheeky,
+never salesy or dramatic.
 
 ## Narrator
 
-**SAM**: late 20s, freelance designer. Warm, relaxed, genuine. Talks like he's telling a friend, not selling.
-Slight smile in the voice. Never hypes.
+**SAM**: late 20s, freelance designer. Upbeat, warm, playful. You can hear the smile. Light, quick rhythm.
 
-- Model: **Eleven v3** (audio tags need v3 or later; v3 has no SSML `<break>`, so pauses come from tags and `...`)
-- Voice: **Will** (young, relaxed, friendly). Alternates: **Liam** (articulate, young) or **Chris** (casual, down to earth).
-- Stability: **Natural** (about 0.50). Creative gets too theatrical for this.
-- Similarity: 0.75 · Style exaggeration: 0.20 · Speaker boost: on · Speed: 0.95
-- Generate each block as a separate clip, so pauses can be timed to picture in the edit.
+- Model: **Eleven v4**
+- Voice (in order of preference): **Liam** (young, energetic), **Chris** (charming, down to earth), **Will** (relaxed optimist).
+  Avoid deep "commercial" voices.
+- Stability: about **35–40%** (a bit toward Creative, for more expression)
+- Similarity: about **75%**
+- Speed: about **1.05** if the slider is there
+- Paste the whole block below as one generation. The `[long pause]` tags give clean gaps so the lines can be cut apart.
+  Make 2 or 3 takes and send the one that sounds the most natural and happy.
 
----
+## Paste this (one generation)
 
-## Main VO (file 1: `sam_vo.mp3`)
-
-**[0:01] Dawn → café, notifications pile up**
 ```
-[quiet, reflective] I used to start every morning buried in notifications... [sighs] and this low hum of dread.
-```
-
-**[0:11] The blue line sweeps the notifications away**
-```
-[warmly] Now... with Yune, my mornings actually feel like mine again.
-```
-
-*(0:16 to 0:20: Yune title, no VO)*
-
-**[0:21] "Morning, Sam!" → morning brief**
-```
-[calm, matter-of-fact] I get a morning brief, so I wake up knowing what needs me... and what's already handled.
-```
-
-**[0:30] Texting Ana**
-```
-[light, a little amused] I'm a freelance designer. So on any given day, I'm juggling clients, deadlines... [laughs softly] and, you know, a life.
-```
-
-**[0:37] Laptop, the Yune app, code**
-```
-[genuine] What I love is that Yune already knows what I care about. I can hand it something big... or just think out loud, and it figures out the rest.
+[playful] Okay, so… my mornings used to be a total notification avalanche. [laughs]
+[long pause]
+[excited] Then Yune showed up… and honestly? Game changer.
+[long pause]
+[cheerful] Now I wake up to a morning brief. What needs me… and what's already done.
+[long pause]
+[upbeat, amused] I'm a freelance designer, so I'm juggling clients, deadlines… and, you know, an actual life.
+[long pause]
+[warm, smiling] And the best part? Yune just gets me. I mention something once… [laughs softly] and it remembers. Like, forever.
+[long pause]
+[playful, a little hushed] Even on calls, it's listening with me… catching every little follow-up.
+[long pause]
+[delighted] It spots stuff before I do. A flight. A bill. [gasps] Mum's birthday!
+[long pause]
+[confident] And it never goes rogue. Anything that books, sends or pays waits for my yes. One tap… and done.
+[long pause]
+[happy, relaxed] Honestly? Having Yune around makes every day feel… lighter.
+[long pause]
+[warm, grinning] More time for the work I love… and way more time for the people I love.
+[long pause]
+[softly, cheeky] And tomorrow? Already sorted.
 ```
 
-**[0:51] "Coming up" card**
-```
-[curious, impressed] It notices things before I do. A flight, a bill... my mum's birthday.
-```
+## Where each line lands
 
-**[0:59] Trips card → "Book it"**
-```
-[reassuring] And it never just goes ahead. Anything that books, sends or pays... waits for me. [short pause] One tap, and it's done.
-```
+| # | Picture | Line |
+|---|---|---|
+| 1 | coffee → notifications flood in | "…a total notification avalanche" |
+| 2 | the blue line sweeps them away | "Then Yune showed up… Game changer." |
+| 3 | "Morning, Sam!" → morning brief | "Now I wake up to a morning brief…" |
+| 4 | laptop and code shots | "…juggling clients, deadlines…" |
+| 5 | texting Ana → "Noted. I'll remember." | "Yune just gets me… it remembers." |
+| 6 | on a call, just listening; Yune's "Listening…" next to him | "Even on calls, it's listening with me…" |
+| 7 | "Coming up" card rows appear | "A flight. A bill. Mum's birthday!" |
+| 8 | Trips card → **Book it** (the press lands on "tap") | "…One tap… and done." |
+| 9 | closes the laptop → golden aerial | "…every day feel… lighter." |
+| 10 | chess date, smiling at Ana on "people" | "…the people I love." |
+| 11 | cinema, Ana asleep, cab booked | "And tomorrow? Already sorted." |
 
-**[1:09] Closes the laptop, golden-hour aerial**
-```
-[relieved, softer] Having someone keep things moving in the background... [exhales] it takes so much weight off.
-```
-
-**[1:22] Chess date with Ana**
-```
-[warm, quiet] It means I actually get to show up. For the work I love... [short pause] and for the people I love.
-```
-
-**[1:41] Cinema, Ana asleep on his shoulder, phone buzzes**
-```
-[softly, smiling] And tomorrow? [short pause] Already sorted.
-```
-
-*(1:46 to end: "Your day, handled." → Yune logo. Music only, no VO, like Duet.)*
-
----
-
-## Voice memos into his phone (file 2: `sam_memos.mp3`)
-
-Same voice, but quicker, casual and a little distracted, like he's walking and talking. Phone EQ gets added in the mix.
-
-**[0:45] On the call: "Listening…"**
-```
-[casual, quick] Move my three o'clock to Thursday and tell Kenji why. [short pause] Oh, and find us a table for Friday. Ana doesn't eat mushrooms.
-```
-
-**[1:03] Optional, under the "Book it" card**
-```
-[casual] Yeah, book it.
-```
-
----
-
-## Notes
-
-- Keep tags short and inside square brackets. They're read as performance direction, not spoken.
-- If a line comes out too performed, lower Style to 0.1 or drop the emotion tag. The punctuation alone carries it.
-- Plan for 2 or 3 takes per block and pick the most natural one.
-- End card text stays on screen only: "Your day, handled." · Yune · "Your AI companion for email, planning and code." · "Free to start · codeply.app"
+End card ("Your day, handled." → Yune): music only, no voice.

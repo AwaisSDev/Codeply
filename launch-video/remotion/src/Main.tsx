@@ -160,7 +160,7 @@ const Brief: React.FC = () => {
   const s = useSpring(at, {damping: 22, stiffness: 90, mass: 1});
   if (t < 24.5 || t > 31) return null;
   const out = prog(t, 30.0, 0.5);
-  const h = 40 + 660 * clamp01(s);
+  const h = 40 + 380 * clamp01(s);   // fits the content: no empty space at the bottom
   const line = (i: number) => {
     const p = prog(t, at + 0.45 + i * 0.22, 0.5);
     return {opacity: p, transform: `translateY(${(1 - p) * 10}px)`, filter: `blur(${(1 - p) * 4}px)`} as React.CSSProperties;
@@ -170,9 +170,7 @@ const Brief: React.FC = () => {
   );
   return (
     <div style={{position: 'absolute', left: 250, top: 130 - out * 30, opacity: 1 - out, filter: `blur(${out * 22}px)`}}>
-      <div style={{position: 'absolute', left: 290 - 42, top: -46, width: 84, height: 84, borderRadius: '50%', background: 'rgba(242,243,246,.9)', display: 'grid', placeItems: 'center',
-        boxShadow: '0 10px 30px -10px rgba(0,0,0,.5)', backdropFilter: 'blur(20px)'}}><Ghost size={66} /></div>
-      <div className="y sq" style={{'--sq-r': '26px', width: 580, height: h, overflow: 'hidden', padding: '56px 34px 0', background: 'rgba(244,245,247,.88)', backdropFilter: 'blur(26px) saturate(1.3)',
+      <div className="y sq" style={{'--sq-r': '26px', width: 580, height: h, overflow: 'hidden', padding: '30px 34px 0', background: 'rgba(244,245,247,.88)', backdropFilter: 'blur(26px) saturate(1.3)',
         color: '#1a1a1a', fontSize: 24, lineHeight: 1.45, boxShadow: '0 30px 70px -30px rgba(0,0,0,.6)'} as React.CSSProperties}>
         <p style={{margin: '0 0 14px', ...line(0)}}>Morning. Your flight leaves at 9:40, so I sorted a few things while you slept.</p>
         <div style={{color: '#8a8a8a', fontSize: 21, margin: '0 0 12px', display: 'flex', alignItems: 'center', ...line(1)}}>3 messages with {chip('cockatoo', 'Trips')}{chip('bluebird', 'Inbox')}</div>
@@ -182,6 +180,8 @@ const Brief: React.FC = () => {
         </ul>
         <p style={{margin: 0, ...line(4)}}>Nothing needs you yet. Have a good flight.</p>
       </div>
+      <div style={{position: 'absolute', left: 290 - 42, top: -104, zIndex: 3, opacity: clamp01(s * 1.5), transform: `scale(${0.85 + 0.15 * clamp01(s)})`, width: 84, height: 84, borderRadius: '50%', background: 'rgba(242,243,246,.9)', display: 'grid', placeItems: 'center',
+        boxShadow: '0 10px 30px -10px rgba(0,0,0,.5)', backdropFilter: 'blur(20px)'}}><Ghost size={66} /></div>
     </div>
   );
 };
