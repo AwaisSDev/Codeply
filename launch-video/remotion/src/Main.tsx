@@ -246,25 +246,23 @@ const EndCard: React.FC = () => {
 };
 
 const CAPTIONS: [number, number, string][] = [
-  [4.32, 10.39, "I used to start every morning buried in notifications… and this low hum of dread."],
-  [10.89, 14.9, "Now… with Yune, my mornings actually feel like mine again."],
-  [20.67, 23.59, "I get a morning brief, so I wake up knowing what needs me…"],
-  [23.67, 25.46, "…and what’s already handled."],
-  [30.16, 31.68, "I’m a freelance designer."],
-  [31.76, 37.55, "So on any given day, I’m juggling clients, deadlines… and, you know, a life."],
-  [37.84, 41.06, "What I love is that Yune already knows what I care about."],
-  [41.14, 46.25, "I can hand it something big… or just think out loud, and it figures out the rest."],
-  [46.88, 49.54, "“Move my three o’clock to Thursday and tell Kenji why."],
-  [49.62, 52.87, "Oh, and find us a table for Friday. Ana doesn’t eat mushrooms.”"],
-  [53.16, 58.15, "It notices things before I do. A flight, a bill… my mom’s birthday."],
-  [63.28, 65.05, "And it never just goes ahead."],
-  [65.2, 68.6, "Anything that books, sends or pays… waits for me."],
-  [68.68, 70.35, "One tap, and it’s done."],
-  [71.32, 76.61, "Having someone keep things moving in the background… it takes so much weight off."],
-  [83.72, 86.02, "It means I actually get to show up…"],
-  [86.1, 87.42, "…for the work I love,"],
-  [87.5, 89.95, "and for the people I love."],
-  [104.46, 106.81, "And tomorrow? Already sorted."],
+  [3.15, 8.49, "Okay, so… my mornings used to be a total notification avalanche."],
+  [11.04, 14.69, "Then Yune showed up… and honestly? Game changer."],
+  [20.73, 22.48, "Now I wake up to a morning brief."],
+  [22.59, 24.84, "What needs me… and what’s already done."],
+  [30.3, 31.63, "I’m a freelance designer,"],
+  [31.71, 36.48, "so I’m juggling clients, deadlines… and, you know, an actual life."],
+  [37.26, 39.93, "And the best part? Yune just gets me."],
+  [40.02, 44.07, "I mention something once… and it remembers. Like, forever."],
+  [46.4, 50.87, "Even on calls, it’s listening with me… catching every little follow-up."],
+  [51.34, 55.85, "It spots stuff before I do. A flight. A bill. Mom’s birthday!"],
+  [61.56, 63.29, "And it never goes rogue."],
+  [63.44, 66.99, "Anything that books, sends or pays waits for my yes."],
+  [67.22, 68.71, "One tap… and done."],
+  [69.8, 73.86, "Honestly? Having Yune around makes every day feel… lighter."],
+  [83.8, 85.48, "More time for the work I love…"],
+  [85.56, 88.07, "…and way more time for the people I love."],
+  [102.9, 104.94, "And tomorrow? Already sorted."],
 ];
 
 const ChaosGate: React.FC = () => { const t = useT(); return t > 6.4 && t < 16 ? <Chaos /> : null; };
@@ -288,23 +286,23 @@ export const Main: React.FC = () => {
         <Morning />
         <Brief />
       </Sequence>
-      <Float at={39.4} out={46.1} x={1180} y={300} scale={1.9} origin="top left"><AnaBubbles at={39.5} replyAt={41.7} /></Float>
-      <Trail pts={[[930, 700], [990, 560], [1100, 470], [1230, 470], [1380, 520]]} start={40.95} end={41.7} tail={0.6} width={6} />
+      <Float at={39.4} out={46.1} x={1180} y={300} scale={1.9} origin="top left"><AnaBubbles at={39.5} replyAt={42.0} /></Float>
+      <Trail pts={[[930, 700], [990, 560], [1100, 470], [1230, 470], [1380, 520]]} start={41.25} end={42.0} tail={0.6} width={6} />
       {/* Work */}
       <Float at={35.4} out={38.7} x={1170} y={190} scale={1.9} origin="top left"><CodeSheet at={35.4} /></Float>
-      <Listening at={46.7} out={52.7} x={430} y={420} />
-      <Float at={54.6} out={58.0} x={1210} y={200} scale={1.85} origin="top left"><ComingUp at={55.05} gap={1.0} /></Float>
-      <Float at={58.5} out={61.0} x={1150} y={140} scale={1.8} origin="top left"><InboxSheet at={58.5} /></Float>
+      <Listening at={46.6} out={50.3} x={430} y={420} />
+      <Float at={52.6} out={56.5} x={1210} y={200} scale={1.85} origin="top left"><ComingUp at={53.05} gap={0.9} /></Float>
+      <Float at={57.0} out={59.5} x={1150} y={140} scale={1.8} origin="top left"><InboxSheet at={57.0} /></Float>
       {/* Tonight */}
-      <Float at={61.6} out={65.4} x={150} y={130} scale={1.8} origin="top left"><TripsSheet at={61.6} /></Float>
-      <Trail pts={[[1980, 300], [1600, 260], [1350, 420], [1500, 600], [1640, 640]]} start={67.9} end={68.85} tail={0.55} width={7} />
-      <Float at={65.9} out={70.8} x={1150} y={250} scale={2.0} origin="top left"><BookSheet at={65.9} tapAt={69.0} /></Float>
-      <Trail pts={[[-100, 420], [400, 330], [900, 380], [1300, 300], [1700, 340], [2050, 260]]} start={76.2} end={79.3} tail={0.4} width={7} />
+      <Float at={60.1} out={63.9} x={150} y={130} scale={1.8} origin="top left"><TripsSheet at={60.1} /></Float>
+      <Trail pts={[[1980, 300], [1600, 260], [1350, 420], [1500, 600], [1640, 640]]} start={66.4} end={67.35} tail={0.55} width={7} />
+      <Float at={64.4} out={69.3} x={1150} y={250} scale={2.0} origin="top left"><BookSheet at={64.4} tapAt={67.5} /></Float>
+      <Trail pts={[[-100, 420], [400, 330], [900, 380], [1300, 300], [1700, 340], [2050, 260]]} start={74.7} end={77.8} tail={0.4} width={7} />
       {/* Evening + night */}
-      <YuneBanner at={80.9} out={84.2} x={120} y={150} scale={1.35} body="You’re all set for 8. Enjoy tonight." />
-      <YuneBanner at={104.4} out={107.4} x={1010} y={150} scale={1.35} title="Trips" body="Cab booked for 11:40. Nothing else needs you." />
+      <YuneBanner at={79.4} out={82.7} x={120} y={150} scale={1.35} body="You’re all set for 8. Enjoy tonight." />
+      <YuneBanner at={102.9} out={105.9} x={1010} y={150} scale={1.35} title="Trips" body="Cab booked for 11:40. Nothing else needs you." />
       {/* End */}
-      <Sequence from={-Math.round(7.8 * fps)} layout="none"><EndCard /></Sequence>
+      <Sequence from={-Math.round(9.3 * fps)} layout="none"><EndCard /></Sequence>
       <Captions lines={CAPTIONS} />
       <Finish />
       <AbsoluteFill style={{background: '#000', opacity: fadeIn, zIndex: 95}} />
