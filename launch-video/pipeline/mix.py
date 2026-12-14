@@ -6,11 +6,11 @@ warnings.filterwarnings('ignore')
 BASE = float(sys.argv[1]) if len(sys.argv) > 1 else -6.5
 DUCK = float(sys.argv[2]) if len(sys.argv) > 2 else -7.5
 MEMO = float(sys.argv[3]) if len(sys.argv) > 3 else 4.0
-SR = 48000; TOTAL = 115.5; N = int(TOTAL * SR)
+SR = 48000; TOTAL = 118.2; N = int(TOTAL * SR)
 
 y, _ = librosa.load('cand/569.mp3', sr=SR, mono=False)
 if y.ndim == 1: y = np.stack([y, y])
-A0, A1, B0 = 0.184, 103.909, 124.06           # groove phrase lands on the title cut; bar-aligned jump into the breakdown
+A0, A1, B0 = 0.684, 107.926, 124.06           # groove phrase lands on the title cut; bar-aligned jump into the breakdown
 segA = y[:, int(A0 * SR):int(A1 * SR)]
 segB = y[:, int(B0 * SR):int(B0 * SR) + (N - segA.shape[1]) + int(0.3 * SR)]
 xf = int(0.09 * SR)

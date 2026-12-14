@@ -2,7 +2,7 @@
 cd /tmp/claude-0/s/574519444484/scratchpad/yv
 B=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
 P='{"fps":60,"shotdir":"shots60"}'
-for r in "0-1732:a" "1733-3465:b" "3466-5198:c" "5199-6929:d"; do
+for r in "0-1772:a" "1773-3545:b" "3546-5318:c" "5319-7091:d"; do
   fr=${r%%:*}; tag=${r##*:}
   [ -f out/p60_$tag.mp4 ] && continue
   npx remotion render src/index.ts YuneLaunch out/p60_${tag}.tmp.mp4 --frames=$fr --props="$P" --concurrency=3 --codec=h264 --crf=16 --timeout=120000 --browser-executable=$B || exit 1

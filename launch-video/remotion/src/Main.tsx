@@ -246,61 +246,65 @@ const EndCard: React.FC = () => {
 };
 
 const CAPTIONS: [number, number, string][] = [
-  [0.75, 6.82, "I used to start every morning buried in notifications… and this low hum of dread."],
+  [4.32, 10.39, "I used to start every morning buried in notifications… and this low hum of dread."],
   [10.89, 14.9, "Now… with Yune, my mornings actually feel like mine again."],
-  [21.07, 23.990000000000002, "I get a morning brief, so I wake up knowing what needs me…"],
-  [24.07, 25.86, "…and what’s already handled."],
-  [30.16, 31.680000000000003, "I’m a freelance designer."],
+  [20.67, 23.59, "I get a morning brief, so I wake up knowing what needs me…"],
+  [23.67, 25.46, "…and what’s already handled."],
+  [30.16, 31.68, "I’m a freelance designer."],
   [31.76, 37.55, "So on any given day, I’m juggling clients, deadlines… and, you know, a life."],
-  [37.74, 40.96, "What I love is that Yune already knows what I care about."],
-  [41.04, 46.15, "I can hand it something big… or just think out loud, and it figures out the rest."],
-  [46.38, 49.04, "“Move my three o’clock to Thursday and tell Kenji why."],
-  [49.12, 52.37, "Oh, and find us a table for Friday. Ana doesn’t eat mushrooms.”"],
-  [52.66, 57.65, "It notices things before I do. A flight, a bill… my mom’s birthday."],
-  [60.53, 62.3, "And it never just goes ahead."],
-  [62.45, 65.85000000000001, "Anything that books, sends or pays… waits for me."],
-  [65.93, 67.6, "One tap, and it’s done."],
-  [68.82, 74.11, "Having someone keep things moving in the background… it takes so much weight off."],
-  [82.89, 85.19, "It means I actually get to show up…"],
-  [85.27, 86.59, "…for the work I love,"],
-  [86.67, 89.12, "and for the people I love."],
-  [101.56, 103.91, "And tomorrow? Already sorted."],
+  [37.84, 41.06, "What I love is that Yune already knows what I care about."],
+  [41.14, 46.25, "I can hand it something big… or just think out loud, and it figures out the rest."],
+  [46.88, 49.54, "“Move my three o’clock to Thursday and tell Kenji why."],
+  [49.62, 52.87, "Oh, and find us a table for Friday. Ana doesn’t eat mushrooms.”"],
+  [53.16, 58.15, "It notices things before I do. A flight, a bill… my mom’s birthday."],
+  [63.28, 65.05, "And it never just goes ahead."],
+  [65.2, 68.6, "Anything that books, sends or pays… waits for me."],
+  [68.68, 70.35, "One tap, and it’s done."],
+  [71.32, 76.61, "Having someone keep things moving in the background… it takes so much weight off."],
+  [83.72, 86.02, "It means I actually get to show up…"],
+  [86.1, 87.42, "…for the work I love,"],
+  [87.5, 89.95, "and for the people I love."],
+  [104.46, 106.81, "And tomorrow? Already sorted."],
 ];
+
+const ChaosGate: React.FC = () => { const t = useT(); return t > 6.4 && t < 16 ? <Chaos /> : null; };
 
 export const Main: React.FC = () => {
   const t = useT();
+  const {fps} = useVideoConfig();
   const fadeIn = 1 - prog(t, 0, 1.2);
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <style>{globalCss()}</style>
       <Shots />
       {/* Beat 1 */}
-      {t > 6.4 && t < 16 && <Chaos />}
-      <Trail pts={sweepPts} start={SWEEP_A} end={SWEEP_A + SWEEP_D} tail={0.42} width={11} />
-      <Trail pts={bannerLoop} start={13.3} end={14.5} tail={0.5} width={9} />
-      <YuneBanner at={14.25} out={15.85} x={300} y={500} body="Morning. I sorted a few things while you slept." />
-      {/* Beat 2 */}
-      <TitleCard />
-      {/* Beat 3 */}
-      <Morning />
-      <Brief />
-      <Float at={31.0} out={35.6} x={1180} y={300} scale={1.9} origin="top left"><AnaBubbles at={31.1} replyAt={33.3} /></Float>
-      <Trail pts={[[930, 700], [990, 560], [1100, 470], [1230, 470], [1380, 520]]} start={32.6} end={33.35} tail={0.6} width={6} />
+      {/* opening beats were authored on the first cut; shifted 0.5s earlier for the new edit */}
+      <Sequence from={-Math.round(0.5 * fps)} layout="none">
+        <ChaosGate />
+        <Trail pts={sweepPts} start={SWEEP_A} end={SWEEP_A + SWEEP_D} tail={0.42} width={11} />
+        <Trail pts={bannerLoop} start={13.3} end={14.5} tail={0.5} width={9} />
+        <YuneBanner at={14.25} out={15.85} x={300} y={500} body="Morning. I sorted a few things while you slept." />
+        <TitleCard />
+        <Morning />
+        <Brief />
+      </Sequence>
+      <Float at={39.4} out={46.1} x={1180} y={300} scale={1.9} origin="top left"><AnaBubbles at={39.5} replyAt={41.7} /></Float>
+      <Trail pts={[[930, 700], [990, 560], [1100, 470], [1230, 470], [1380, 520]]} start={40.95} end={41.7} tail={0.6} width={6} />
       {/* Work */}
-      <Float at={41.4} out={44.7} x={1170} y={190} scale={1.9} origin="top left"><CodeSheet at={41.4} /></Float>
-      <Listening at={45.9} out={49.9} x={430} y={420} />
-      <Float at={52.5} out={55.2} x={1210} y={200} scale={1.85} origin="top left"><ComingUp at={52.5} /></Float>
-      <Float at={55.8} out={58.2} x={1150} y={140} scale={1.8} origin="top left"><InboxSheet at={55.8} /></Float>
+      <Float at={35.4} out={38.7} x={1170} y={190} scale={1.9} origin="top left"><CodeSheet at={35.4} /></Float>
+      <Listening at={46.7} out={52.7} x={430} y={420} />
+      <Float at={54.6} out={58.0} x={1210} y={200} scale={1.85} origin="top left"><ComingUp at={55.05} gap={1.0} /></Float>
+      <Float at={58.5} out={61.0} x={1150} y={140} scale={1.8} origin="top left"><InboxSheet at={58.5} /></Float>
       {/* Tonight */}
-      <Float at={59.0} out={62.7} x={150} y={130} scale={1.8} origin="top left"><TripsSheet at={59.0} /></Float>
-      <Trail pts={[[1980, 300], [1600, 260], [1350, 420], [1500, 600], [1640, 640]]} start={65.2} end={66.15} tail={0.55} width={7} />
-      <Float at={63.5} out={68.1} x={1150} y={250} scale={2.0} origin="top left"><BookSheet at={63.5} tapAt={66.3} /></Float>
-      <Trail pts={[[-100, 420], [400, 330], [900, 380], [1300, 300], [1700, 340], [2050, 260]]} start={73.5} end={76.6} tail={0.4} width={7} />
+      <Float at={61.6} out={65.4} x={150} y={130} scale={1.8} origin="top left"><TripsSheet at={61.6} /></Float>
+      <Trail pts={[[1980, 300], [1600, 260], [1350, 420], [1500, 600], [1640, 640]]} start={67.9} end={68.85} tail={0.55} width={7} />
+      <Float at={65.9} out={70.8} x={1150} y={250} scale={2.0} origin="top left"><BookSheet at={65.9} tapAt={69.0} /></Float>
+      <Trail pts={[[-100, 420], [400, 330], [900, 380], [1300, 300], [1700, 340], [2050, 260]]} start={76.2} end={79.3} tail={0.4} width={7} />
       {/* Evening + night */}
-      <YuneBanner at={78.2} out={81.5} x={120} y={150} scale={1.35} body="You’re all set for 8. Enjoy tonight." />
-      <YuneBanner at={101.7} out={104.7} x={1010} y={150} scale={1.35} title="Trips" body="Cab booked for 11:40. Nothing else needs you." />
+      <YuneBanner at={80.9} out={84.2} x={120} y={150} scale={1.35} body="You’re all set for 8. Enjoy tonight." />
+      <YuneBanner at={104.4} out={107.4} x={1010} y={150} scale={1.35} title="Trips" body="Cab booked for 11:40. Nothing else needs you." />
       {/* End */}
-      <Sequence from={-Math.round(10.5 * useVideoConfig().fps)} layout="none"><EndCard /></Sequence>
+      <Sequence from={-Math.round(7.8 * fps)} layout="none"><EndCard /></Sequence>
       <Captions lines={CAPTIONS} />
       <Finish />
       <AbsoluteFill style={{background: '#000', opacity: fadeIn, zIndex: 95}} />

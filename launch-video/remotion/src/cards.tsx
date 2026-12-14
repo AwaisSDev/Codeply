@@ -40,15 +40,15 @@ export const CodeSheet: React.FC<{at: number}> = ({at}) => {
   );
 };
 
-export const ComingUp: React.FC<{at: number}> = ({at}) => {
-  const r = (i: number) => useRow(at, i, 0.2);
+export const ComingUp: React.FC<{at: number; gap?: number}> = ({at, gap = 0.2}) => {
+  const r = (i: number) => useRow(at, i, gap);
   const b: React.CSSProperties = {width: 36, height: 36, margin: '-5px -3px'};
   return (
     <div className="sheet sq y">
       <div className="sheet-h"><Img className="bot" src={bot('yune')} /><b>Coming up</b></div>
       <div className="row" style={r(0)}><Img className="bot" src={bot('bluebird')} style={b} /><div><b>Flight to Lisbon, Friday 9:40</b><small>Spotted in your inbox</small></div></div>
-      <div className="row" style={r(1)}><Img className="bot" src={bot('angelfish')} style={b} /><div><b>Dinner with Ana, Friday 8pm</b><small>Spotted in your calendar</small></div></div>
-      <div className="row" style={r(2)}><Img className="bot" src={bot('goldfish')} style={b} /><div><b>Rent, due on the 1st</b><small>From last month’s receipt</small></div></div>
+      <div className="row" style={r(1)}><Img className="bot" src={bot('goldfish')} style={b} /><div><b>Rent, due on the 1st</b><small>From last month’s receipt</small></div></div>
+      <div className="row" style={r(2)}><Img className="bot" src={bot('angelfish')} style={b} /><div><b>Mum’s birthday is Sunday</b><small>Peonies, not roses</small></div></div>
     </div>
   );
 };
